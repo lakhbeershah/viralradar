@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:44:56.905Z",
+  "generatedAt": "2026-12-27T19:45:52.012Z",
   "engineMode": "heuristic",
   "totalSourcesScanned": 20,
   "sourcesSucceeded": 18,
@@ -11,133 +11,133 @@
       "category": "github",
       "ok": true,
       "itemCount": 20,
-      "durationMs": 200
+      "durationMs": 573
     },
     {
       "name": "GitHub Trending",
       "category": "github",
       "ok": true,
       "itemCount": 13,
-      "durationMs": 1304
+      "durationMs": 1120
     },
     {
       "name": "Hacker News",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 18,
-      "durationMs": 7331
+      "durationMs": 409
     },
     {
       "name": "Techmeme",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 15,
-      "durationMs": 2649
+      "durationMs": 427
     },
     {
       "name": "The Verge",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 66
+      "durationMs": 210
     },
     {
       "name": "TechCrunch",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 15,
-      "durationMs": 75
+      "durationMs": 146
     },
     {
       "name": "Google Official Blog",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 12,
-      "durationMs": 932
+      "durationMs": 358
     },
     {
       "name": "Product Hunt",
       "category": "apps-tools",
       "ok": true,
       "itemCount": 16,
-      "durationMs": 651
+      "durationMs": 281
     },
     {
       "name": "Hugging Face Spaces",
       "category": "apps-tools",
       "ok": true,
       "itemCount": 15,
-      "durationMs": 305
+      "durationMs": 266
     },
     {
       "name": "Space.com",
       "category": "space-future",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 1322
+      "durationMs": 400
     },
     {
       "name": "NASA Breaking News",
       "category": "space-future",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 185
+      "durationMs": 381
     },
     {
       "name": "The Hacker News",
       "category": "cyber-india",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 2064
+      "durationMs": 470
     },
     {
       "name": "BleepingComputer",
       "category": "cyber-india",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 329
+      "durationMs": 340
     },
     {
       "name": "Google News India Cyber & ISRO",
       "category": "cyber-india",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 346
+      "durationMs": 692
     },
     {
       "name": "BBC Technology",
       "category": "breaking",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 276
+      "durationMs": 500
     },
     {
       "name": "Economic Times Tech",
       "category": "breaking",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 104
+      "durationMs": 309
     },
     {
       "name": "MediaNama",
       "category": "breaking",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 365
+      "durationMs": 370
     },
     {
       "name": "Google Trends India",
       "category": "breaking",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 530
+      "durationMs": 405
     },
     {
       "name": "Reddit r/technology",
       "category": "breaking",
       "ok": false,
       "itemCount": 0,
-      "durationMs": 1128,
+      "durationMs": 295,
       "error": "HTTP 403 Blocked"
     },
     {
@@ -145,7 +145,7 @@
       "category": "apps-tools",
       "ok": false,
       "itemCount": 0,
-      "durationMs": 1405,
+      "durationMs": 294,
       "error": "HTTP 403 Blocked"
     }
   ],
@@ -237,7 +237,7 @@
       "region": "global",
       "viralScore": 82,
       "viralArchetype": "Big Tech Drop",
-      "velocityBadge": "⚡ 32 pts/hr on HN",
+      "velocityBadge": "⚡ 31 pts/hr on HN",
       "hinglishHook": "Bhai, Hacker News pe abhi sabse badi khabar yeh chal rahi hai: \"Things AI won't do in 2027\"!",
       "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
       "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -331,14 +331,14 @@
       "publishedAt": "2026-12-27T15:02:38.000Z"
     },
     {
-      "id": "5740fd9c46f7",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "id": "1dba686976cc",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
       "category": "ai-tech",
       "region": "global",
       "viralScore": 80,
       "viralArchetype": "Big Tech Drop",
-      "velocityBadge": "⚡ 37 pts/hr on HN",
-      "hinglishHook": "Everyone in tech is talking about \"Tinyapps.org\" right now — asli scene simple Hinglish mein suno!",
+      "velocityBadge": "⚡ 29 pts/hr on HN · ⚡ Trending on 2 Sources",
+      "hinglishHook": "Abhi internet pe yeh tech story tezi se viral ho rahi hai — \"Dedicated Cryptanalysis Safeguards for Gemini\" — 30 second mein poori kahani samjho!",
       "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
       "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
       "reelScriptOutline": [
@@ -347,8 +347,14 @@
         "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
       ],
       "sourceName": "Hacker News",
-      "sourceUrl": "https://tinyapps.org/",
-      "publishedAt": "2026-12-27T13:45:12.000Z"
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "relatedSources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261227/p9#a261227p9"
+        }
+      ],
+      "publishedAt": "2026-12-27T15:01:07.000Z"
     },
     {
       "id": "69a16d7e01bd",

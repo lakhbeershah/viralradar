@@ -1,14 +1,14 @@
 ============================================================================================
 VIRALRADAR — AI TECH & BREAKING NEWS REEL IDEATION REPORT (GLOBAL + INDIA EDITION)
 ============================================================================================
-Generated   : 28 Dec 2026, 1:14 am IST (2026-12-27T19:44:56.905Z)
+Generated   : 28 Dec 2026, 1:15 am IST (2026-12-27T19:45:52.012Z)
 Engine Mode : HEURISTIC (Deterministic Heuristic Scorer)
 Sources     : 18/20 live | 248 raw items fetched | 24 top Reel ideas ranked
 ============================================================================================
 
 [#01] yushui2022/Moltskin-Browser: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local run…
 Score: 88/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +227 Stars Today | Source: GitHub Trending (0m ago)
+Velocity: 🔥 +227 Stars Today | Source: GitHub Trending (1m ago)
 
   3-SEC HINGLISH HOOK:
   "Bhai, GitHub pe abhi "yushui2022/Moltskin-Browser" viral ho raha hai — +227 stars mil chuke hain, aur yeh bilkul free open-source hai!"
@@ -29,7 +29,7 @@ Velocity: 🔥 +227 Stars Today | Source: GitHub Trending (0m ago)
 
 [#02] sergebulaev/linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co…
 Score: 85/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +679 Stars Today | Source: GitHub Trending (0m ago)
+Velocity: 🔥 +679 Stars Today | Source: GitHub Trending (1m ago)
 
   3-SEC HINGLISH HOOK:
   "Paid apps ko bye bolo — "sergebulaev/linkedin-skills" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!"
@@ -50,7 +50,7 @@ Velocity: 🔥 +679 Stars Today | Source: GitHub Trending (0m ago)
 
 [#03] google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos
 Score: 85/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +505 Stars Today | Source: GitHub Trending (0m ago)
+Velocity: 🔥 +505 Stars Today | Source: GitHub Trending (1m ago)
 
   3-SEC HINGLISH HOOK:
   "Developers ne chupchaap "google-gemini/demolab" bana diya hai, aur sirf kuch dino mein +505 stars cross kar gaya!"
@@ -71,7 +71,7 @@ Velocity: 🔥 +505 Stars Today | Source: GitHub Trending (0m ago)
 
 [#04] NVIDIA/warp: A Python framework for GPU-accelerated simulation, robotics, and machine learning.
 Score: 85/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +208 Stars Today | Source: GitHub Trending (0m ago)
+Velocity: 🔥 +208 Stars Today | Source: GitHub Trending (1m ago)
 
   3-SEC HINGLISH HOOK:
   "Stop scrolling! "NVIDIA/warp" aaj GitHub Trending pe hai (+208 stars) — aur iska use case dekh ke shock reh jaoge!"
@@ -92,7 +92,7 @@ Velocity: 🔥 +208 Stars Today | Source: GitHub Trending (0m ago)
 
 [#05] Things AI won't do in 2027
 Score: 82/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ 32 pts/hr on HN | Source: Hacker News (26m ago)
+Velocity: ⚡ 31 pts/hr on HN | Source: Hacker News (27m ago)
 
   3-SEC HINGLISH HOOK:
   "Bhai, Hacker News pe abhi sabse badi khabar yeh chal rahi hai: "Things AI won't do in 2027"!"
@@ -113,7 +113,7 @@ Velocity: ⚡ 32 pts/hr on HN | Source: Hacker News (26m ago)
 
 [#06] New stool test detects 90% of colorectal cancer cases
 Score: 82/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ 33 pts/hr on HN | Source: Hacker News (58m ago)
+Velocity: ⚡ 33 pts/hr on HN | Source: Hacker News (59m ago)
 
   3-SEC HINGLISH HOOK:
   "Yeh science breakthrough miss mat karna — "New stool test detects 90% of colorectal cancer…" — lakhs logon ki life badal sakta hai!"
@@ -134,7 +134,7 @@ Velocity: ⚡ 33 pts/hr on HN | Source: Hacker News (58m ago)
 
 [#07] Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
 Score: 80/100 (STRONG TREND) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +1,578 Stars Today | Source: GitHub Trending (0m ago)
+Velocity: 🔥 +1,578 Stars Today | Source: GitHub Trending (1m ago)
 
   3-SEC HINGLISH HOOK:
   "Kisi ne "Thysrael/Horizon" ko open-source daal diya hai — +1,578 stars already, aur subscription zero!"
@@ -195,12 +195,12 @@ Velocity: ⚡ 69 pts/hr on HN | Source: Hacker News (4h ago)
   PRIMARY SOURCE: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
 --------------------------------------------------------------------------------------------
 
-[#10] Tinyapps.org: catalog of <1.44MB software for Windows and Mac
+[#10] Dedicated Cryptanalysis Safeguards for Gemini
 Score: 80/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ 37 pts/hr on HN | Source: Hacker News (6h ago)
+Velocity: ⚡ 29 pts/hr on HN · ⚡ Trending on 2 Sources | Source: Hacker News (4h ago)
 
   3-SEC HINGLISH HOOK:
-  "Everyone in tech is talking about "Tinyapps.org" right now — asli scene simple Hinglish mein suno!"
+  "Abhi internet pe yeh tech story tezi se viral ho rahi hai — "Dedicated Cryptanalysis Safeguards for Gemini" — 30 second mein poori kahani samjho!"
 
   45-SEC REEL SCRIPT OUTLINE:
   1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
@@ -213,7 +213,8 @@ Velocity: ⚡ 37 pts/hr on HN | Source: Hacker News (6h ago)
   WHY IT CAN GO VIRAL:
   Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
 
-  PRIMARY SOURCE: https://tinyapps.org/
+  PRIMARY SOURCE: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+  CROSS-SOURCES : Techmeme -> https://www.techmeme.com/261227/p9#a261227p9
 --------------------------------------------------------------------------------------------
 
 [#11] User-fpj/-NSFW-AI-Image-Video-Generator: 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator plat…
@@ -239,7 +240,7 @@ Velocity: 🔥 +2,377 Stars Today | Source: GitHub Breakout API (1d ago)
 
 [#12] local-llm-leaderboard (OpenEvals/local-llm-leaderboard): Live interactive static demo trending right now on Hugging Face Spaces.
 Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #1208 | Source: Hugging Face Spaces (0m ago)
+Velocity: 🚀 HF Trend #1208 | Source: Hugging Face Spaces (1m ago)
 
   3-SEC HINGLISH HOOK:
   "Yeh secret AI tool abhi zyada logon ko pata nahi hai — "local-llm-leaderboard (OpenEvals/local-llm-lead…" — aur browser mein free try kar sakte ho!"
@@ -260,7 +261,7 @@ Velocity: 🚀 HF Trend #1208 | Source: Hugging Face Spaces (0m ago)
 
 [#13] harness-leaderboard (harness-hub/harness-leaderboard): Live interactive docker demo trending right now on Hugging Face Spaces.
 Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #173 | Source: Hugging Face Spaces (0m ago)
+Velocity: 🚀 HF Trend #173 | Source: Hugging Face Spaces (1m ago)
 
   3-SEC HINGLISH HOOK:
   "Ruko! Ek naya crazy tool mila hai: "harness-leaderboard (harness-hub/harness-leader…". Content creators aur students ke liye seedha cheat code hai!"
@@ -281,7 +282,7 @@ Velocity: 🚀 HF Trend #173 | Source: Hugging Face Spaces (0m ago)
 
 [#14] Myspace (Poij3012/Myspace): Live interactive gradio demo trending right now on Hugging Face Spaces.
 Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #149 | Source: Hugging Face Spaces (0m ago)
+Velocity: 🚀 HF Trend #149 | Source: Hugging Face Spaces (1m ago)
 
   3-SEC HINGLISH HOOK:
   "Agar AI tools use karte ho toh "Myspace (Poij3012/Myspace)" ko miss mat karna — trending charts pe abhi upar bhaag raha hai!"
@@ -302,7 +303,7 @@ Velocity: 🚀 HF Trend #149 | Source: Hugging Face Spaces (0m ago)
 
 [#15] ActionMeshV2 (facebook/ActionMeshV2): Live interactive gradio demo trending right now on Hugging Face Spaces.
 Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #135 | Source: Hugging Face Spaces (0m ago)
+Velocity: 🚀 HF Trend #135 | Source: Hugging Face Spaces (1m ago)
 
   3-SEC HINGLISH HOOK:
   "Aaj ka hidden internet gem: "ActionMeshV2 (facebook/ActionMeshV2)" — 30 seconds mein dekho yeh kya kamaal karta hai!"
@@ -323,7 +324,7 @@ Velocity: 🚀 HF Trend #135 | Source: Hugging Face Spaces (0m ago)
 
 [#16] Wan_2.2_I2V_14B_Custom_Lora (Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora): Live interactive gradio demo trending right now on Hugging Face Sp…
 Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #128 | Source: Hugging Face Spaces (0m ago)
+Velocity: 🚀 HF Trend #128 | Source: Hugging Face Spaces (1m ago)
 
   3-SEC HINGLISH HOOK:
   "Log ghanton waste kar rahe hain, par "Wan_2.2_I2V_14B_Custom_Lora (Ridinthatjawn/Wan_…" yeh kaam seconds mein kar deta hai!"
@@ -344,7 +345,7 @@ Velocity: 🚀 HF Trend #128 | Source: Hugging Face Spaces (0m ago)
 
 [#17] Google says it’s adding guardrails to prevent Gemini from weakening cryptography
 Score: 75/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: 🚨 Fresh < 2h ago | Source: TechCrunch (13m ago)
+Velocity: 🚨 Fresh < 2h ago | Source: TechCrunch (14m ago)
 
   3-SEC HINGLISH HOOK:
   "Agar AI aur tech follow karte ho, toh "Google says it’s adding guardrails to prevent G…" aapki feed mein aaj zaroor aane wala hai!"
@@ -450,7 +451,7 @@ Velocity: ⏱ Fresh < 5h ago | Source: BleepingComputer (4h ago)
 
 [#22] japan smfg yes bank
 Score: 71/100 (WATCHLIST) | Archetype: Big Tech Drop | Region: INDIA | Category: BREAKING
-Velocity: 📈 200+ searches | Source: Google Trends India (15m ago)
+Velocity: 📈 200+ searches | Source: Google Trends India (16m ago)
 
   3-SEC HINGLISH HOOK:
   "Abhi internet pe yeh tech story tezi se viral ho rahi hai — "japan smfg yes bank" — 30 second mein poori kahani samjho!"
@@ -513,24 +514,24 @@ Velocity: 🌐 Global Momentum | Source: Space.com (2d ago)
 
 SOURCE HEALTH TELEMETRY
 --------------------------------------------------------------------------------------------
-[OK]   GitHub Breakout API              (github      ) — 20 items in 200ms
-[OK]   GitHub Trending                  (github      ) — 13 items in 1304ms
-[OK]   Hacker News                      (ai-tech     ) — 18 items in 7331ms
-[OK]   Techmeme                         (ai-tech     ) — 15 items in 2649ms
-[OK]   The Verge                        (ai-tech     ) — 10 items in 66ms
-[OK]   TechCrunch                       (ai-tech     ) — 15 items in 75ms
-[OK]   Google Official Blog             (ai-tech     ) — 12 items in 932ms
-[OK]   Product Hunt                     (apps-tools  ) — 16 items in 651ms
-[OK]   Hugging Face Spaces              (apps-tools  ) — 15 items in 305ms
-[OK]   Space.com                        (space-future) — 14 items in 1322ms
-[OK]   NASA Breaking News               (space-future) — 10 items in 185ms
-[OK]   The Hacker News                  (cyber-india ) — 14 items in 2064ms
-[OK]   BleepingComputer                 (cyber-india ) — 14 items in 329ms
-[OK]   Google News India Cyber & ISRO   (cyber-india ) — 14 items in 346ms
-[OK]   BBC Technology                   (breaking    ) — 14 items in 276ms
-[OK]   Economic Times Tech              (breaking    ) — 14 items in 104ms
-[OK]   MediaNama                        (breaking    ) — 10 items in 365ms
-[OK]   Google Trends India              (breaking    ) — 10 items in 530ms
+[OK]   GitHub Breakout API              (github      ) — 20 items in 573ms
+[OK]   GitHub Trending                  (github      ) — 13 items in 1120ms
+[OK]   Hacker News                      (ai-tech     ) — 18 items in 409ms
+[OK]   Techmeme                         (ai-tech     ) — 15 items in 427ms
+[OK]   The Verge                        (ai-tech     ) — 10 items in 210ms
+[OK]   TechCrunch                       (ai-tech     ) — 15 items in 146ms
+[OK]   Google Official Blog             (ai-tech     ) — 12 items in 358ms
+[OK]   Product Hunt                     (apps-tools  ) — 16 items in 281ms
+[OK]   Hugging Face Spaces              (apps-tools  ) — 15 items in 266ms
+[OK]   Space.com                        (space-future) — 14 items in 400ms
+[OK]   NASA Breaking News               (space-future) — 10 items in 381ms
+[OK]   The Hacker News                  (cyber-india ) — 14 items in 470ms
+[OK]   BleepingComputer                 (cyber-india ) — 14 items in 340ms
+[OK]   Google News India Cyber & ISRO   (cyber-india ) — 14 items in 692ms
+[OK]   BBC Technology                   (breaking    ) — 14 items in 500ms
+[OK]   Economic Times Tech              (breaking    ) — 14 items in 309ms
+[OK]   MediaNama                        (breaking    ) — 10 items in 370ms
+[OK]   Google Trends India              (breaking    ) — 10 items in 405ms
 [FAIL] Reddit r/technology              (breaking    ) — Error: HTTP 403 Blocked
 [FAIL] Reddit r/SideProject             (apps-tools  ) — Error: HTTP 403 Blocked
 ============================================================================================
