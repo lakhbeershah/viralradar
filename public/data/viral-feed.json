@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:59:03.915Z",
+  "generatedAt": "2026-12-27T19:59:49.898Z",
   "engineMode": "heuristic",
   "totalSourcesScanned": 21,
   "sourcesSucceeded": 19,
@@ -11,140 +11,140 @@
       "category": "github",
       "ok": true,
       "itemCount": 20,
-      "durationMs": 836
+      "durationMs": 643
     },
     {
       "name": "GitHub Trending",
       "category": "github",
       "ok": true,
       "itemCount": 13,
-      "durationMs": 1218
+      "durationMs": 1046
     },
     {
       "name": "GitHub Trending Weekly (48h Mega)",
       "category": "github",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 2459
+      "durationMs": 993
     },
     {
       "name": "Hacker News",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 18,
-      "durationMs": 8469
+      "durationMs": 784
     },
     {
       "name": "Techmeme",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 15,
-      "durationMs": 1427
+      "durationMs": 324
     },
     {
       "name": "The Verge",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 80
+      "durationMs": 169
     },
     {
       "name": "TechCrunch",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 15,
-      "durationMs": 106
+      "durationMs": 216
     },
     {
       "name": "Google Official Blog",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 12,
-      "durationMs": 716
+      "durationMs": 321
     },
     {
       "name": "Product Hunt",
       "category": "apps-tools",
       "ok": true,
       "itemCount": 16,
-      "durationMs": 412
+      "durationMs": 253
     },
     {
       "name": "Hugging Face Spaces",
       "category": "apps-tools",
       "ok": true,
       "itemCount": 15,
-      "durationMs": 351
+      "durationMs": 344
     },
     {
       "name": "Space.com",
       "category": "space-future",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 1377
+      "durationMs": 624
     },
     {
       "name": "NASA Breaking News",
       "category": "space-future",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 231
+      "durationMs": 428
     },
     {
       "name": "The Hacker News",
       "category": "cyber-india",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 2113
+      "durationMs": 562
     },
     {
       "name": "BleepingComputer",
       "category": "cyber-india",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 386
+      "durationMs": 354
     },
     {
       "name": "Google News India Cyber & ISRO",
       "category": "cyber-india",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 1009
+      "durationMs": 776
     },
     {
       "name": "BBC Technology",
       "category": "breaking",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 351
+      "durationMs": 477
     },
     {
       "name": "Economic Times Tech",
       "category": "breaking",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 359
+      "durationMs": 547
     },
     {
       "name": "MediaNama",
       "category": "breaking",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 152
+      "durationMs": 505
     },
     {
       "name": "Google Trends India",
       "category": "breaking",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 581
+      "durationMs": 589
     },
     {
       "name": "Reddit r/technology",
       "category": "breaking",
       "ok": false,
       "itemCount": 0,
-      "durationMs": 1210,
+      "durationMs": 559,
       "error": "HTTP 403 Blocked"
     },
     {
@@ -152,7 +152,7 @@
       "category": "apps-tools",
       "ok": false,
       "itemCount": 0,
-      "durationMs": 934,
+      "durationMs": 556,
       "error": "HTTP 403 Blocked"
     }
   ],
@@ -252,8 +252,8 @@
       "sourceUrl": "https://github.com/kalil0321/reverse-api-engineer",
       "relatedSources": [
         {
-          "name": "GitHub Trending",
-          "url": "https://github.com/sergebulaev/linkedin-skills"
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/reverse-api-engineer"
         }
       ],
       "publishedAt": "2026-12-27T01:58:57.587Z",
@@ -294,73 +294,66 @@
       "popularityScore": 238
     },
     {
-      "id": "56a67d98ae46",
-      "title": "context-dot-dev/blood-browser: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer…",
+      "id": "67d0816036f1",
+      "title": "sergebulaev/linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft…",
       "category": "github",
       "region": "global",
-      "viralScore": 84,
+      "viralScore": 85,
       "viralArchetype": "Free Open-Source Gem",
-      "velocityBadge": "🔥 +1,649 Stars Today · ⚡ Trending on 2 Sources",
+      "velocityBadge": "🔥 +679 Stars Today",
       "summaryBullets": [
-        "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file.",
-        "Topics: automation, blood, browser, cdp, headless-browser, mcp.",
-        "Built in JavaScript.",
-        "Gained 3,117 stars and 208 forks in 2 days (~1,649 stars/day).",
-        "Also covered by 1 more source: Product Hunt."
-      ],
-      "hinglishHook": "Kisi ne \"context-dot-dev/blood-browser\" ko open-source daal diya hai — +1,649 stars already, aur subscription zero!",
-      "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
-      "visualIdea": "Screen-record the GitHub README & demo GIF of context-dot-dev/blood-browser, zoom into the live star counter (+1,649 stars), then show a quick split-screen before/after install.",
-      "reelScriptOutline": [
-        "0-10s Hook & Context: \"Kisi ne \"context-dot-dev/blood-browser\" ko open-source daal diya hai — +1,649 stars already, aur subscription zero!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
-        "10-35s Core Breakdown/Demo: Show what context-dot-dev/blood-browser actually replaces, scroll through 2-3 killer features in its README (built in JavaScript), and highlight zero subscription cost.",
-        "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
-      ],
-      "sourceName": "GitHub Breakout API",
-      "sourceUrl": "https://github.com/context-dot-dev/blood-browser",
-      "relatedSources": [
-        {
-          "name": "Product Hunt",
-          "url": "https://www.producthunt.com/products/blood-browser"
-        }
-      ],
-      "publishedAt": "2026-12-27T17:25:34Z",
-      "popularityMetrics": {
-        "stars": 3117,
-        "starsToday": 1649
-      },
-      "popularityScore": 227
-    },
-    {
-      "id": "87020dbbc563",
-      "title": "Panniantong/Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili…",
-      "category": "github",
-      "region": "global",
-      "viralScore": 82,
-      "viralArchetype": "Free Open-Source Gem",
-      "velocityBadge": "🔥 +1,925 Stars Today",
-      "summaryBullets": [
-        "Give your AI agent eyes to see the entire internet.",
-        "Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "Claude skills for LinkedIn.",
+        "12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing…",
+        "Content engineering by Creative Content Crafts.",
         "Primary language: Python.",
-        "Momentum: +1,925 stars today, 1,26,431 total stars, 11,449 forks."
+        "GitHub traction: +679 stars/day · 7,894 total stars · 1,144 forks."
       ],
-      "hinglishHook": "Paid apps ko bye bolo — \"Panniantong/Agent-Reach\" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!",
+      "hinglishHook": "Bhai, GitHub pe abhi \"sergebulaev/linkedin-skills\" viral ho raha hai — +679 stars mil chuke hain, aur yeh bilkul free open-source hai!",
       "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
-      "visualIdea": "Screen-record the GitHub README & demo GIF of Panniantong/Agent-Reach, zoom into the live star counter (+1,925 stars), then show a quick split-screen before/after install.",
+      "visualIdea": "Screen-record the GitHub README & demo GIF of sergebulaev/linkedin-skills, zoom into the live star counter (+679 stars), then show a quick split-screen before/after install.",
       "reelScriptOutline": [
-        "0-10s Hook & Context: \"Paid apps ko bye bolo — \"Panniantong/Agent-Reach\" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
-        "10-35s Core Breakdown/Demo: Show what Panniantong/Agent-Reach actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.",
+        "0-10s Hook & Context: \"Bhai, GitHub pe abhi \"sergebulaev/linkedin-skills\" viral ho raha hai — +679 stars mil chuke hain, aur yeh bilkul free open-source hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
+        "10-35s Core Breakdown/Demo: Show what sergebulaev/linkedin-skills actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.",
         "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
       ],
       "sourceName": "GitHub Trending",
-      "sourceUrl": "https://github.com/Panniantong/Agent-Reach",
-      "publishedAt": "2026-12-27T19:58:56.339Z",
+      "sourceUrl": "https://github.com/sergebulaev/linkedin-skills",
+      "publishedAt": "2026-12-27T19:59:49.701Z",
       "popularityMetrics": {
-        "stars": 126431,
-        "starsToday": 1925
+        "stars": 7894,
+        "starsToday": 679
       },
-      "popularityScore": 271
+      "popularityScore": 234
+    },
+    {
+      "id": "50678d28988f",
+      "title": "NVIDIA/warp: A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "category": "github",
+      "region": "global",
+      "viralScore": 85,
+      "viralArchetype": "Free Open-Source Gem",
+      "velocityBadge": "🔥 +208 Stars Today",
+      "summaryBullets": [
+        "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "Primary language: Python.",
+        "Momentum: +208 stars today, 7,989 total stars, 830 forks."
+      ],
+      "hinglishHook": "Paid apps ko bye bolo — \"NVIDIA/warp\" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!",
+      "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
+      "visualIdea": "Screen-record the GitHub README & demo GIF of NVIDIA/warp, zoom into the live star counter (+208 stars), then show a quick split-screen before/after install.",
+      "reelScriptOutline": [
+        "0-10s Hook & Context: \"Paid apps ko bye bolo — \"NVIDIA/warp\" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
+        "10-35s Core Breakdown/Demo: Show what NVIDIA/warp actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.",
+        "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
+      ],
+      "sourceName": "GitHub Trending",
+      "sourceUrl": "https://github.com/NVIDIA/warp",
+      "publishedAt": "2026-12-27T19:59:49.701Z",
+      "popularityMetrics": {
+        "stars": 7989,
+        "starsToday": 208
+      },
+      "popularityScore": 227
     },
     {
       "id": "340e2433cad9",
@@ -369,7 +362,7 @@
       "region": "global",
       "viralScore": 82,
       "viralArchetype": "Big Tech Drop",
-      "velocityBadge": "⚡ 36 pts/hr on HN",
+      "velocityBadge": "⚡ 37 pts/hr on HN",
       "summaryBullets": [
         "Hosted on keyspace.blog — reached 15 upvotes and 5 comments (~35.9 pts/hr on Hacker News).",
         "Source: Hacker News (Global) · Signal: ⚡ 36 pts/hr on HN.",
@@ -398,7 +391,7 @@
       "region": "global",
       "viralScore": 82,
       "viralArchetype": "Big Tech Drop",
-      "velocityBadge": "⚡ 42 pts/hr on HN",
+      "velocityBadge": "⚡ 43 pts/hr on HN",
       "summaryBullets": [
         "Hosted on arnoldkling.substack.com — reached 28 upvotes and 12 comments (~41.9 pts/hr on Hacker News).",
         "Top HN comment: \"Will AI only 'arrive' for some when it fixes the unfixable? AI might do those things, but indirectly. Most of the list is the…\"",
@@ -978,6 +971,36 @@
       "popularityScore": 257
     },
     {
+      "id": "2555a6c487a5",
+      "title": "hacksider/Deep-Live-Cam: real time face swap and one-click video deepfake with only a single image",
+      "category": "github",
+      "region": "global",
+      "viralScore": 75,
+      "viralArchetype": "Free Open-Source Gem",
+      "velocityBadge": "🔥 +397 Stars Today",
+      "summaryBullets": [
+        "real time face swap and one-click video deepfake with only a single image.",
+        "Primary language: Python.",
+        "Momentum: +2,782 stars this week (~397/day), 102,632 total stars, 14,904 forks."
+      ],
+      "hinglishHook": "Developers ne chupchaap \"hacksider/Deep-Live-Cam\" bana diya hai, aur sirf kuch dino mein +397 stars cross kar gaya!",
+      "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
+      "visualIdea": "Screen-record the GitHub README & demo GIF of hacksider/Deep-Live-Cam, zoom into the live star counter (+397 stars), then show a quick split-screen before/after install.",
+      "reelScriptOutline": [
+        "0-10s Hook & Context: \"Developers ne chupchaap \"hacksider/Deep-Live-Cam\" bana diya hai, aur sirf kuch dino mein +397 stars cross kar gaya!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
+        "10-35s Core Breakdown/Demo: Show what hacksider/Deep-Live-Cam actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.",
+        "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
+      ],
+      "sourceName": "GitHub Trending Weekly",
+      "sourceUrl": "https://github.com/hacksider/Deep-Live-Cam",
+      "publishedAt": "2026-12-27T01:59:49.645Z",
+      "popularityMetrics": {
+        "stars": 102632,
+        "starsToday": 397
+      },
+      "popularityScore": 252
+    },
+    {
       "id": "454cf0d364a7",
       "title": "Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "category": "github",
@@ -1042,8 +1065,8 @@
       "sourceUrl": "https://github.com/kalil0321/reverse-api-engineer",
       "relatedSources": [
         {
-          "name": "GitHub Trending",
-          "url": "https://github.com/sergebulaev/linkedin-skills"
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/reverse-api-engineer"
         }
       ],
       "publishedAt": "2026-12-27T01:58:57.587Z",
@@ -1090,7 +1113,7 @@
       "region": "global",
       "viralScore": 82,
       "viralArchetype": "Free Open-Source Gem",
-      "velocityBadge": "🔥 +1,258 Stars Today · ⚡ Trending on 2 Sources",
+      "velocityBadge": "🔥 +1,258 Stars Today",
       "summaryBullets": [
         "Cinematic launch films and motion design from code, directed by your coding agent.",
         "Primary language: TypeScript.",
@@ -1273,6 +1296,38 @@
       "popularityScore": 235
     },
     {
+      "id": "67d0816036f1",
+      "title": "sergebulaev/linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft…",
+      "category": "github",
+      "region": "global",
+      "viralScore": 85,
+      "viralArchetype": "Free Open-Source Gem",
+      "velocityBadge": "🔥 +679 Stars Today",
+      "summaryBullets": [
+        "Claude skills for LinkedIn.",
+        "12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing…",
+        "Content engineering by Creative Content Crafts.",
+        "Primary language: Python.",
+        "GitHub traction: +679 stars/day · 7,894 total stars · 1,144 forks."
+      ],
+      "hinglishHook": "Bhai, GitHub pe abhi \"sergebulaev/linkedin-skills\" viral ho raha hai — +679 stars mil chuke hain, aur yeh bilkul free open-source hai!",
+      "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
+      "visualIdea": "Screen-record the GitHub README & demo GIF of sergebulaev/linkedin-skills, zoom into the live star counter (+679 stars), then show a quick split-screen before/after install.",
+      "reelScriptOutline": [
+        "0-10s Hook & Context: \"Bhai, GitHub pe abhi \"sergebulaev/linkedin-skills\" viral ho raha hai — +679 stars mil chuke hain, aur yeh bilkul free open-source hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
+        "10-35s Core Breakdown/Demo: Show what sergebulaev/linkedin-skills actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.",
+        "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
+      ],
+      "sourceName": "GitHub Trending",
+      "sourceUrl": "https://github.com/sergebulaev/linkedin-skills",
+      "publishedAt": "2026-12-27T19:59:49.701Z",
+      "popularityMetrics": {
+        "stars": 7894,
+        "starsToday": 679
+      },
+      "popularityScore": 234
+    },
+    {
       "id": "3ebc05910b4a",
       "title": "NVIDIA/garak: the LLM vulnerability scanner",
       "category": "github",
@@ -1430,13 +1485,43 @@
       "popularityScore": 230
     },
     {
+      "id": "50678d28988f",
+      "title": "NVIDIA/warp: A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "category": "github",
+      "region": "global",
+      "viralScore": 85,
+      "viralArchetype": "Free Open-Source Gem",
+      "velocityBadge": "🔥 +208 Stars Today",
+      "summaryBullets": [
+        "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "Primary language: Python.",
+        "Momentum: +208 stars today, 7,989 total stars, 830 forks."
+      ],
+      "hinglishHook": "Paid apps ko bye bolo — \"NVIDIA/warp\" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!",
+      "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
+      "visualIdea": "Screen-record the GitHub README & demo GIF of NVIDIA/warp, zoom into the live star counter (+208 stars), then show a quick split-screen before/after install.",
+      "reelScriptOutline": [
+        "0-10s Hook & Context: \"Paid apps ko bye bolo — \"NVIDIA/warp\" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
+        "10-35s Core Breakdown/Demo: Show what NVIDIA/warp actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.",
+        "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
+      ],
+      "sourceName": "GitHub Trending",
+      "sourceUrl": "https://github.com/NVIDIA/warp",
+      "publishedAt": "2026-12-27T19:59:49.701Z",
+      "popularityMetrics": {
+        "stars": 7989,
+        "starsToday": 208
+      },
+      "popularityScore": 227
+    },
+    {
       "id": "56a67d98ae46",
       "title": "context-dot-dev/blood-browser: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer…",
       "category": "github",
       "region": "global",
       "viralScore": 84,
       "viralArchetype": "Free Open-Source Gem",
-      "velocityBadge": "🔥 +1,649 Stars Today · ⚡ Trending on 2 Sources",
+      "velocityBadge": "🔥 +1,648 Stars Today · ⚡ Trending on 2 Sources",
       "summaryBullets": [
         "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file.",
         "Topics: automation, blood, browser, cdp, headless-browser, mcp.",
@@ -1806,7 +1891,7 @@
       "region": "global",
       "viralScore": 79,
       "viralArchetype": "Big Tech Drop",
-      "velocityBadge": "⚡ 40 pts/hr on HN",
+      "velocityBadge": "⚡ 41 pts/hr on HN",
       "summaryBullets": [
         "Hosted on nippon.com — reached 432 upvotes and 226 comments (~40.3 pts/hr on Hacker News).",
         "Top HN comment: \"Just fyi if it wasn't clear by reading this article; this is just a pet word that the editors of Sanseido liked rather than a…\"",
@@ -2107,7 +2192,7 @@
       "region": "global",
       "viralScore": 82,
       "viralArchetype": "Big Tech Drop",
-      "velocityBadge": "⚡ 42 pts/hr on HN",
+      "velocityBadge": "⚡ 43 pts/hr on HN",
       "summaryBullets": [
         "Hosted on arnoldkling.substack.com — reached 28 upvotes and 12 comments (~41.9 pts/hr on Hacker News).",
         "Top HN comment: \"Will AI only 'arrive' for some when it fixes the unfixable? AI might do those things, but indirectly. Most of the list is the…\"",
@@ -2196,7 +2281,7 @@
       "region": "global",
       "viralScore": 82,
       "viralArchetype": "Big Tech Drop",
-      "velocityBadge": "⚡ 36 pts/hr on HN",
+      "velocityBadge": "⚡ 37 pts/hr on HN",
       "summaryBullets": [
         "Hosted on keyspace.blog — reached 15 upvotes and 5 comments (~35.9 pts/hr on Hacker News).",
         "Source: Hacker News (Global) · Signal: ⚡ 36 pts/hr on HN.",
@@ -2818,31 +2903,6 @@
       "popularityScore": 70
     },
     {
-      "id": "dfc26060b0c9",
-      "title": "Banks report cyber breaches; RBI rules require reporting within six hours",
-      "category": "cyber-india",
-      "region": "india",
-      "viralScore": 70,
-      "viralArchetype": "Urgent Cyber Alert",
-      "velocityBadge": "🇮🇳 Rising in India",
-      "summaryBullets": [
-        "Source: Google News India Cyber & ISRO (India focus) · Signal: 🇮🇳 Rising in India.",
-        "Security/alert update relevant for users monitoring scams, data leaks, and policy changes."
-      ],
-      "hinglishHook": "Ruko! Agar aap apna phone ya laptop daily use karte ho, toh yeh naya alert — \"Banks report cyber breaches; RBI rules require…\" — bilkul ignore mat karna!",
-      "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
-      "visualIdea": "Dark red alert banner overlay with the headline from Google News India Cyber & ISRO, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
-      "reelScriptOutline": [
-        "0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the Google News India Cyber & ISRO headline.",
-        "10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected (especially Indian users), and 2 exact checks/settings to stay safe right now.",
-        "35-50s Takeaway & CTA: \"Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo.\""
-      ],
-      "sourceName": "Google News India Cyber & ISRO",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNV3AwekxpcnV1b3ZqQ0N1RG54cFRBN0x1bzJPb08yTXZGYzdhU1M3VkRfZTV6eWtfcHN3Ymw2U1FSNTZudHI4RHhaZzRFMGdWNzlyb2daaEhKdS1TdE5BSzk4NEQwSjhiakZYcTAzWEp0aTdteDdpWFAyVGFnVjhzd2FNdmVsTUk0YnAzTk5qUldRWFgxbTVGenNjaHJqSVYzQTM0WVpOZW1Hd0liN1J6Z1UxWU16ZUFnM2ZCcUdBUXlGLUx6TGN6cUw5UW41RlE3aHdMWXNZOHN4eDJwMTRhNlp5NC1EMDRvM0RTZTc2Wnp4ZE5acVZCMQ?oc=5",
-      "publishedAt": "2026-12-26T01:30:01.000Z",
-      "popularityScore": 70
-    },
-    {
       "id": "56244601caf1",
       "title": "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
       "category": "cyber-india",
@@ -2865,6 +2925,31 @@
       "sourceName": "Google News India Cyber & ISRO",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZ002bmE0c1lSWUFlZXUtS0FYU2FtNEs5WmVmQ0loSHlNMk44d1dIS0ZrSFIxb3NCTVE2VWNRSm9OWDNJaVVKenZIMm5WTXpCT1otWXpObWljZTFqdnpoYUtEd0IwaVRZYmY4ZzJROU9SR3BJTzNXT25BX2tFOUZvbENTLXVDVm16QWFxYWpPM3IxZzhQWklwUDhoQ1BGSVM2SzhXZ3RFWktxby00Yjd0YjFqMlhoSzN5aXF5RE11RFQ3d2tpYXlmYl9kQkl3V2hpYUdCeVFuM2E2X1RWejBWWjBjMlZtUVJ3Y2o4bng3TUxBZVJmV2tKMW5mZHAxbC1HR29jcVprd2dOZ0JWTjFYVGpR0gGXAkFVX3lxTE9ZamY0cXN3bWpSSjYtWVlXWmFXQW92di1IcDNtVGhJUmUtQ0lDYVRCZWt5R25rWlBNOHpQd1prSGotYWoxUVdxUmc5allWNFBZRGlFU2RONF9rV2pRQTFHR2c2VTNHb3E4NmJkZHFrYWRCM0FwalZicDNjRll6NTFZNEVmNjZDdmtnWTdwMC1IYlppaDY1emRkVzZFTldBTlJOWklqbTVoWkpDTnhHZmNhdGdYeFBkSVZFVURFQl82S1c2Zk52SzRKd0YtVlZNMzB2WjRHYjZYdEtRVnJLSXFCdWtrOFN0UHRYdGI0djZId09uZF9QOEpkamUzYXc1cC1Ha0VxRlFyRVZjUjJuZzJpd0g3Z0VINA?oc=5",
       "publishedAt": "2026-12-25T12:20:42.000Z",
+      "popularityScore": 70
+    },
+    {
+      "id": "dfc26060b0c9",
+      "title": "Banks report cyber breaches; RBI rules require reporting within six hours",
+      "category": "cyber-india",
+      "region": "india",
+      "viralScore": 70,
+      "viralArchetype": "Urgent Cyber Alert",
+      "velocityBadge": "🇮🇳 Rising in India",
+      "summaryBullets": [
+        "Source: Google News India Cyber & ISRO (India focus) · Signal: 🇮🇳 Rising in India.",
+        "Security/alert update relevant for users monitoring scams, data leaks, and policy changes."
+      ],
+      "hinglishHook": "Ruko! Agar aap apna phone ya laptop daily use karte ho, toh yeh naya alert — \"Banks report cyber breaches; RBI rules require…\" — bilkul ignore mat karna!",
+      "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
+      "visualIdea": "Dark red alert banner overlay with the headline from Google News India Cyber & ISRO, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
+      "reelScriptOutline": [
+        "0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the Google News India Cyber & ISRO headline.",
+        "10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected (especially Indian users), and 2 exact checks/settings to stay safe right now.",
+        "35-50s Takeaway & CTA: \"Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo.\""
+      ],
+      "sourceName": "Google News India Cyber & ISRO",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNV3AwekxpcnV1b3ZqQ0N1RG54cFRBN0x1bzJPb08yTXZGYzdhU1M3VkRfZTV6eWtfcHN3Ymw2U1FSNTZudHI4RHhaZzRFMGdWNzlyb2daaEhKdS1TdE5BSzk4NEQwSjhiakZYcTAzWEp0aTdteDdpWFAyVGFnVjhzd2FNdmVsTUk0YnAzTk5qUldRWFgxbTVGenNjaHJqSVYzQTM0WVpOZW1Hd0liN1J6Z1UxWU16ZUFnM2ZCcUdBUXlGLUx6TGN6cUw5UW41RlE3aHdMWXNZOHN4eDJwMTRhNlp5NC1EMDRvM0RTZTc2Wnp4ZE5acVZCMQ?oc=5",
+      "publishedAt": "2026-12-26T01:30:01.000Z",
       "popularityScore": 70
     },
     {
