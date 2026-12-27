@@ -146,11 +146,14 @@ function candidateQualityScore(c: RawCandidate): number {
     base -= 10;
   }
 
-  // GitHub velocity boost (+25)
+  // GitHub velocity & mega-star popularity boost
   const starsToday = c.rawMetrics.starsToday ?? 0;
   const stars = c.rawMetrics.stars ?? 0;
   const repoAge = c.rawMetrics.repoAgeDays;
-  if (
+  if (c.category === 'github' && stars >= 10_000) {
+    base += 30;
+    reasons.push(`Mega GitHub ${Math.round(stars / 1000)}k⭐ +30`);
+  } else if (
     c.category === 'github' &&
     (starsToday > 150 || (typeof repoAge === 'number' && repoAge <= 7 && stars >= 120))
   ) {
@@ -303,8 +306,8 @@ export function stageOneFilterAndRank(rawItems: RawCandidate[], maxCandidates = 
 
   merged.sort((a, b) => (b.preScore ?? 0) - (a.preScore ?? 0));
 
-  // 3. Diverse Top 45 selection (max 5 slots per single source + ensure category balance)
-  const MAX_PER_SOURCE = 5;
+  // 3. Diverse Top N selection (allow up to 8 slots per source when building broader 48h pool)
+  const MAX_PER_SOURCE = maxCandidates > 50 ? 9 : 5;
   const sourceCounts = new Map<string, number>();
   const selected: RawCandidate[] = [];
   const selectedIds = new Set<string>();

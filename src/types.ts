@@ -18,6 +18,10 @@ export type ViralArchetype =
   | 'Secret AI Tool'
   | 'India Spotlight';
 
+export type TimeWindow = 'all' | '30m' | '6h' | '24h' | '48h';
+
+export type SortMode = 'viral' | 'popular' | 'latest';
+
 export interface ViralTopicCard {
   id: string;
   title: string;
@@ -35,6 +39,14 @@ export interface ViralTopicCard {
   sourceUrl: string;
   relatedSources?: { name: string; url: string }[];
   publishedAt: string;
+  popularityMetrics?: {
+    stars?: number;
+    starsToday?: number;
+    points?: number;
+    upvotes?: number;
+    likes?: number;
+  };
+  popularityScore?: number;
 }
 
 export interface SourceStatus {
@@ -56,6 +68,7 @@ export interface ViralFeedPayload {
   totalCandidatesPassed: number;
   sourceStatuses: SourceStatus[];
   cards: ViralTopicCard[];
+  archive48h?: ViralTopicCard[];
 }
 
 export interface GitHubDispatchSettings {

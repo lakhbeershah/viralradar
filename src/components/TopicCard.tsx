@@ -114,11 +114,27 @@ export function TopicCard({
           </span>
         </div>
 
-        {/* Velocity Badge */}
-        <div className="flex items-center justify-between gap-2 text-[11px]">
-          <span className="inline-flex items-center rounded-full bg-slate-800/90 border border-slate-700/60 px-2.5 py-0.5 font-medium text-slate-200 truncate">
-            {card.velocityBadge}
-          </span>
+        {/* Velocity & Star Popularity Badge */}
+        <div className="flex flex-wrap items-center justify-between gap-1.5 text-[11px]">
+          <div className="flex flex-wrap items-center gap-1.5 min-w-0">
+            <span className="inline-flex items-center rounded-full bg-slate-800/90 border border-slate-700/60 px-2.5 py-0.5 font-medium text-slate-200 truncate">
+              {card.velocityBadge}
+            </span>
+            {card.popularityMetrics?.stars && card.popularityMetrics.stars >= 500 && (
+              <span
+                className={`inline-flex items-center rounded-full border px-2 py-0.5 font-mono text-[10.5px] font-bold tabular-nums ${
+                  card.popularityMetrics.stars >= 10_000
+                    ? 'border-amber-400/50 bg-amber-500/15 text-amber-200'
+                    : 'border-violet-400/35 bg-violet-500/10 text-violet-200'
+                }`}
+                title={`${card.popularityMetrics.stars.toLocaleString()} total GitHub stars`}
+              >
+                ⭐ {card.popularityMetrics.stars >= 1000
+                  ? `${(card.popularityMetrics.stars / 1000).toFixed(1)}k`
+                  : card.popularityMetrics.stars}
+              </span>
+            )}
+          </div>
           {isFilmed && (
             <span className="shrink-0 inline-flex items-center gap-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 text-[10px] font-semibold text-emerald-300">
               <CheckCircle2 className="h-3 w-3" /> Filmed

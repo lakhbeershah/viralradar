@@ -76,6 +76,21 @@ export function formatTextReport(payload: ViralFeedPayload): string {
     lines.push('');
   });
 
+  if (payload.archive48h && payload.archive48h.length > 0) {
+    const mega48h = [...payload.archive48h]
+      .sort((a, b) => (b.popularityScore ?? b.viralScore) - (a.popularityScore ?? a.viralScore))
+      .slice(0, 12);
+    lines.push('48-HOUR MEGA-VIRAL & MOST POPULAR LEADERBOARD');
+    lines.push(subDivider);
+    mega48h.forEach((c, idx) => {
+      const stars = c.popularityMetrics?.stars ? ` | ⭐ ${c.popularityMetrics.stars.toLocaleString()} stars` : '';
+      lines.push(
+        `${String(idx + 1).padStart(2, '0')}. [${c.viralScore}] ${c.title}${stars} (${c.sourceName}) -> ${c.sourceUrl}`,
+      );
+    });
+    lines.push('');
+  }
+
   lines.push('SOURCE HEALTH TELEMETRY');
   lines.push(subDivider);
   for (const s of payload.sourceStatuses) {

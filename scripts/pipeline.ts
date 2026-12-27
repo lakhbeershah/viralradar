@@ -60,7 +60,7 @@ export async function runIngestion(rootDir: string = process.cwd()): Promise<Vir
     console.log(`  [${tag}] ${status.name}: ${extra}`);
   }
 
-  const stageOne = stageOneFilterAndRank(rawItems, 45);
+  const stageOne = stageOneFilterAndRank(rawItems, 75);
   console.log(`[ViralRadar] Stage 1 selected ${stageOne.length} diverse high-velocity candidates.`);
 
   const dataDir = path.join(rootDir, 'data');
@@ -71,7 +71,7 @@ export async function runIngestion(rootDir: string = process.cwd()): Promise<Vir
   const cachePath = path.join(dataDir, 'history-cache.json');
   const existingCache = await readHistoryCache(cachePath);
 
-  const { cards, engineMode, llmModel, updatedCache } = await curateViralTopics(stageOne, existingCache);
+  const { cards, archive48h, engineMode, llmModel, updatedCache } = await curateViralTopics(stageOne, existingCache);
 
   const payload: ViralFeedPayload = {
     generatedAt: new Date().toISOString(),
@@ -83,6 +83,7 @@ export async function runIngestion(rootDir: string = process.cwd()): Promise<Vir
     totalCandidatesPassed: stageOne.length,
     sourceStatuses,
     cards,
+    archive48h,
   };
 
   const jsonPath = path.join(publicDataDir, 'viral-feed.json');
@@ -96,7 +97,7 @@ export async function runIngestion(rootDir: string = process.cwd()): Promise<Vir
 
   const elapsed = ((Date.now() - startedAt) / 1000).toFixed(1);
   console.log(
-    `[ViralRadar] Saved ${cards.length} curated Reel cards (${engineMode}) in ${elapsed}s -> public/data/viral-feed.json & .txt`,
+    `[ViralRadar] Saved ${cards.length} top Reel cards + ${archive48h.length} 48h archive items (${engineMode}) in ${elapsed}s -> public/data/viral-feed.json & .txt`,
   );
 
   return payload;

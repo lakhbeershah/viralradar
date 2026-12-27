@@ -11,9 +11,18 @@ import { TopicCard } from './components/TopicCard';
 import type {
   CategoryFilter,
   GitHubDispatchSettings,
+  SortMode,
+  TimeWindow,
   ViralFeedPayload,
   ViralTopicCard,
 } from './types';
+
+const TIME_WINDOW_MS: Record<Exclude<TimeWindow, 'all'>, number> = {
+  '30m': 30 * 60_000,
+  '6h': 6 * 3_600_000,
+  '24h': 24 * 3_600_000,
+  '48h': 48 * 3_600_000,
+};
 import { buildFullScriptText, downloadTextFile } from './utils/format';
 import {
   clearDispatchSettings,
@@ -53,8 +62,9 @@ export default function App() {
   const [localDevAvailable, setLocalDevAvailable] = useState(false);
 
   const [activeCategory, setActiveCategory] = useState<CategoryFilter>('all');
+  const [timeWindow, setTimeWindow] = useState<TimeWindow>('48h');
+  const [sortMode, setSortMode] = useState<SortMode>('viral');
   const [indiaOnly, setIndiaOnly] = useState(false);
-  const [last6HoursOnly, setLast6HoursOnly] = useState(false);
   const [score85Only, setScore85Only] = useState(false);
   const [showHidden, setShowHidden] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
@@ -142,10 +152,48 @@ export default function App() {
       });
   }, [fetchFeed]);
 
-  const allCards = feed?.cards ?? [];
+  // Unified deduplicated pool combining Top 24 cards + broader 48h archive (including mega-star GitHub repos)
+  const allCards = useMemo(() => {
+    const primary = feed?.cards ?? [];
+    const archive = feed?.archive48h ?? [];
+    if (archive.length === 0) return primary;
+    const byId = new Map<string, ViralTopicCard>();
+    for (const c of [...primary, ...archive]) {
+      const key = c.sourceUrl.toLowerCase();
+      const prev = byId.get(key);
+      if (!prev || (c.popularityScore ?? c.viralScore) > (prev.popularityScore ?? prev.viralScore)) {
+        byId.set(key, c);
+      }
+    }
+    return Array.from(byId.values());
+  }, [feed]);
 
-  // Category counts (excluding filmed unless showHidden is active)
+  const matchesNonTimeFilters = useCallback(
+    (card: ViralTopicCard, ignoreCategory = false) => {
+      if (!showHidden && filmedIds.has(card.id)) return false;
+      if (!ignoreCategory && activeCategory !== 'all' && card.category !== activeCategory) return false;
+      if (indiaOnly && card.region !== 'india') return false;
+      if (score85Only && card.viralScore < 85) return false;
+      const q = searchQuery.trim().toLowerCase();
+      if (q) {
+        const hay = `${card.title} ${(card.summaryBullets ?? []).join(' ')} ${card.hinglishHook} ${card.sourceName} ${card.viralArchetype} ${card.visualIdea} ${card.whyItCanGoViral} ${card.category}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    },
+    [showHidden, filmedIds, activeCategory, indiaOnly, score85Only, searchQuery],
+  );
+
+  const isInTimeWindow = useCallback((card: ViralTopicCard, win: TimeWindow, nowMs: number) => {
+    if (win === 'all') return true;
+    const ts = new Date(card.publishedAt).getTime();
+    if (Number.isNaN(ts)) return false;
+    return nowMs - ts <= TIME_WINDOW_MS[win];
+  }, []);
+
+  // Category counts inside active time window
   const categoryCounts = useMemo(() => {
+    const nowMs = Date.now();
     const counts: Record<CategoryFilter, number> = {
       all: 0,
       'ai-tech': 0,
@@ -156,30 +204,63 @@ export default function App() {
       breaking: 0,
     };
     for (const c of allCards) {
-      if (!showHidden && filmedIds.has(c.id)) continue;
+      if (!isInTimeWindow(c, timeWindow, nowMs)) continue;
+      if (!matchesNonTimeFilters(c, true)) continue;
       counts.all++;
       counts[c.category] = (counts[c.category] ?? 0) + 1;
     }
     return counts;
-  }, [allCards, filmedIds, showHidden]);
+  }, [allCards, timeWindow, isInTimeWindow, matchesNonTimeFilters]);
+
+  // Live item counts for each time filter (30m / 6h / 24h / 48h / all)
+  const timeWindowCounts = useMemo(() => {
+    const nowMs = Date.now();
+    const counts: Record<TimeWindow, number> = { '30m': 0, '6h': 0, '24h': 0, '48h': 0, all: 0 };
+    for (const c of allCards) {
+      if (!matchesNonTimeFilters(c, false)) continue;
+      counts.all++;
+      if (isInTimeWindow(c, '48h', nowMs)) counts['48h']++;
+      if (isInTimeWindow(c, '24h', nowMs)) counts['24h']++;
+      if (isInTimeWindow(c, '6h', nowMs)) counts['6h']++;
+      if (isInTimeWindow(c, '30m', nowMs)) counts['30m']++;
+    }
+    return counts;
+  }, [allCards, matchesNonTimeFilters, isInTimeWindow]);
 
   const visibleCards = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
-    const sixHoursAgo = Date.now() - 6 * 3_600_000;
+    const nowMs = Date.now();
+    const filtered = allCards.filter(
+      (card) => isInTimeWindow(card, timeWindow, nowMs) && matchesNonTimeFilters(card, false),
+    );
 
-    return allCards.filter((card) => {
-      if (!showHidden && filmedIds.has(card.id)) return false;
-      if (activeCategory !== 'all' && card.category !== activeCategory) return false;
-      if (indiaOnly && card.region !== 'india') return false;
-      if (score85Only && card.viralScore < 85) return false;
-      if (last6HoursOnly && new Date(card.publishedAt).getTime() < sixHoursAgo) return false;
-      if (q) {
-        const hay = `${card.title} ${(card.summaryBullets ?? []).join(' ')} ${card.hinglishHook} ${card.sourceName} ${card.viralArchetype} ${card.visualIdea} ${card.whyItCanGoViral} ${card.category}`.toLowerCase();
-        if (!hay.includes(q)) return false;
+    return filtered.sort((a, b) => {
+      if (sortMode === 'popular') {
+        const popDiff = (b.popularityScore ?? b.viralScore) - (a.popularityScore ?? a.viralScore);
+        if (popDiff !== 0) return popDiff;
+        return (b.popularityMetrics?.stars ?? 0) - (a.popularityMetrics?.stars ?? 0);
       }
-      return true;
+      if (sortMode === 'latest') {
+        return new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
+      }
+      // Default: viral score descending, tie-break by popularity/stars then recency
+      if (b.viralScore !== a.viralScore) return b.viralScore - a.viralScore;
+      const popDiff = (b.popularityScore ?? 0) - (a.popularityScore ?? 0);
+      if (popDiff !== 0) return popDiff;
+      return new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
     });
-  }, [allCards, showHidden, filmedIds, activeCategory, indiaOnly, score85Only, last6HoursOnly, searchQuery]);
+  }, [allCards, timeWindow, sortMode, isInTimeWindow, matchesNonTimeFilters]);
+
+  const handleTimeWindowChange = useCallback((win: TimeWindow) => {
+    setTimeWindow(win);
+    // In 48h mode, automatically surface Most Popular mega-viral items first (e.g., 14k+ star repos)
+    if (win === '48h') {
+      setSortMode('popular');
+    } else if (win === '30m') {
+      setSortMode('latest');
+    } else {
+      setSortMode('viral');
+    }
+  }, []);
 
   const winnerPool = useMemo(() => {
     const unseenHigh = allCards.filter(
@@ -395,8 +476,9 @@ export default function App() {
 
   const resetAllFilters = () => {
     setActiveCategory('all');
+    setTimeWindow('all');
+    setSortMode('viral');
     setIndiaOnly(false);
-    setLast6HoursOnly(false);
     setScore85Only(false);
     setSearchQuery('');
   };
@@ -428,10 +510,13 @@ export default function App() {
         activeCategory={activeCategory}
         onCategoryChange={setActiveCategory}
         categoryCounts={categoryCounts}
+        timeWindow={timeWindow}
+        onTimeWindowChange={handleTimeWindowChange}
+        timeWindowCounts={timeWindowCounts}
+        sortMode={sortMode}
+        onSortModeChange={setSortMode}
         indiaOnly={indiaOnly}
         onToggleIndia={() => setIndiaOnly((v) => !v)}
-        last6HoursOnly={last6HoursOnly}
-        onToggleLast6Hours={() => setLast6HoursOnly((v) => !v)}
         score85Only={score85Only}
         onToggleScore85={() => setScore85Only((v) => !v)}
         showHidden={showHidden}
@@ -473,11 +558,42 @@ export default function App() {
         ) : visibleCards.length === 0 ? (
           <div className="mx-auto max-w-md rounded-2xl border border-slate-800 bg-slate-900/50 p-10 text-center space-y-3 my-10">
             <SearchX className="h-9 w-9 text-slate-500 mx-auto" />
-            <h2 className="font-display text-lg font-bold text-slate-100">No Reel ideas match these filters</h2>
+            <h2 className="font-display text-lg font-bold text-slate-100">
+              No stories in this {timeWindow !== 'all' ? `${timeWindow} window` : 'filter view'}
+            </h2>
             <p className="text-sm text-slate-400">
-              Try clearing your search or quick toggles — or enable “Show Hidden/Filmed” to view shot topics.
+              {timeWindow === '30m'
+                ? 'Nothing published in the exact last 30 minutes. Widen the window to 6h, 24h, or 48h Most Popular!'
+                : 'Try widening your time window or clearing search/quick toggles.'}
             </p>
-            <div className="flex items-center justify-center gap-2 pt-1">
+            <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
+              {timeWindow !== '6h' && timeWindowCounts['6h'] > 0 && (
+                <button
+                  type="button"
+                  onClick={() => handleTimeWindowChange('6h')}
+                  className="inline-flex items-center gap-1 rounded-lg border border-cyan-400/40 bg-cyan-500/15 px-3 py-2 text-xs font-semibold text-cyan-200 hover:bg-cyan-500/25 transition"
+                >
+                  6h ({timeWindowCounts['6h']})
+                </button>
+              )}
+              {timeWindow !== '24h' && timeWindowCounts['24h'] > 0 && (
+                <button
+                  type="button"
+                  onClick={() => handleTimeWindowChange('24h')}
+                  className="inline-flex items-center gap-1 rounded-lg border border-cyan-400/40 bg-cyan-500/15 px-3 py-2 text-xs font-semibold text-cyan-200 hover:bg-cyan-500/25 transition"
+                >
+                  24h ({timeWindowCounts['24h']})
+                </button>
+              )}
+              {timeWindow !== '48h' && timeWindowCounts['48h'] > 0 && (
+                <button
+                  type="button"
+                  onClick={() => handleTimeWindowChange('48h')}
+                  className="inline-flex items-center gap-1 rounded-lg bg-amber-500/20 border border-amber-400/40 px-3 py-2 text-xs font-bold text-amber-200 hover:bg-amber-500/30 transition"
+                >
+                  ⭐ Top 48h ({timeWindowCounts['48h']})
+                </button>
+              )}
               <button
                 type="button"
                 onClick={resetAllFilters}

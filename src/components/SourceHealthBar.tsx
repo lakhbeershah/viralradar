@@ -31,7 +31,7 @@ export function SourceHealthBar({ feed }: SourceHealthBarProps) {
               </span>
             )}
             <span className="hidden sm:inline text-slate-500">
-              • {feed.totalRawItems} raw items → {feed.totalCandidatesPassed} filtered → {feed.cards.length} top Reel cards
+              • {feed.totalRawItems} raw → {feed.totalCandidatesPassed} filtered → {feed.cards.length} top / {feed.archive48h?.length ?? feed.cards.length} 48h archive
             </span>
           </div>
           <div className="inline-flex items-center gap-1 text-[11px] text-slate-400">

@@ -33,6 +33,14 @@ export interface ViralTopicCard {
   sourceUrl: string;
   relatedSources?: { name: string; url: string }[];
   publishedAt: string; // ISO timestamp
+  popularityMetrics?: {
+    stars?: number;
+    starsToday?: number;
+    points?: number;
+    upvotes?: number;
+    likes?: number;
+  };
+  popularityScore?: number; // Unified virality/star ranking metric for 48h leaderboard
 }
 
 export interface RawMetrics {
@@ -86,6 +94,7 @@ export interface ViralFeedPayload {
   totalCandidatesPassed: number;
   sourceStatuses: SourceStatus[];
   cards: ViralTopicCard[];
+  archive48h?: ViralTopicCard[]; // Broader rolling 48h high-virality pool for 30m/6h/24h/48h filtering
 }
 
 export interface HistoryCacheEntry {

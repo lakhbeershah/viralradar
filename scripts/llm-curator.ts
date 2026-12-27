@@ -245,6 +245,35 @@ function extractSummaryBullets(c: RawCandidate): string[] {
   return bullets.slice(0, 5);
 }
 
+export function computePopularityScore(
+  viralScore: number,
+  metrics?: ViralTopicCard['popularityMetrics'],
+): number {
+  const stars = metrics?.stars ?? 0;
+  const starsToday = metrics?.starsToday ?? 0;
+  const points = metrics?.points ?? 0;
+  const upvotes = metrics?.upvotes ?? 0;
+  const likes = metrics?.likes ?? 0;
+
+  // Logarithmic boost so 14k+ star repos & huge HN/HF spikes lead the "Most Popular" 48h leaderboard
+  const starBoost = stars > 0 ? Math.log10(stars + 1) * 28 : 0;
+  const dailyBoost = starsToday > 0 ? Math.log10(starsToday + 1) * 14 : 0;
+  const socialBoost =
+    points > 0 ? Math.log10(points + 1) * 16 : upvotes > 0 ? Math.log10(upvotes + 1) * 15 : likes > 0 ? Math.log10(likes + 1) * 12 : 0;
+
+  return Math.round(viralScore + starBoost + dailyBoost + socialBoost);
+}
+
+function buildPopularityMetrics(c: RawCandidate): ViralTopicCard['popularityMetrics'] | undefined {
+  const m: NonNullable<ViralTopicCard['popularityMetrics']> = {};
+  if (c.rawMetrics.stars) m.stars = c.rawMetrics.stars;
+  if (c.rawMetrics.starsToday) m.starsToday = c.rawMetrics.starsToday;
+  if (c.rawMetrics.points) m.points = c.rawMetrics.points;
+  if (c.rawMetrics.upvotes) m.upvotes = c.rawMetrics.upvotes;
+  if (c.rawMetrics.likes) m.likes = c.rawMetrics.likes;
+  return Object.keys(m).length > 0 ? m : undefined;
+}
+
 function generateHeuristicCard(c: RawCandidate, variantSeed = 0): ViralTopicCard {
   const archetype = inferArchetype(c);
   const viralScore = computeHeuristicScore(c);
@@ -388,6 +417,7 @@ function generateHeuristicCard(c: RawCandidate, variantSeed = 0): ViralTopicCard
     }
   }
 
+  const popularityMetrics = buildPopularityMetrics(c);
   return {
     id: c.id,
     title: cleanTitle,
@@ -405,6 +435,8 @@ function generateHeuristicCard(c: RawCandidate, variantSeed = 0): ViralTopicCard
     sourceUrl: c.url,
     relatedSources: c.relatedSources,
     publishedAt: c.publishedAt,
+    popularityMetrics,
+    popularityScore: computePopularityScore(viralScore, popularityMetrics),
   };
 }
 
@@ -484,6 +516,7 @@ function sanitizeCard(raw: Record<string, unknown>, fallbackCandidate: RawCandid
       ? raw.sourceUrl
       : fallbackCandidate.url;
 
+  const popularityMetrics = buildPopularityMetrics(fallbackCandidate);
   return {
     id: fallbackCandidate.id,
     title,
@@ -501,6 +534,8 @@ function sanitizeCard(raw: Record<string, unknown>, fallbackCandidate: RawCandid
     sourceUrl,
     relatedSources: fallbackCandidate.relatedSources,
     publishedAt: fallbackCandidate.publishedAt,
+    popularityMetrics,
+    popularityScore: computePopularityScore(viralScore, popularityMetrics),
   };
 }
 
@@ -610,6 +645,7 @@ Rules:
 
 export interface CurationResult {
   cards: ViralTopicCard[];
+  archive48h: ViralTopicCard[];
   engineMode: 'llm' | 'heuristic' | 'hybrid';
   llmModel?: string;
   updatedCache: HistoryCache;
@@ -677,12 +713,18 @@ export async function curateViralTopics(
   };
 
   if (hasLlmKey && toScore.length > 0) {
+    // Cap LLM batch at 45 to avoid token-limit truncation; score remainder deterministically for 48h archive
+    const llmBatch = toScore.slice(0, 45);
+    const overflowBatch = toScore.slice(45);
     try {
-      console.log(`[LLM] Scoring ${toScore.length} new candidates via ${model} (${baseUrl})...`);
-      newlyScoredCards = await callLlmCurator(toScore, apiKey, baseUrl, model);
+      console.log(`[LLM] Scoring ${llmBatch.length} new candidates via ${model} (${baseUrl})...`);
+      newlyScoredCards = await callLlmCurator(llmBatch, apiKey, baseUrl, model);
       if (newlyScoredCards.length > 0) {
         scoredByLlm = true;
         console.log(`[LLM] Returned ${newlyScoredCards.length} curated Reel cards.`);
+        if (overflowBatch.length > 0) {
+          newlyScoredCards.push(...scoreBatchHeuristically(overflowBatch));
+        }
       } else {
         throw new Error('LLM returned 0 valid matched cards');
       }
@@ -714,13 +756,35 @@ export async function curateViralTopics(
     };
   }
 
-  // Combine reused + newly scored + keep strongest fresh cached stories active within 72h
+  // Combine reused + newly scored + retain active 48h cached viral items so 30m/6h/24h/48h filters stay rich
   const combinedByNorm = new Map<string, ViralTopicCard>();
   for (const card of [...newlyScoredCards, ...reusedCards]) {
     const norm = normalizeUrl(card.sourceUrl);
     const prev = combinedByNorm.get(norm);
-    if (!prev || card.viralScore > prev.viralScore) {
-      combinedByNorm.set(norm, card);
+    const pop = card.popularityScore ?? computePopularityScore(card.viralScore, card.popularityMetrics);
+    const enriched: ViralTopicCard = { ...card, popularityScore: pop };
+    if (!prev || enriched.viralScore > prev.viralScore || (enriched.popularityScore ?? 0) > (prev.popularityScore ?? 0)) {
+      combinedByNorm.set(norm, enriched);
+    }
+  }
+
+  // Pull high-virality cached items from the last 48 hours into the archive pool
+  const FORTY_EIGHT_HOURS_MS = 48 * 3_600_000;
+  const archiveByNorm = new Map<string, ViralTopicCard>(combinedByNorm);
+  for (const [norm, entry] of Object.entries(activeEntries)) {
+    if (archiveByNorm.has(norm)) continue;
+    const pubMs = new Date(entry.card.publishedAt).getTime();
+    const seenMs = new Date(entry.lastSeenAt).getTime();
+    const isWithin48h =
+      (Number.isFinite(pubMs) && nowMs - pubMs <= FORTY_EIGHT_HOURS_MS) ||
+      (Number.isFinite(seenMs) && nowMs - seenMs <= FORTY_EIGHT_HOURS_MS);
+    if (isWithin48h && Array.isArray(entry.card.summaryBullets) && entry.card.summaryBullets.length > 0) {
+      archiveByNorm.set(norm, {
+        ...entry.card,
+        popularityScore:
+          entry.card.popularityScore ??
+          computePopularityScore(entry.card.viralScore, entry.card.popularityMetrics),
+      });
     }
   }
 
@@ -728,6 +792,14 @@ export async function curateViralTopics(
     if (b.viralScore !== a.viralScore) return b.viralScore - a.viralScore;
     return new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
   });
+
+  const archive48h = Array.from(archiveByNorm.values())
+    .sort((a, b) => {
+      const popDiff = (b.popularityScore ?? b.viralScore) - (a.popularityScore ?? a.viralScore);
+      if (popDiff !== 0) return popDiff;
+      return b.viralScore - a.viralScore;
+    })
+    .slice(0, 80);
 
   // Drop bland items below 68; keep floor up to 24 if fewer pass strictly
   const strong = allSorted.filter((c) => c.viralScore >= 68);
@@ -789,6 +861,7 @@ export async function curateViralTopics(
 
   return {
     cards: top24,
+    archive48h,
     engineMode,
     llmModel: scoredByLlm ? model : undefined,
     updatedCache: {
