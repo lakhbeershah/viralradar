@@ -82,7 +82,13 @@ function inferArchetype(c: RawCandidate): ViralArchetype {
   if (c.category === 'cyber-india' || /\b(cert-?in|hack|breach|scam|leak|malware|ransomware|zero-?day|vulnerability)\b/.test(text)) {
     return 'Urgent Cyber Alert';
   }
-  if (c.region === 'india' && /\b(india|isro|upi|aadhaar|delhi|meity|jio|airtel|rupee|npci|govt)\b/.test(text)) {
+  if (
+    c.region === 'india' &&
+    (c.sourceName === 'Google Trends India' ||
+      c.sourceName === 'Economic Times Tech' ||
+      c.sourceName === 'MediaNama' ||
+      /\b(india|isro|upi|aadhaar|delhi|meity|jio|airtel|rupee|npci|govt|bank)\b/.test(text))
+  ) {
     return 'India Spotlight';
   }
   if (c.category === 'space-future' || /\b(nasa|isro|mars|moon|rocket|flying car|humanoid|robot|quantum|fusion|spacex)\b/.test(text)) {

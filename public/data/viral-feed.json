@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:45:52.012Z",
+  "generatedAt": "2026-12-27T19:48:52.271Z",
   "engineMode": "heuristic",
   "totalSourcesScanned": 20,
   "sourcesSucceeded": 18,
@@ -11,133 +11,133 @@
       "category": "github",
       "ok": true,
       "itemCount": 20,
-      "durationMs": 573
+      "durationMs": 764
     },
     {
       "name": "GitHub Trending",
       "category": "github",
       "ok": true,
       "itemCount": 13,
-      "durationMs": 1120
+      "durationMs": 2426
     },
     {
       "name": "Hacker News",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 18,
-      "durationMs": 409
+      "durationMs": 7718
     },
     {
       "name": "Techmeme",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 15,
-      "durationMs": 427
+      "durationMs": 1362
     },
     {
       "name": "The Verge",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 210
+      "durationMs": 90
     },
     {
       "name": "TechCrunch",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 15,
-      "durationMs": 146
+      "durationMs": 109
     },
     {
       "name": "Google Official Blog",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 12,
-      "durationMs": 358
+      "durationMs": 719
     },
     {
       "name": "Product Hunt",
       "category": "apps-tools",
       "ok": true,
       "itemCount": 16,
-      "durationMs": 281
+      "durationMs": 100
     },
     {
       "name": "Hugging Face Spaces",
       "category": "apps-tools",
       "ok": true,
       "itemCount": 15,
-      "durationMs": 266
+      "durationMs": 363
     },
     {
       "name": "Space.com",
       "category": "space-future",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 400
+      "durationMs": 1405
     },
     {
       "name": "NASA Breaking News",
       "category": "space-future",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 381
+      "durationMs": 257
     },
     {
       "name": "The Hacker News",
       "category": "cyber-india",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 470
+      "durationMs": 1778
     },
     {
       "name": "BleepingComputer",
       "category": "cyber-india",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 340
+      "durationMs": 149
     },
     {
       "name": "Google News India Cyber & ISRO",
       "category": "cyber-india",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 692
+      "durationMs": 1221
     },
     {
       "name": "BBC Technology",
       "category": "breaking",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 500
+      "durationMs": 182
     },
     {
       "name": "Economic Times Tech",
       "category": "breaking",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 309
+      "durationMs": 200
     },
     {
       "name": "MediaNama",
       "category": "breaking",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 370
+      "durationMs": 194
     },
     {
       "name": "Google Trends India",
       "category": "breaking",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 405
+      "durationMs": 676
     },
     {
       "name": "Reddit r/technology",
       "category": "breaking",
       "ok": false,
       "itemCount": 0,
-      "durationMs": 295,
+      "durationMs": 729,
       "error": "HTTP 403 Blocked"
     },
     {
@@ -145,14 +145,14 @@
       "category": "apps-tools",
       "ok": false,
       "itemCount": 0,
-      "durationMs": 294,
+      "durationMs": 999,
       "error": "HTTP 403 Blocked"
     }
   ],
   "cards": [
     {
       "id": "12e107550e4b",
-      "title": "yushui2022/Moltskin-Browser: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local run…",
+      "title": "yushui2022/Moltskin-Browser: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local…",
       "category": "github",
       "region": "global",
       "viralScore": 88,
@@ -168,11 +168,11 @@
       ],
       "sourceName": "GitHub Trending",
       "sourceUrl": "https://github.com/yushui2022/Moltskin-Browser",
-      "publishedAt": "2026-12-27T19:44:50.628Z"
+      "publishedAt": "2026-12-27T19:48:46.728Z"
     },
     {
       "id": "bb292ec544f9",
-      "title": "sergebulaev/linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co…",
+      "title": "sergebulaev/linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft…",
       "category": "github",
       "region": "global",
       "viralScore": 85,
@@ -188,7 +188,7 @@
       ],
       "sourceName": "GitHub Trending",
       "sourceUrl": "https://github.com/sergebulaev/linkedin-skills",
-      "publishedAt": "2026-12-27T19:44:50.628Z"
+      "publishedAt": "2026-12-27T19:48:46.728Z"
     },
     {
       "id": "3fc02bf81776",
@@ -208,7 +208,7 @@
       ],
       "sourceName": "GitHub Trending",
       "sourceUrl": "https://github.com/google-gemini/demolab",
-      "publishedAt": "2026-12-27T19:44:50.628Z"
+      "publishedAt": "2026-12-27T19:48:46.728Z"
     },
     {
       "id": "d553665ed7a7",
@@ -228,7 +228,7 @@
       ],
       "sourceName": "GitHub Trending",
       "sourceUrl": "https://github.com/NVIDIA/warp",
-      "publishedAt": "2026-12-27T19:44:50.628Z"
+      "publishedAt": "2026-12-27T19:48:46.728Z"
     },
     {
       "id": "c9c4ea141b46",
@@ -237,7 +237,7 @@
       "region": "global",
       "viralScore": 82,
       "viralArchetype": "Big Tech Drop",
-      "velocityBadge": "⚡ 31 pts/hr on HN",
+      "velocityBadge": "⚡ 30 pts/hr on HN",
       "hinglishHook": "Bhai, Hacker News pe abhi sabse badi khabar yeh chal rahi hai: \"Things AI won't do in 2027\"!",
       "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
       "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -257,8 +257,8 @@
       "region": "global",
       "viralScore": 82,
       "viralArchetype": "Big Tech Drop",
-      "velocityBadge": "⚡ 33 pts/hr on HN",
-      "hinglishHook": "Yeh science breakthrough miss mat karna — \"New stool test detects 90% of colorectal cancer…\" — lakhs logon ki life badal sakta hai!",
+      "velocityBadge": "⚡ 38 pts/hr on HN",
+      "hinglishHook": "Yeh science breakthrough miss mat karna — \"New stool test detects 90% of colorectal…\" — lakhs logon ki life badal sakta hai!",
       "whyItCanGoViral": "High-impact science and health breakthroughs trigger strong positive shares across friends and family groups.",
       "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
       "reelScriptOutline": [
@@ -288,7 +288,7 @@
       ],
       "sourceName": "GitHub Trending",
       "sourceUrl": "https://github.com/Thysrael/Horizon",
-      "publishedAt": "2026-12-27T19:44:50.628Z"
+      "publishedAt": "2026-12-27T19:48:46.728Z"
     },
     {
       "id": "be5d4adf3de9",
@@ -297,7 +297,7 @@
       "region": "global",
       "viralScore": 80,
       "viralArchetype": "Big Tech Drop",
-      "velocityBadge": "⚡ 73 pts/hr on HN",
+      "velocityBadge": "⚡ 74 pts/hr on HN",
       "hinglishHook": "Agar AI aur tech follow karte ho, toh \"JSON Huang\" aapki feed mein aaj zaroor aane wala hai!",
       "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
       "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -337,8 +337,8 @@
       "region": "global",
       "viralScore": 80,
       "viralArchetype": "Big Tech Drop",
-      "velocityBadge": "⚡ 29 pts/hr on HN · ⚡ Trending on 2 Sources",
-      "hinglishHook": "Abhi internet pe yeh tech story tezi se viral ho rahi hai — \"Dedicated Cryptanalysis Safeguards for Gemini\" — 30 second mein poori kahani samjho!",
+      "velocityBadge": "⚡ 28 pts/hr on HN · ⚡ Trending on 2 Sources",
+      "hinglishHook": "Everyone in tech is talking about \"Dedicated Cryptanalysis Safeguards for Gemini\" right now — asli scene simple Hinglish mein suno!",
       "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
       "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
       "reelScriptOutline": [
@@ -355,26 +355,6 @@
         }
       ],
       "publishedAt": "2026-12-27T15:01:07.000Z"
-    },
-    {
-      "id": "69a16d7e01bd",
-      "title": "User-fpj/-NSFW-AI-Image-Video-Generator: 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator plat…",
-      "category": "github",
-      "region": "global",
-      "viralScore": 79,
-      "viralArchetype": "Free Open-Source Gem",
-      "velocityBadge": "🔥 +2,377 Stars Today",
-      "hinglishHook": "Agar tech aur coding pasand hai, toh \"User-fpj/-NSFW-AI-Image-Video-Generator\" zaroor dekho — +2,377 stars ke saath internet pe explode ho raha hai!",
-      "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
-      "visualIdea": "Screen-record the GitHub README & demo GIF of User-fpj/-NSFW-AI-Image-Video-Generator, zoom into the live star counter (+2,377 stars), then show a quick split-screen before/after install.",
-      "reelScriptOutline": [
-        "0-10s Hook & Context: \"Agar tech aur coding pasand hai, toh \"User-fpj/-NSFW-AI-Image-Video-Generator\" zaroor dekho — +2,377 stars ke saath internet pe explode ho raha hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
-        "10-35s Core Breakdown/Demo: Show what User-fpj/-NSFW-AI-Image-Video-Generator actually replaces, scroll through 2-3 killer features in its README, and highlight zero subscription cost.",
-        "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
-      ],
-      "sourceName": "GitHub Breakout API",
-      "sourceUrl": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-      "publishedAt": "2026-12-26T18:25:56Z"
     },
     {
       "id": "f867408aef56",
@@ -394,7 +374,7 @@
       ],
       "sourceName": "Hugging Face Spaces",
       "sourceUrl": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
-      "publishedAt": "2026-12-27T19:44:49.645Z"
+      "publishedAt": "2026-12-27T19:48:44.682Z"
     },
     {
       "id": "bca303e7fc2f",
@@ -414,7 +394,7 @@
       ],
       "sourceName": "Hugging Face Spaces",
       "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-      "publishedAt": "2026-12-27T19:44:49.645Z"
+      "publishedAt": "2026-12-27T19:48:44.682Z"
     },
     {
       "id": "82a9533c7c96",
@@ -434,7 +414,7 @@
       ],
       "sourceName": "Hugging Face Spaces",
       "sourceUrl": "https://huggingface.co/spaces/Poij3012/Myspace",
-      "publishedAt": "2026-12-27T19:44:49.645Z"
+      "publishedAt": "2026-12-27T19:48:44.682Z"
     },
     {
       "id": "1bb9c8a61dfa",
@@ -454,11 +434,11 @@
       ],
       "sourceName": "Hugging Face Spaces",
       "sourceUrl": "https://huggingface.co/spaces/facebook/ActionMeshV2",
-      "publishedAt": "2026-12-27T19:44:49.645Z"
+      "publishedAt": "2026-12-27T19:48:44.682Z"
     },
     {
       "id": "5eff8b03abbd",
-      "title": "Wan_2.2_I2V_14B_Custom_Lora (Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora): Live interactive gradio demo trending right now on Hugging Face Sp…",
+      "title": "Wan_2.2_I2V_14B_Custom_Lora (Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora): Live interactive gradio demo trending right now on Hugging Face…",
       "category": "apps-tools",
       "region": "global",
       "viralScore": 76,
@@ -474,7 +454,7 @@
       ],
       "sourceName": "Hugging Face Spaces",
       "sourceUrl": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
-      "publishedAt": "2026-12-27T19:44:49.645Z"
+      "publishedAt": "2026-12-27T19:48:44.682Z"
     },
     {
       "id": "19b4133537e3",
@@ -484,7 +464,7 @@
       "viralScore": 75,
       "viralArchetype": "Big Tech Drop",
       "velocityBadge": "🚨 Fresh < 2h ago",
-      "hinglishHook": "Agar AI aur tech follow karte ho, toh \"Google says it’s adding guardrails to prevent G…\" aapki feed mein aaj zaroor aane wala hai!",
+      "hinglishHook": "Agar AI aur tech follow karte ho, toh \"Google says it’s adding guardrails to prevent…\" aapki feed mein aaj zaroor aane wala hai!",
       "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
       "visualIdea": "Fast zoom onto the TechCrunch article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
       "reelScriptOutline": [
@@ -563,6 +543,26 @@
       "publishedAt": "2026-12-24T16:40:54.000Z"
     },
     {
+      "id": "6365d75957c4",
+      "title": "adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "category": "github",
+      "region": "global",
+      "viralScore": 74,
+      "viralArchetype": "Free Open-Source Gem",
+      "velocityBadge": "🔥 +328 Stars Today",
+      "hinglishHook": "Developers ne chupchaap \"adaptyteam/paywall-expert\" bana diya hai, aur sirf kuch dino mein +328 stars cross kar gaya!",
+      "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
+      "visualIdea": "Screen-record the GitHub README & demo GIF of adaptyteam/paywall-expert, zoom into the live star counter (+328 stars), then show a quick split-screen before/after install.",
+      "reelScriptOutline": [
+        "0-10s Hook & Context: \"Developers ne chupchaap \"adaptyteam/paywall-expert\" bana diya hai, aur sirf kuch dino mein +328 stars cross kar gaya!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
+        "10-35s Core Breakdown/Demo: Show what adaptyteam/paywall-expert actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.",
+        "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
+      ],
+      "sourceName": "GitHub Breakout API",
+      "sourceUrl": "https://github.com/adaptyteam/paywall-expert",
+      "publishedAt": "2026-12-24T01:17:11Z"
+    },
+    {
       "id": "3f4e1e90f628",
       "title": "Rogers warns of data breach impacting internet and TV customers",
       "category": "cyber-india",
@@ -588,15 +588,15 @@
       "category": "breaking",
       "region": "india",
       "viralScore": 71,
-      "viralArchetype": "Big Tech Drop",
+      "viralArchetype": "India Spotlight",
       "velocityBadge": "📈 200+ searches",
-      "hinglishHook": "Abhi internet pe yeh tech story tezi se viral ho rahi hai — \"japan smfg yes bank\" — 30 second mein poori kahani samjho!",
-      "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
-      "visualIdea": "Fast zoom onto the Google Trends India article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
+      "hinglishHook": "India se abhi ek bada tech update aaya hai — \"japan smfg yes bank\" — aur iska direct asar aapke phone pe pad sakta hai!",
+      "whyItCanGoViral": "Hyper-relevant India stories (policy, UPI, ISRO, Indian startups, consumer tech) trigger strong comment debates and fast regional algorithmic push.",
+      "visualIdea": "Clean India flag accent pill over the Google Trends India headline card, cut between key facts on bold kinetic subtitles, and finish with a crisp summary slide.",
       "reelScriptOutline": [
-        "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
-        "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
-        "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
+        "0-10s Hook & Context: Fast-paced breaking-news opening referencing the India impact from Google Trends India.",
+        "10-35s Core Breakdown/Demo: Explain what happened, why it matters for Indian creators/consumers/students, and one surprising number or rule from the report.",
+        "35-50s Takeaway & CTA: \"Is move ko 10 mein se kitne number doge? Comments mein debate shuru karo!\""
       ],
       "sourceName": "Google Trends India",
       "sourceUrl": "https://trends.google.com/trending/rss?geo=IN",

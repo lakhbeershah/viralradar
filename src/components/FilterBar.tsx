@@ -46,7 +46,7 @@ export const FilterBar = forwardRef<HTMLInputElement, FilterBarProps>(function F
   return (
     <section className="w-full max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-3 space-y-3">
       {/* Category Tabs */}
-      <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+      <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 pb-1">
         {CATEGORY_TABS.map((tab) => {
           const isActive = activeCategory === tab.id;
           const count = categoryCounts[tab.id] ?? 0;
@@ -55,16 +55,17 @@ export const FilterBar = forwardRef<HTMLInputElement, FilterBarProps>(function F
               key={tab.id}
               type="button"
               onClick={() => onCategoryChange(tab.id)}
-              className={`shrink-0 inline-flex items-center gap-2 rounded-xl border px-3 py-2 text-xs sm:text-[13px] font-semibold transition ${
+              className={`shrink-0 inline-flex items-center gap-1.5 rounded-xl border px-2.5 sm:px-3 py-1.5 text-xs font-semibold transition ${
                 isActive
                   ? 'border-emerald-400/50 bg-emerald-500/15 text-emerald-200 shadow-sm shadow-emerald-500/15'
                   : 'border-slate-800 bg-slate-900/70 text-slate-300 hover:border-slate-700 hover:bg-slate-800/80 hover:text-white'
               }`}
             >
               <span aria-hidden="true">{tab.emoji}</span>
-              <span className="whitespace-nowrap">{tab.label}</span>
+              <span className="whitespace-nowrap 2xl:hidden">{tab.shortLabel}</span>
+              <span className="whitespace-nowrap hidden 2xl:inline">{tab.label}</span>
               <span
-                className={`rounded-md px-1.5 py-0.5 text-[11px] font-mono tabular-nums ${
+                className={`rounded-md px-1.5 py-0.5 text-[10.5px] font-mono tabular-nums ${
                   isActive ? 'bg-emerald-400/20 text-emerald-200' : 'bg-slate-800 text-slate-400'
                 }`}
               >

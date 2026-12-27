@@ -2,7 +2,7 @@ import { normalizeUrl } from './http.ts';
 import type { RawCandidate } from './types.ts';
 
 const NOISE_BLACKLIST_RE =
-  /\b(quarterly earnings|q1\b|q2\b|q3\b|q4\s+results?|appoints\s+cfo|webinar|whitepaper|white paper|sponsored|stock dividend|minor bugfix|minor bug fix|earnings call|fiscal year|investor relations|press release:\s*board)\b/i;
+  /\b(quarterly earnings|q1\b|q2\b|q3\b|q4\s+results?|appoints\s+cfo|webinar|whitepaper|white paper|sponsored|stock dividend|minor bugfix|minor bug fix|earnings call|fiscal year|investor relations|press release:\s*board|nsfw|porn|hentai|explicit\s+content|onlyfans)\b/i;
 
 const HIGH_ENGAGEMENT_PATTERNS: { re: RegExp; label: string }[] = [
   { re: /\bopen[- ]source\b/i, label: 'open-source' },

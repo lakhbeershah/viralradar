@@ -171,7 +171,7 @@ export function ScriptModal({
         </div>
 
         {/* Body */}
-        <div className="p-5 sm:p-6 space-y-5">
+        <div className="p-4 sm:p-5 space-y-4">
           {/* Badges & Score */}
           <div className="flex flex-wrap items-center gap-2">
             <span
@@ -225,10 +225,10 @@ export function ScriptModal({
             </p>
           </div>
 
-          {/* 3-Step 45s Script Timeline */}
-          <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-4 sm:p-5 space-y-3.5">
+          {/* 3-Step 45-50s Script Timeline */}
+          <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-4 space-y-3">
             <h3 className="text-xs font-bold uppercase tracking-wider text-slate-300">
-              📝 45-Second Reel Script Outline
+              📝 45–50 Second Reel Script Outline
             </h3>
             <div className="relative space-y-4 pl-6 before:absolute before:left-[9px] before:top-2 before:bottom-2 before:w-px before:bg-slate-700/80">
               {card.reelScriptOutline.map((step, idx) => {

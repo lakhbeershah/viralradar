@@ -122,9 +122,14 @@ export default function App() {
     return fallback;
   }, [feed]);
 
-  // Initial load + detect local Vite dev middleware
+  // Initial load + detect local Vite dev middleware (only on local hosts to avoid 404 on GitHub Pages)
   useEffect(() => {
     void fetchFeed(false);
+    const host = window.location.hostname;
+    const isLocalHost =
+      host === 'localhost' || host === '127.0.0.1' || host === '::1' || host.endsWith('.local');
+    if (!isLocalHost) return;
+
     fetch('/api/health', { cache: 'no-store' })
       .then((res) => (res.ok ? res.json() : null))
       .then((data: { ok?: boolean; mode?: string } | null) => {

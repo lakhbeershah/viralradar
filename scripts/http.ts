@@ -71,7 +71,10 @@ export function stripHtml(input: string | undefined | null): string {
 export function truncate(input: string, maxLen: number): string {
   const clean = input.replace(/\s+/g, ' ').trim();
   if (clean.length <= maxLen) return clean;
-  return `${clean.slice(0, Math.max(0, maxLen - 1)).trimEnd()}…`;
+  const sliced = clean.slice(0, Math.max(0, maxLen - 1));
+  const lastSpace = sliced.lastIndexOf(' ');
+  const trimmed = lastSpace > maxLen * 0.65 ? sliced.slice(0, lastSpace) : sliced;
+  return `${trimmed.replace(/[,;:\-–—]+$/, '').trimEnd()}…`;
 }
 
 export function safeIsoDate(input: string | number | Date | undefined | null): string {

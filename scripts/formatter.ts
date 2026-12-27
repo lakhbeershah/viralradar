@@ -11,8 +11,8 @@ function formatRelativeAge(iso: string, refMs: number): string {
 
 export function formatTextReport(payload: ViralFeedPayload): string {
   const refMs = new Date(payload.generatedAt).getTime();
-  const divider = '='.repeat(92);
-  const subDivider = '-'.repeat(92);
+  const divider = '='.repeat(78);
+  const subDivider = '-'.repeat(78);
 
   const lines: string[] = [];
   lines.push(divider);
