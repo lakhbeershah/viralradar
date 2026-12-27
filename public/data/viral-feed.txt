@@ -1,0 +1,537 @@
+============================================================================================
+VIRALRADAR — AI TECH & BREAKING NEWS REEL IDEATION REPORT (GLOBAL + INDIA EDITION)
+============================================================================================
+Generated   : 28 Dec 2026, 1:14 am IST (2026-12-27T19:44:56.905Z)
+Engine Mode : HEURISTIC (Deterministic Heuristic Scorer)
+Sources     : 18/20 live | 248 raw items fetched | 24 top Reel ideas ranked
+============================================================================================
+
+[#01] yushui2022/Moltskin-Browser: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local run…
+Score: 88/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
+Velocity: 🔥 +227 Stars Today | Source: GitHub Trending (0m ago)
+
+  3-SEC HINGLISH HOOK:
+  "Bhai, GitHub pe abhi "yushui2022/Moltskin-Browser" viral ho raha hai — +227 stars mil chuke hain, aur yeh bilkul free open-source hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: "Bhai, GitHub pe abhi "yushui2022/Moltskin-Browser" viral ho raha hai — +227 stars mil chuke hain, aur yeh bilkul free open-source hai!" — flash the GitHub star graph immediately so viewers stop scrolling.
+  2. 10-35s Core Breakdown/Demo: Show what yushui2022/Moltskin-Browser actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.
+  3. 35-50s Takeaway & CTA: "Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Screen-record the GitHub README & demo GIF of yushui2022/Moltskin-Browser, zoom into the live star counter (+227 stars), then show a quick split-screen before/after install.
+
+  WHY IT CAN GO VIRAL:
+  Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.
+
+  PRIMARY SOURCE: https://github.com/yushui2022/Moltskin-Browser
+--------------------------------------------------------------------------------------------
+
+[#02] sergebulaev/linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co…
+Score: 85/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
+Velocity: 🔥 +679 Stars Today | Source: GitHub Trending (0m ago)
+
+  3-SEC HINGLISH HOOK:
+  "Paid apps ko bye bolo — "sergebulaev/linkedin-skills" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: "Paid apps ko bye bolo — "sergebulaev/linkedin-skills" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!" — flash the GitHub star graph immediately so viewers stop scrolling.
+  2. 10-35s Core Breakdown/Demo: Show what sergebulaev/linkedin-skills actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.
+  3. 35-50s Takeaway & CTA: "Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Screen-record the GitHub README & demo GIF of sergebulaev/linkedin-skills, zoom into the live star counter (+679 stars), then show a quick split-screen before/after install.
+
+  WHY IT CAN GO VIRAL:
+  Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.
+
+  PRIMARY SOURCE: https://github.com/sergebulaev/linkedin-skills
+--------------------------------------------------------------------------------------------
+
+[#03] google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos
+Score: 85/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
+Velocity: 🔥 +505 Stars Today | Source: GitHub Trending (0m ago)
+
+  3-SEC HINGLISH HOOK:
+  "Developers ne chupchaap "google-gemini/demolab" bana diya hai, aur sirf kuch dino mein +505 stars cross kar gaya!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: "Developers ne chupchaap "google-gemini/demolab" bana diya hai, aur sirf kuch dino mein +505 stars cross kar gaya!" — flash the GitHub star graph immediately so viewers stop scrolling.
+  2. 10-35s Core Breakdown/Demo: Show what google-gemini/demolab actually replaces, scroll through 2-3 killer features in its README (built in JavaScript), and highlight zero subscription cost.
+  3. 35-50s Takeaway & CTA: "Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Screen-record the GitHub README & demo GIF of google-gemini/demolab, zoom into the live star counter (+505 stars), then show a quick split-screen before/after install.
+
+  WHY IT CAN GO VIRAL:
+  Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.
+
+  PRIMARY SOURCE: https://github.com/google-gemini/demolab
+--------------------------------------------------------------------------------------------
+
+[#04] NVIDIA/warp: A Python framework for GPU-accelerated simulation, robotics, and machine learning.
+Score: 85/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
+Velocity: 🔥 +208 Stars Today | Source: GitHub Trending (0m ago)
+
+  3-SEC HINGLISH HOOK:
+  "Stop scrolling! "NVIDIA/warp" aaj GitHub Trending pe hai (+208 stars) — aur iska use case dekh ke shock reh jaoge!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: "Stop scrolling! "NVIDIA/warp" aaj GitHub Trending pe hai (+208 stars) — aur iska use case dekh ke shock reh jaoge!" — flash the GitHub star graph immediately so viewers stop scrolling.
+  2. 10-35s Core Breakdown/Demo: Show what NVIDIA/warp actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.
+  3. 35-50s Takeaway & CTA: "Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Screen-record the GitHub README & demo GIF of NVIDIA/warp, zoom into the live star counter (+208 stars), then show a quick split-screen before/after install.
+
+  WHY IT CAN GO VIRAL:
+  Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.
+
+  PRIMARY SOURCE: https://github.com/NVIDIA/warp
+--------------------------------------------------------------------------------------------
+
+[#05] Things AI won't do in 2027
+Score: 82/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
+Velocity: ⚡ 32 pts/hr on HN | Source: Hacker News (26m ago)
+
+  3-SEC HINGLISH HOOK:
+  "Bhai, Hacker News pe abhi sabse badi khabar yeh chal rahi hai: "Things AI won't do in 2027"!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
+  2. 10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.
+  3. 35-50s Takeaway & CTA: "Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
+
+  WHY IT CAN GO VIRAL:
+  Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
+
+  PRIMARY SOURCE: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027
+--------------------------------------------------------------------------------------------
+
+[#06] New stool test detects 90% of colorectal cancer cases
+Score: 82/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
+Velocity: ⚡ 33 pts/hr on HN | Source: Hacker News (58m ago)
+
+  3-SEC HINGLISH HOOK:
+  "Yeh science breakthrough miss mat karna — "New stool test detects 90% of colorectal cancer…" — lakhs logon ki life badal sakta hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
+  2. 10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.
+  3. 35-50s Takeaway & CTA: "Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
+
+  WHY IT CAN GO VIRAL:
+  High-impact science and health breakthroughs trigger strong positive shares across friends and family groups.
+
+  PRIMARY SOURCE: https://www.sciencedaily.com/releases/2026/12/261220230524.htm
+--------------------------------------------------------------------------------------------
+
+[#07] Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
+Score: 80/100 (STRONG TREND) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
+Velocity: 🔥 +1,578 Stars Today | Source: GitHub Trending (0m ago)
+
+  3-SEC HINGLISH HOOK:
+  "Kisi ne "Thysrael/Horizon" ko open-source daal diya hai — +1,578 stars already, aur subscription zero!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: "Kisi ne "Thysrael/Horizon" ko open-source daal diya hai — +1,578 stars already, aur subscription zero!" — flash the GitHub star graph immediately so viewers stop scrolling.
+  2. 10-35s Core Breakdown/Demo: Show what Thysrael/Horizon actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.
+  3. 35-50s Takeaway & CTA: "Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Screen-record the GitHub README & demo GIF of Thysrael/Horizon, zoom into the live star counter (+1,578 stars), then show a quick split-screen before/after install.
+
+  WHY IT CAN GO VIRAL:
+  Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.
+
+  PRIMARY SOURCE: https://github.com/Thysrael/Horizon
+--------------------------------------------------------------------------------------------
+
+[#08] JSON Huang: an algorithm for parsing JSON on GPUs
+Score: 80/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
+Velocity: ⚡ 73 pts/hr on HN | Source: Hacker News (2h ago)
+
+  3-SEC HINGLISH HOOK:
+  "Agar AI aur tech follow karte ho, toh "JSON Huang" aapki feed mein aaj zaroor aane wala hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
+  2. 10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.
+  3. 35-50s Takeaway & CTA: "Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
+
+  WHY IT CAN GO VIRAL:
+  Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
+
+  PRIMARY SOURCE: http://chunkofcoal.com/posts/gpu-json/
+--------------------------------------------------------------------------------------------
+
+[#09] Pulling Up the Ladder, Locking Down the Future
+Score: 80/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
+Velocity: ⚡ 69 pts/hr on HN | Source: Hacker News (4h ago)
+
+  3-SEC HINGLISH HOOK:
+  "Yeh update quietly drop hua hai — "Pulling Up the Ladder, Locking Down the Future" — par iska impact bohot bada ho sakta hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
+  2. 10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.
+  3. 35-50s Takeaway & CTA: "Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
+
+  WHY IT CAN GO VIRAL:
+  Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
+
+  PRIMARY SOURCE: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
+--------------------------------------------------------------------------------------------
+
+[#10] Tinyapps.org: catalog of <1.44MB software for Windows and Mac
+Score: 80/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
+Velocity: ⚡ 37 pts/hr on HN | Source: Hacker News (6h ago)
+
+  3-SEC HINGLISH HOOK:
+  "Everyone in tech is talking about "Tinyapps.org" right now — asli scene simple Hinglish mein suno!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
+  2. 10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.
+  3. 35-50s Takeaway & CTA: "Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
+
+  WHY IT CAN GO VIRAL:
+  Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
+
+  PRIMARY SOURCE: https://tinyapps.org/
+--------------------------------------------------------------------------------------------
+
+[#11] User-fpj/-NSFW-AI-Image-Video-Generator: 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator plat…
+Score: 79/100 (STRONG TREND) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
+Velocity: 🔥 +2,377 Stars Today | Source: GitHub Breakout API (1d ago)
+
+  3-SEC HINGLISH HOOK:
+  "Agar tech aur coding pasand hai, toh "User-fpj/-NSFW-AI-Image-Video-Generator" zaroor dekho — +2,377 stars ke saath internet pe explode ho raha hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: "Agar tech aur coding pasand hai, toh "User-fpj/-NSFW-AI-Image-Video-Generator" zaroor dekho — +2,377 stars ke saath internet pe explode ho raha hai!" — flash the GitHub star graph immediately so viewers stop scrolling.
+  2. 10-35s Core Breakdown/Demo: Show what User-fpj/-NSFW-AI-Image-Video-Generator actually replaces, scroll through 2-3 killer features in its README, and highlight zero subscription cost.
+  3. 35-50s Takeaway & CTA: "Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Screen-record the GitHub README & demo GIF of User-fpj/-NSFW-AI-Image-Video-Generator, zoom into the live star counter (+2,377 stars), then show a quick split-screen before/after install.
+
+  WHY IT CAN GO VIRAL:
+  Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.
+
+  PRIMARY SOURCE: https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator
+--------------------------------------------------------------------------------------------
+
+[#12] local-llm-leaderboard (OpenEvals/local-llm-leaderboard): Live interactive static demo trending right now on Hugging Face Spaces.
+Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
+Velocity: 🚀 HF Trend #1208 | Source: Hugging Face Spaces (0m ago)
+
+  3-SEC HINGLISH HOOK:
+  "Yeh secret AI tool abhi zyada logon ko pata nahi hai — "local-llm-leaderboard (OpenEvals/local-llm-lead…" — aur browser mein free try kar sakte ho!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Show the final output first in frame 1, then hit the hook naming "local-llm-leaderboard (OpenEvals/local-llm-lead…".
+  2. 10-35s Core Breakdown/Demo: Walk through 1 real live input -> output demo in 15 seconds and state clearly what is free vs paid.
+  3. 35-50s Takeaway & CTA: "Save kar lo baad mein bhool jaoge! Comment 'TOOL' karo main link pin kar dunga."
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.
+
+  WHY IT CAN GO VIRAL:
+  Secret/free browser-ready tools drive very high "Save" and "Comment LINK" engagement because viewers want to test them immediately.
+
+  PRIMARY SOURCE: https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard
+--------------------------------------------------------------------------------------------
+
+[#13] harness-leaderboard (harness-hub/harness-leaderboard): Live interactive docker demo trending right now on Hugging Face Spaces.
+Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
+Velocity: 🚀 HF Trend #173 | Source: Hugging Face Spaces (0m ago)
+
+  3-SEC HINGLISH HOOK:
+  "Ruko! Ek naya crazy tool mila hai: "harness-leaderboard (harness-hub/harness-leader…". Content creators aur students ke liye seedha cheat code hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Show the final output first in frame 1, then hit the hook naming "harness-leaderboard (harness-hub/harness-leader…".
+  2. 10-35s Core Breakdown/Demo: Walk through 1 real live input -> output demo in 15 seconds and state clearly what is free vs paid.
+  3. 35-50s Takeaway & CTA: "Save kar lo baad mein bhool jaoge! Comment 'TOOL' karo main link pin kar dunga."
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.
+
+  WHY IT CAN GO VIRAL:
+  Secret/free browser-ready tools drive very high "Save" and "Comment LINK" engagement because viewers want to test them immediately.
+
+  PRIMARY SOURCE: https://huggingface.co/spaces/harness-hub/harness-leaderboard
+--------------------------------------------------------------------------------------------
+
+[#14] Myspace (Poij3012/Myspace): Live interactive gradio demo trending right now on Hugging Face Spaces.
+Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
+Velocity: 🚀 HF Trend #149 | Source: Hugging Face Spaces (0m ago)
+
+  3-SEC HINGLISH HOOK:
+  "Agar AI tools use karte ho toh "Myspace (Poij3012/Myspace)" ko miss mat karna — trending charts pe abhi upar bhaag raha hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Show the final output first in frame 1, then hit the hook naming "Myspace (Poij3012/Myspace)".
+  2. 10-35s Core Breakdown/Demo: Walk through 1 real live input -> output demo in 15 seconds and state clearly what is free vs paid.
+  3. 35-50s Takeaway & CTA: "Save kar lo baad mein bhool jaoge! Comment 'TOOL' karo main link pin kar dunga."
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.
+
+  WHY IT CAN GO VIRAL:
+  Secret/free browser-ready tools drive very high "Save" and "Comment LINK" engagement because viewers want to test them immediately.
+
+  PRIMARY SOURCE: https://huggingface.co/spaces/Poij3012/Myspace
+--------------------------------------------------------------------------------------------
+
+[#15] ActionMeshV2 (facebook/ActionMeshV2): Live interactive gradio demo trending right now on Hugging Face Spaces.
+Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
+Velocity: 🚀 HF Trend #135 | Source: Hugging Face Spaces (0m ago)
+
+  3-SEC HINGLISH HOOK:
+  "Aaj ka hidden internet gem: "ActionMeshV2 (facebook/ActionMeshV2)" — 30 seconds mein dekho yeh kya kamaal karta hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Show the final output first in frame 1, then hit the hook naming "ActionMeshV2 (facebook/ActionMeshV2)".
+  2. 10-35s Core Breakdown/Demo: Walk through 1 real live input -> output demo in 15 seconds and state clearly what is free vs paid.
+  3. 35-50s Takeaway & CTA: "Save kar lo baad mein bhool jaoge! Comment 'TOOL' karo main link pin kar dunga."
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.
+
+  WHY IT CAN GO VIRAL:
+  Secret/free browser-ready tools drive very high "Save" and "Comment LINK" engagement because viewers want to test them immediately.
+
+  PRIMARY SOURCE: https://huggingface.co/spaces/facebook/ActionMeshV2
+--------------------------------------------------------------------------------------------
+
+[#16] Wan_2.2_I2V_14B_Custom_Lora (Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora): Live interactive gradio demo trending right now on Hugging Face Sp…
+Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
+Velocity: 🚀 HF Trend #128 | Source: Hugging Face Spaces (0m ago)
+
+  3-SEC HINGLISH HOOK:
+  "Log ghanton waste kar rahe hain, par "Wan_2.2_I2V_14B_Custom_Lora (Ridinthatjawn/Wan_…" yeh kaam seconds mein kar deta hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Show the final output first in frame 1, then hit the hook naming "Wan_2.2_I2V_14B_Custom_Lora (Ridinthatjawn/Wan_…".
+  2. 10-35s Core Breakdown/Demo: Walk through 1 real live input -> output demo in 15 seconds and state clearly what is free vs paid.
+  3. 35-50s Takeaway & CTA: "Save kar lo baad mein bhool jaoge! Comment 'TOOL' karo main link pin kar dunga."
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.
+
+  WHY IT CAN GO VIRAL:
+  Secret/free browser-ready tools drive very high "Save" and "Comment LINK" engagement because viewers want to test them immediately.
+
+  PRIMARY SOURCE: https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora
+--------------------------------------------------------------------------------------------
+
+[#17] Google says it’s adding guardrails to prevent Gemini from weakening cryptography
+Score: 75/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
+Velocity: 🚨 Fresh < 2h ago | Source: TechCrunch (13m ago)
+
+  3-SEC HINGLISH HOOK:
+  "Agar AI aur tech follow karte ho, toh "Google says it’s adding guardrails to prevent G…" aapki feed mein aaj zaroor aane wala hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
+  2. 10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.
+  3. 35-50s Takeaway & CTA: "Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Fast zoom onto the TechCrunch article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
+
+  WHY IT CAN GO VIRAL:
+  Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
+
+  PRIMARY SOURCE: https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/
+--------------------------------------------------------------------------------------------
+
+[#18] 10.75 Lakh Cyber Incidents In Six Months: How AI-Fuelled Cyberattacks Rattled India In 2026
+Score: 74/100 (WATCHLIST) | Archetype: Urgent Cyber Alert | Region: INDIA | Category: CYBER-INDIA
+Velocity: 🇮🇳 Rising in India | Source: Google News India Cyber & ISRO (7h ago)
+
+  3-SEC HINGLISH HOOK:
+  "Warning bhai! Abhi ek bada cyber alert saamne aaya hai: 10.75 Lakh Cyber Incidents In Six Months. 2 minute nikaal ke apna account safe kar lo!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the Google News India Cyber & ISRO headline.
+  2. 10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected (especially Indian users), and 2 exact checks/settings to stay safe right now.
+  3. 35-50s Takeaway & CTA: "Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo."
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Dark red alert banner overlay with the headline from Google News India Cyber & ISRO, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.
+
+  WHY IT CAN GO VIRAL:
+  Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.
+
+  PRIMARY SOURCE: https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM05sUmhaOGIwLTdUV08xV0d5aHE4bXBBU0JTeU5kLWtZZ0NLTGpGQXZLSExHc1pMOUxXQVBzN3YwQUV3YjZZSjJwYnpzV2VaZEF4a2dUdWphMFVZb2VpSVVSUWFwWnpnbk9vaXE1Y09qSHI2VVVCY2g5U0l3U1MwWlZLcDRMSjM4bVNDQUJOWUdMbXgxTllDS0JmT0k2SmJSd3lZbUtYNmhYRkhTdk8yOTBpLVNuNGpwVXhDTURicl9LWWZhUEZJV1IyRlVQRnVzYWZR?oc=5
+--------------------------------------------------------------------------------------------
+
+[#19] India cybersecurity 2026: AI threats rise as CERT-In reports surge in incidents and new regulations take effec
+Score: 74/100 (WATCHLIST) | Archetype: Urgent Cyber Alert | Region: INDIA | Category: CYBER-INDIA
+Velocity: 🇮🇳 Rising in India | Source: Google News India Cyber & ISRO (11h ago)
+
+  3-SEC HINGLISH HOOK:
+  "Ruko! Agar aap apna phone ya laptop daily use karte ho, toh yeh naya alert — "India cybersecurity 2026" — bilkul ignore mat karna!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the Google News India Cyber & ISRO headline.
+  2. 10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected (especially Indian users), and 2 exact checks/settings to stay safe right now.
+  3. 35-50s Takeaway & CTA: "Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo."
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Dark red alert banner overlay with the headline from Google News India Cyber & ISRO, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.
+
+  WHY IT CAN GO VIRAL:
+  Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.
+
+  PRIMARY SOURCE: https://news.google.com/rss/articles/CBMijAJBVV95cUxNLVlGeEczeE5VLW5PN01vUG5IRWpza0pxcVdJR2l0U1RteWlXcVB5SkV3aWF6WEhuZUV0SG9jeldQQzBxMzhOVkhtQlpUeThER21XNnpBWFc1Tk4wZTljVXh0dWR4eUZta2dLU2k3SzRYcVJsM1RrYW5OM1NFS3YwWXdjbTk2eHlKdmJ5d2JkSEhLdWdyU1FjSU1wNXZlMExENWxwX1ZXcjk5NFpKd1o1a3dYcDIzaHczVlVzRnBtMnd1ZWxwRE9RNndoUUxEWS03OERxNTNOeE9EcTBaQUNqbXFjVEJuSmRURkpLRnQ1d2hoWVRBMDlxcFVJYmRmcHptc0U0RUtJajJvTTVz0gGSAkFVX3lxTE5qMTROLXJDWUxubFVuRHZvR0NtZUhTMGZ5S0daQ0FjbksxcW5COFpwR0VvUzdFNHY3ajgtSUZRcDhCWENnbGtGWkVyVGV6SFNrZUFoOXBxdUgyYzNSMHpRbmJqX2p0V1ZoQ3BfNVJUVzhJODRhUEprYXR3dm1PbThIZ2tyc3hOV3RMNmlZc2dWU05uN2E3dzhsT1NpQnZLTVBzcHFnNGFOQnFjelNCMy1TT0hwMUdTUms5NkMxVVB1cXhLbERCbm9hc1RKTVQtVWJ4ZTNGT2RFa1Y5R1U3YU5Day1tWm5sc3JQd0NEVEVlLUI5dlVHUDZPRTc1YnNrLW1rcG80RDJvUDYtemNPT1FvcXc?oc=5
+--------------------------------------------------------------------------------------------
+
+[#20] Sale of Meta smart glasses banned in Netherlands
+Score: 74/100 (WATCHLIST) | Archetype: Big Tech Drop | Region: INDIA | Category: BREAKING
+Velocity: ⚡ Trending on 2 Sources | Source: BBC Technology (3d ago)
+
+  3-SEC HINGLISH HOOK:
+  "Yeh update quietly drop hua hai — "Sale of Meta smart glasses banned in Netherlands" — par iska impact bohot bada ho sakta hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
+  2. 10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.
+  3. 35-50s Takeaway & CTA: "Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Fast zoom onto the BBC Technology article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
+
+  WHY IT CAN GO VIRAL:
+  Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
+
+  PRIMARY SOURCE: https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss
+  CROSS-SOURCES : Economic Times Tech -> https://economictimes.indiatimes.com/tech/technology/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns/articleshow/137015212.cms
+--------------------------------------------------------------------------------------------
+
+[#21] Rogers warns of data breach impacting internet and TV customers
+Score: 73/100 (WATCHLIST) | Archetype: Urgent Cyber Alert | Region: GLOBAL | Category: CYBER-INDIA
+Velocity: ⏱ Fresh < 5h ago | Source: BleepingComputer (4h ago)
+
+  3-SEC HINGLISH HOOK:
+  "Yeh video skip kiya toh dikkat ho sakti hai — "Rogers warns of data breach impacting internet…" ko leke security researchers ne red alert diya hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the BleepingComputer headline.
+  2. 10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected, and 2 exact checks/settings to stay safe right now.
+  3. 35-50s Takeaway & CTA: "Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo."
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Dark red alert banner overlay with the headline from BleepingComputer, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.
+
+  WHY IT CAN GO VIRAL:
+  Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.
+
+  PRIMARY SOURCE: https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/
+--------------------------------------------------------------------------------------------
+
+[#22] japan smfg yes bank
+Score: 71/100 (WATCHLIST) | Archetype: Big Tech Drop | Region: INDIA | Category: BREAKING
+Velocity: 📈 200+ searches | Source: Google Trends India (15m ago)
+
+  3-SEC HINGLISH HOOK:
+  "Abhi internet pe yeh tech story tezi se viral ho rahi hai — "japan smfg yes bank" — 30 second mein poori kahani samjho!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
+  2. 10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.
+  3. 35-50s Takeaway & CTA: "Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Fast zoom onto the Google Trends India article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
+
+  WHY IT CAN GO VIRAL:
+  Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
+
+  PRIMARY SOURCE: https://trends.google.com/trending/rss?geo=IN
+--------------------------------------------------------------------------------------------
+
+[#23] On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica
+Score: 68/100 (WATCHLIST) | Archetype: Future Shock | Region: GLOBAL | Category: SPACE-FUTURE
+Velocity: ⏱ Fresh < 4h ago | Source: Space.com (3h ago)
+
+  3-SEC HINGLISH HOOK:
+  "Space aur future tech lovers ke liye insane news: "On this day in space! Dec. 27, 1984" — aur yeh abhi abhi bahar aaya hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question ("Kya hum iske liye ready hain?").
+  2. 10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.
+  3. 35-50s Takeaway & CTA: "Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Open with dramatic high-contrast B-roll/image from the Space.com release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.
+
+  WHY IT CAN GO VIRAL:
+  Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.
+
+  PRIMARY SOURCE: https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026
+--------------------------------------------------------------------------------------------
+
+[#24] High-flying holiday portrait | Space photo of the day for Dec. 25, 2026
+Score: 68/100 (WATCHLIST) | Archetype: Future Shock | Region: GLOBAL | Category: SPACE-FUTURE
+Velocity: 🌐 Global Momentum | Source: Space.com (2d ago)
+
+  3-SEC HINGLISH HOOK:
+  "Sci-fi movies yaad hain? "High-flying holiday portrait" ab reality ban raha hai — aur visuals dekh ke dimaag hil jayega!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question ("Kya hum iske liye ready hain?").
+  2. 10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.
+  3. 35-50s Takeaway & CTA: "Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Open with dramatic high-contrast B-roll/image from the Space.com release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.
+
+  WHY IT CAN GO VIRAL:
+  Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.
+
+  PRIMARY SOURCE: https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026
+--------------------------------------------------------------------------------------------
+
+SOURCE HEALTH TELEMETRY
+--------------------------------------------------------------------------------------------
+[OK]   GitHub Breakout API              (github      ) — 20 items in 200ms
+[OK]   GitHub Trending                  (github      ) — 13 items in 1304ms
+[OK]   Hacker News                      (ai-tech     ) — 18 items in 7331ms
+[OK]   Techmeme                         (ai-tech     ) — 15 items in 2649ms
+[OK]   The Verge                        (ai-tech     ) — 10 items in 66ms
+[OK]   TechCrunch                       (ai-tech     ) — 15 items in 75ms
+[OK]   Google Official Blog             (ai-tech     ) — 12 items in 932ms
+[OK]   Product Hunt                     (apps-tools  ) — 16 items in 651ms
+[OK]   Hugging Face Spaces              (apps-tools  ) — 15 items in 305ms
+[OK]   Space.com                        (space-future) — 14 items in 1322ms
+[OK]   NASA Breaking News               (space-future) — 10 items in 185ms
+[OK]   The Hacker News                  (cyber-india ) — 14 items in 2064ms
+[OK]   BleepingComputer                 (cyber-india ) — 14 items in 329ms
+[OK]   Google News India Cyber & ISRO   (cyber-india ) — 14 items in 346ms
+[OK]   BBC Technology                   (breaking    ) — 14 items in 276ms
+[OK]   Economic Times Tech              (breaking    ) — 14 items in 104ms
+[OK]   MediaNama                        (breaking    ) — 10 items in 365ms
+[OK]   Google Trends India              (breaking    ) — 10 items in 530ms
+[FAIL] Reddit r/technology              (breaking    ) — Error: HTTP 403 Blocked
+[FAIL] Reddit r/SideProject             (apps-tools  ) — Error: HTTP 403 Blocked
+============================================================================================
+End of ViralRadar report. Generated automatically for fast offline & full-screen review.
