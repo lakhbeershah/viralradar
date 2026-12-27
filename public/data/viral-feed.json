@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:54:38.216Z",
+  "generatedAt": "2026-12-27T19:55:18.299Z",
   "engineMode": "heuristic",
   "totalSourcesScanned": 20,
   "sourcesSucceeded": 18,
@@ -11,133 +11,133 @@
       "category": "github",
       "ok": true,
       "itemCount": 20,
-      "durationMs": 209
+      "durationMs": 1250
     },
     {
       "name": "GitHub Trending",
       "category": "github",
       "ok": true,
       "itemCount": 13,
-      "durationMs": 1405
+      "durationMs": 1391
     },
     {
       "name": "Hacker News",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 18,
-      "durationMs": 8514
+      "durationMs": 541
     },
     {
       "name": "Techmeme",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 15,
-      "durationMs": 1409
+      "durationMs": 159
     },
     {
       "name": "The Verge",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 579
+      "durationMs": 95
     },
     {
       "name": "TechCrunch",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 15,
-      "durationMs": 119
+      "durationMs": 165
     },
     {
       "name": "Google Official Blog",
       "category": "ai-tech",
       "ok": true,
       "itemCount": 12,
-      "durationMs": 1542
+      "durationMs": 193
     },
     {
       "name": "Product Hunt",
       "category": "apps-tools",
       "ok": true,
       "itemCount": 16,
-      "durationMs": 1404
+      "durationMs": 187
     },
     {
       "name": "Hugging Face Spaces",
       "category": "apps-tools",
       "ok": true,
       "itemCount": 15,
-      "durationMs": 521
+      "durationMs": 251
     },
     {
       "name": "Space.com",
       "category": "space-future",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 1315
+      "durationMs": 436
     },
     {
       "name": "NASA Breaking News",
       "category": "space-future",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 1292
+      "durationMs": 198
     },
     {
       "name": "The Hacker News",
       "category": "cyber-india",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 698
+      "durationMs": 557
     },
     {
       "name": "BleepingComputer",
       "category": "cyber-india",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 346
+      "durationMs": 370
     },
     {
       "name": "Google News India Cyber & ISRO",
       "category": "cyber-india",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 606
+      "durationMs": 661
     },
     {
       "name": "BBC Technology",
       "category": "breaking",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 249
+      "durationMs": 363
     },
     {
       "name": "Economic Times Tech",
       "category": "breaking",
       "ok": true,
       "itemCount": 14,
-      "durationMs": 108
+      "durationMs": 320
     },
     {
       "name": "MediaNama",
       "category": "breaking",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 1427
+      "durationMs": 405
     },
     {
       "name": "Google Trends India",
       "category": "breaking",
       "ok": true,
       "itemCount": 10,
-      "durationMs": 503
+      "durationMs": 694
     },
     {
       "name": "Reddit r/technology",
       "category": "breaking",
       "ok": false,
       "itemCount": 0,
-      "durationMs": 1102,
+      "durationMs": 378,
       "error": "HTTP 403 Blocked"
     },
     {
@@ -145,7 +145,7 @@
       "category": "apps-tools",
       "ok": false,
       "itemCount": 0,
-      "durationMs": 1099,
+      "durationMs": 379,
       "error": "HTTP 403 Blocked"
     }
   ],
@@ -259,7 +259,7 @@
       "region": "global",
       "viralScore": 82,
       "viralArchetype": "Big Tech Drop",
-      "velocityBadge": "⚡ 37 pts/hr on HN",
+      "velocityBadge": "⚡ 40 pts/hr on HN",
       "summaryBullets": [
         "Hosted on arnoldkling.substack.com — reached 22 upvotes and 10 comments (~37 pts/hr on Hacker News).",
         "Top HN comment: \"Persuade 14. A homeless person sleeping on the street to move to a shelter' seems like a can, but won't. Not a particular…\"",
@@ -335,7 +335,7 @@
       "region": "global",
       "viralScore": 80,
       "viralArchetype": "Big Tech Drop",
-      "velocityBadge": "⚡ 73 pts/hr on HN",
+      "velocityBadge": "⚡ 72 pts/hr on HN",
       "summaryBullets": [
         "Hosted on chunkofcoal.com — reached 222 upvotes and 50 comments (~72.5 pts/hr on Hacker News).",
         "Top HN comment: \"Hi, I've received quite a few requests for benchmarks against simdjson. The motivation behind this series is to share the…\"",
@@ -360,7 +360,7 @@
       "region": "global",
       "viralScore": 80,
       "viralArchetype": "Big Tech Drop",
-      "velocityBadge": "⚡ 70 pts/hr on HN",
+      "velocityBadge": "⚡ 71 pts/hr on HN",
       "summaryBullets": [
         "Hosted on joshstrange.com — reached 342 upvotes and 150 comments (~70.3 pts/hr on Hacker News).",
         "Top HN comment: \"I got depressed seeing that twitter screenshot of Terrance Tao sitting there asking an open model questions about math. In the…\"",
@@ -416,7 +416,7 @@
       "region": "global",
       "viralScore": 76,
       "viralArchetype": "Secret AI Tool",
-      "velocityBadge": "🚀 HF Trend #1208",
+      "velocityBadge": "🚀 HF Trend #1209",
       "summaryBullets": [
         "Live interactive static demo trending right now on Hugging Face Spaces.",
         "Powered by static SDK on Hugging Face Spaces.",
@@ -442,7 +442,7 @@
       "region": "global",
       "viralScore": 76,
       "viralArchetype": "Secret AI Tool",
-      "velocityBadge": "🚀 HF Trend #173",
+      "velocityBadge": "🚀 HF Trend #174",
       "summaryBullets": [
         "Live interactive docker demo trending right now on Hugging Face Spaces.",
         "Powered by docker SDK on Hugging Face Spaces.",
