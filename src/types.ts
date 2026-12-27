@@ -26,6 +26,7 @@ export interface ViralTopicCard {
   viralScore: number;
   viralArchetype: ViralArchetype;
   velocityBadge: string;
+  summaryBullets: string[];
   hinglishHook: string;
   whyItCanGoViral: string;
   visualIdea: string;

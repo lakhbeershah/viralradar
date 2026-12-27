@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T19:49:25.264Z",
+  "updatedAt": "2026-12-27T19:54:38.209Z",
   "entries": {
     "https://github.com/yushui2022/moltskin-browser": {
       "url": "https://github.com/yushui2022/Moltskin-Browser",
       "normalizedUrl": "https://github.com/yushui2022/moltskin-browser",
       "title": "yushui2022/Moltskin-Browser: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local…",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "12e107550e4b",
         "title": "yushui2022/Moltskin-Browser: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local…",
@@ -15,6 +15,11 @@
         "viralScore": 88,
         "viralArchetype": "Free Open-Source Gem",
         "velocityBadge": "🔥 +227 Stars Today",
+        "summaryBullets": [
+          "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex…",
+          "Primary language: Python.",
+          "Momentum: +227 stars today, 1,053 total stars, 222 forks."
+        ],
         "hinglishHook": "Bhai, GitHub pe abhi \"yushui2022/Moltskin-Browser\" viral ho raha hai — +227 stars mil chuke hain, aur yeh bilkul free open-source hai!",
         "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
         "visualIdea": "Screen-record the GitHub README & demo GIF of yushui2022/Moltskin-Browser, zoom into the live star counter (+227 stars), then show a quick split-screen before/after install.",
@@ -25,7 +30,7 @@
         ],
         "sourceName": "GitHub Trending",
         "sourceUrl": "https://github.com/yushui2022/Moltskin-Browser",
-        "publishedAt": "2026-12-27T19:48:46.728Z"
+        "publishedAt": "2026-12-27T19:54:30.838Z"
       },
       "scoredBy": "heuristic"
     },
@@ -33,8 +38,8 @@
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "normalizedUrl": "https://github.com/sergebulaev/linkedin-skills",
       "title": "sergebulaev/linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft…",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "bb292ec544f9",
         "title": "sergebulaev/linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft…",
@@ -43,6 +48,13 @@
         "viralScore": 85,
         "viralArchetype": "Free Open-Source Gem",
         "velocityBadge": "🔥 +679 Stars Today",
+        "summaryBullets": [
+          "Claude skills for LinkedIn.",
+          "12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing…",
+          "Content engineering by Creative Content Crafts.",
+          "Primary language: Python.",
+          "GitHub traction: +679 stars/day · 7,892 total stars · 1,143 forks."
+        ],
         "hinglishHook": "Paid apps ko bye bolo — \"sergebulaev/linkedin-skills\" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!",
         "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
         "visualIdea": "Screen-record the GitHub README & demo GIF of sergebulaev/linkedin-skills, zoom into the live star counter (+679 stars), then show a quick split-screen before/after install.",
@@ -53,7 +65,7 @@
         ],
         "sourceName": "GitHub Trending",
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills",
-        "publishedAt": "2026-12-27T19:48:46.728Z"
+        "publishedAt": "2026-12-27T19:54:30.838Z"
       },
       "scoredBy": "heuristic"
     },
@@ -61,8 +73,8 @@
       "url": "https://github.com/google-gemini/demolab",
       "normalizedUrl": "https://github.com/google-gemini/demolab",
       "title": "google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "3fc02bf81776",
         "title": "google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos",
@@ -71,6 +83,11 @@
         "viralScore": 85,
         "viralArchetype": "Free Open-Source Gem",
         "velocityBadge": "🔥 +505 Stars Today",
+        "summaryBullets": [
+          "Skills, prompts, and scripts used to build and reproduce Gemini model demos.",
+          "Primary language: JavaScript.",
+          "Momentum: +505 stars today, 11,211 total stars, 691 forks."
+        ],
         "hinglishHook": "Developers ne chupchaap \"google-gemini/demolab\" bana diya hai, aur sirf kuch dino mein +505 stars cross kar gaya!",
         "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
         "visualIdea": "Screen-record the GitHub README & demo GIF of google-gemini/demolab, zoom into the live star counter (+505 stars), then show a quick split-screen before/after install.",
@@ -81,7 +98,7 @@
         ],
         "sourceName": "GitHub Trending",
         "sourceUrl": "https://github.com/google-gemini/demolab",
-        "publishedAt": "2026-12-27T19:48:46.728Z"
+        "publishedAt": "2026-12-27T19:54:30.838Z"
       },
       "scoredBy": "heuristic"
     },
@@ -89,8 +106,8 @@
       "url": "https://github.com/NVIDIA/warp",
       "normalizedUrl": "https://github.com/nvidia/warp",
       "title": "NVIDIA/warp: A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "d553665ed7a7",
         "title": "NVIDIA/warp: A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
@@ -99,6 +116,11 @@
         "viralScore": 85,
         "viralArchetype": "Free Open-Source Gem",
         "velocityBadge": "🔥 +208 Stars Today",
+        "summaryBullets": [
+          "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+          "Primary language: Python.",
+          "Momentum: +208 stars today, 7,988 total stars, 830 forks."
+        ],
         "hinglishHook": "Stop scrolling! \"NVIDIA/warp\" aaj GitHub Trending pe hai (+208 stars) — aur iska use case dekh ke shock reh jaoge!",
         "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
         "visualIdea": "Screen-record the GitHub README & demo GIF of NVIDIA/warp, zoom into the live star counter (+208 stars), then show a quick split-screen before/after install.",
@@ -109,7 +131,7 @@
         ],
         "sourceName": "GitHub Trending",
         "sourceUrl": "https://github.com/NVIDIA/warp",
-        "publishedAt": "2026-12-27T19:48:46.728Z"
+        "publishedAt": "2026-12-27T19:54:30.838Z"
       },
       "scoredBy": "heuristic"
     },
@@ -117,8 +139,8 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
       "normalizedUrl": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
       "title": "New stool test detects 90% of colorectal cancer cases",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "32970d130e13",
         "title": "New stool test detects 90% of colorectal cancer cases",
@@ -126,7 +148,12 @@
         "region": "global",
         "viralScore": 82,
         "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⚡ 38 pts/hr on HN",
+        "velocityBadge": "⚡ 41 pts/hr on HN",
+        "summaryBullets": [
+          "Hosted on sciencedaily.com — reached 47 upvotes and 11 comments (~41.4 pts/hr on Hacker News).",
+          "Top HN comment: \"My government sends you a poo kit for your 50th birthday and then every 2 years after that unsolicited. You put a sample in the…\"",
+          "Source: Hacker News (Global) · Signal: ⚡ 41 pts/hr on HN."
+        ],
         "hinglishHook": "Yeh science breakthrough miss mat karna — \"New stool test detects 90% of colorectal…\" — lakhs logon ki life badal sakta hai!",
         "whyItCanGoViral": "High-impact science and health breakthroughs trigger strong positive shares across friends and family groups.",
         "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -145,8 +172,8 @@
       "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
       "normalizedUrl": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
       "title": "Things AI won't do in 2027",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:48:52.267Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "c9c4ea141b46",
         "title": "Things AI won't do in 2027",
@@ -154,7 +181,12 @@
         "region": "global",
         "viralScore": 82,
         "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⚡ 30 pts/hr on HN",
+        "velocityBadge": "⚡ 37 pts/hr on HN",
+        "summaryBullets": [
+          "Hosted on arnoldkling.substack.com — reached 22 upvotes and 10 comments (~37 pts/hr on Hacker News).",
+          "Top HN comment: \"Persuade 14. A homeless person sleeping on the street to move to a shelter' seems like a can, but won't. Not a particular…\"",
+          "Source: Hacker News (Global) · Signal: ⚡ 37 pts/hr on HN."
+        ],
         "hinglishHook": "Bhai, Hacker News pe abhi sabse badi khabar yeh chal rahi hai: \"Things AI won't do in 2027\"!",
         "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
         "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -173,8 +205,8 @@
       "url": "http://chunkofcoal.com/posts/gpu-json/",
       "normalizedUrl": "http://chunkofcoal.com/posts/gpu-json",
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "be5d4adf3de9",
         "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
@@ -182,7 +214,12 @@
         "region": "global",
         "viralScore": 80,
         "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⚡ 74 pts/hr on HN",
+        "velocityBadge": "⚡ 73 pts/hr on HN",
+        "summaryBullets": [
+          "Hosted on chunkofcoal.com — reached 222 upvotes and 50 comments (~72.5 pts/hr on Hacker News).",
+          "Top HN comment: \"Hi, I've received quite a few requests for benchmarks against simdjson. The motivation behind this series is to share the…\"",
+          "Source: Hacker News (Global) · Signal: ⚡ 73 pts/hr on HN."
+        ],
         "hinglishHook": "Agar AI aur tech follow karte ho, toh \"JSON Huang\" aapki feed mein aaj zaroor aane wala hai!",
         "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
         "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -201,8 +238,8 @@
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
       "normalizedUrl": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
       "title": "Pulling Up the Ladder, Locking Down the Future",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "038576a781ff",
         "title": "Pulling Up the Ladder, Locking Down the Future",
@@ -210,7 +247,12 @@
         "region": "global",
         "viralScore": 80,
         "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⚡ 69 pts/hr on HN",
+        "velocityBadge": "⚡ 70 pts/hr on HN",
+        "summaryBullets": [
+          "Hosted on joshstrange.com — reached 342 upvotes and 150 comments (~70.3 pts/hr on Hacker News).",
+          "Top HN comment: \"I got depressed seeing that twitter screenshot of Terrance Tao sitting there asking an open model questions about math. In the…\"",
+          "Source: Hacker News (Global) · Signal: ⚡ 70 pts/hr on HN."
+        ],
         "hinglishHook": "Yeh update quietly drop hua hai — \"Pulling Up the Ladder, Locking Down the Future\" — par iska impact bohot bada ho sakta hai!",
         "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
         "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -229,8 +271,8 @@
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "normalizedUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "1dba686976cc",
         "title": "Dedicated Cryptanalysis Safeguards for Gemini",
@@ -239,6 +281,11 @@
         "viralScore": 80,
         "viralArchetype": "Big Tech Drop",
         "velocityBadge": "⚡ 28 pts/hr on HN · ⚡ Trending on 2 Sources",
+        "summaryBullets": [
+          "Hosted on deepmind.google — reached 137 upvotes and 158 comments (~28 pts/hr on Hacker News).",
+          "Also covered by 1 more source: Techmeme.",
+          "Source: Hacker News (Global) · Signal: ⚡ 28 pts/hr on HN · ⚡ Trending on 2 Sources."
+        ],
         "hinglishHook": "Everyone in tech is talking about \"Dedicated Cryptanalysis Safeguards for Gemini\" right now — asli scene simple Hinglish mein suno!",
         "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
         "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -263,8 +310,8 @@
       "url": "https://github.com/Thysrael/Horizon",
       "normalizedUrl": "https://github.com/thysrael/horizon",
       "title": "Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "92022399fcc3",
         "title": "Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
@@ -273,6 +320,12 @@
         "viralScore": 80,
         "viralArchetype": "Free Open-Source Gem",
         "velocityBadge": "🔥 +1,578 Stars Today",
+        "summaryBullets": [
+          "📡 Your own AI-powered news radar.",
+          "Generates daily briefings in English & Chinese.",
+          "Primary language: Python.",
+          "Momentum: +1,578 stars today, 20,837 total stars, 2,817 forks."
+        ],
         "hinglishHook": "Kisi ne \"Thysrael/Horizon\" ko open-source daal diya hai — +1,578 stars already, aur subscription zero!",
         "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
         "visualIdea": "Screen-record the GitHub README & demo GIF of Thysrael/Horizon, zoom into the live star counter (+1,578 stars), then show a quick split-screen before/after install.",
@@ -283,7 +336,7 @@
         ],
         "sourceName": "GitHub Trending",
         "sourceUrl": "https://github.com/Thysrael/Horizon",
-        "publishedAt": "2026-12-27T19:48:46.728Z"
+        "publishedAt": "2026-12-27T19:54:30.838Z"
       },
       "scoredBy": "heuristic"
     },
@@ -291,8 +344,8 @@
       "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
       "normalizedUrl": "https://huggingface.co/spaces/openevals/local-llm-leaderboard",
       "title": "local-llm-leaderboard (OpenEvals/local-llm-leaderboard): Live interactive static demo trending right now on Hugging Face Spaces.",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "f867408aef56",
         "title": "local-llm-leaderboard (OpenEvals/local-llm-leaderboard): Live interactive static demo trending right now on Hugging Face Spaces.",
@@ -301,6 +354,12 @@
         "viralScore": 76,
         "viralArchetype": "Secret AI Tool",
         "velocityBadge": "🚀 HF Trend #1208",
+        "summaryBullets": [
+          "Live interactive static demo trending right now on Hugging Face Spaces.",
+          "Powered by static SDK on Hugging Face Spaces.",
+          "1,294 likes with trending score 1208.",
+          "Interactive browser demo ready to test live."
+        ],
         "hinglishHook": "Yeh secret AI tool abhi zyada logon ko pata nahi hai — \"local-llm-leaderboard (OpenEvals/local-llm-lead…\" — aur browser mein free try kar sakte ho!",
         "whyItCanGoViral": "Secret/free browser-ready tools drive very high \"Save\" and \"Comment LINK\" engagement because viewers want to test them immediately.",
         "visualIdea": "Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.",
@@ -311,7 +370,7 @@
         ],
         "sourceName": "Hugging Face Spaces",
         "sourceUrl": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
-        "publishedAt": "2026-12-27T19:48:44.682Z"
+        "publishedAt": "2026-12-27T19:54:29.970Z"
       },
       "scoredBy": "heuristic"
     },
@@ -319,8 +378,8 @@
       "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
       "normalizedUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
       "title": "harness-leaderboard (harness-hub/harness-leaderboard): Live interactive docker demo trending right now on Hugging Face Spaces.",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "bca303e7fc2f",
         "title": "harness-leaderboard (harness-hub/harness-leaderboard): Live interactive docker demo trending right now on Hugging Face Spaces.",
@@ -329,6 +388,12 @@
         "viralScore": 76,
         "viralArchetype": "Secret AI Tool",
         "velocityBadge": "🚀 HF Trend #173",
+        "summaryBullets": [
+          "Live interactive docker demo trending right now on Hugging Face Spaces.",
+          "Powered by docker SDK on Hugging Face Spaces.",
+          "1,125 likes with trending score 173.",
+          "Interactive browser demo ready to test live."
+        ],
         "hinglishHook": "Ruko! Ek naya crazy tool mila hai: \"harness-leaderboard (harness-hub/harness-leader…\". Content creators aur students ke liye seedha cheat code hai!",
         "whyItCanGoViral": "Secret/free browser-ready tools drive very high \"Save\" and \"Comment LINK\" engagement because viewers want to test them immediately.",
         "visualIdea": "Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.",
@@ -339,7 +404,7 @@
         ],
         "sourceName": "Hugging Face Spaces",
         "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-        "publishedAt": "2026-12-27T19:48:44.682Z"
+        "publishedAt": "2026-12-27T19:54:29.970Z"
       },
       "scoredBy": "heuristic"
     },
@@ -347,8 +412,8 @@
       "url": "https://huggingface.co/spaces/Poij3012/Myspace",
       "normalizedUrl": "https://huggingface.co/spaces/poij3012/myspace",
       "title": "Myspace (Poij3012/Myspace): Live interactive gradio demo trending right now on Hugging Face Spaces.",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "82a9533c7c96",
         "title": "Myspace (Poij3012/Myspace): Live interactive gradio demo trending right now on Hugging Face Spaces.",
@@ -357,6 +422,12 @@
         "viralScore": 76,
         "viralArchetype": "Secret AI Tool",
         "velocityBadge": "🚀 HF Trend #149",
+        "summaryBullets": [
+          "Live interactive gradio demo trending right now on Hugging Face Spaces.",
+          "Tags: gradio, mcp-server.",
+          "Powered by gradio SDK on Hugging Face Spaces.",
+          "282 likes with trending score 149."
+        ],
         "hinglishHook": "Agar AI tools use karte ho toh \"Myspace (Poij3012/Myspace)\" ko miss mat karna — trending charts pe abhi upar bhaag raha hai!",
         "whyItCanGoViral": "Secret/free browser-ready tools drive very high \"Save\" and \"Comment LINK\" engagement because viewers want to test them immediately.",
         "visualIdea": "Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.",
@@ -367,7 +438,7 @@
         ],
         "sourceName": "Hugging Face Spaces",
         "sourceUrl": "https://huggingface.co/spaces/Poij3012/Myspace",
-        "publishedAt": "2026-12-27T19:48:44.682Z"
+        "publishedAt": "2026-12-27T19:54:29.970Z"
       },
       "scoredBy": "heuristic"
     },
@@ -375,8 +446,8 @@
       "url": "https://huggingface.co/spaces/facebook/ActionMeshV2",
       "normalizedUrl": "https://huggingface.co/spaces/facebook/actionmeshv2",
       "title": "ActionMeshV2 (facebook/ActionMeshV2): Live interactive gradio demo trending right now on Hugging Face Spaces.",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "1bb9c8a61dfa",
         "title": "ActionMeshV2 (facebook/ActionMeshV2): Live interactive gradio demo trending right now on Hugging Face Spaces.",
@@ -385,6 +456,12 @@
         "viralScore": 76,
         "viralArchetype": "Secret AI Tool",
         "velocityBadge": "🚀 HF Trend #135",
+        "summaryBullets": [
+          "Live interactive gradio demo trending right now on Hugging Face Spaces.",
+          "Tags: gradio, video-to-4D, 4d, animation, mesh.",
+          "Powered by gradio SDK on Hugging Face Spaces.",
+          "142 likes with trending score 135."
+        ],
         "hinglishHook": "Aaj ka hidden internet gem: \"ActionMeshV2 (facebook/ActionMeshV2)\" — 30 seconds mein dekho yeh kya kamaal karta hai!",
         "whyItCanGoViral": "Secret/free browser-ready tools drive very high \"Save\" and \"Comment LINK\" engagement because viewers want to test them immediately.",
         "visualIdea": "Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.",
@@ -395,7 +472,7 @@
         ],
         "sourceName": "Hugging Face Spaces",
         "sourceUrl": "https://huggingface.co/spaces/facebook/ActionMeshV2",
-        "publishedAt": "2026-12-27T19:48:44.682Z"
+        "publishedAt": "2026-12-27T19:54:29.970Z"
       },
       "scoredBy": "heuristic"
     },
@@ -403,8 +480,8 @@
       "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
       "normalizedUrl": "https://huggingface.co/spaces/ridinthatjawn/wan_2.2_i2v_14b_custom_lora",
       "title": "Wan_2.2_I2V_14B_Custom_Lora (Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora): Live interactive gradio demo trending right now on Hugging Face…",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "5eff8b03abbd",
         "title": "Wan_2.2_I2V_14B_Custom_Lora (Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora): Live interactive gradio demo trending right now on Hugging Face…",
@@ -413,6 +490,12 @@
         "viralScore": 76,
         "viralArchetype": "Secret AI Tool",
         "velocityBadge": "🚀 HF Trend #128",
+        "summaryBullets": [
+          "Live interactive gradio demo trending right now on Hugging Face Spaces.",
+          "Tags: gradio, mcp-server.",
+          "Powered by gradio SDK on Hugging Face Spaces.",
+          "317 likes with trending score 128."
+        ],
         "hinglishHook": "Log ghanton waste kar rahe hain, par \"Wan_2.2_I2V_14B_Custom_Lora (Ridinthatjawn/Wan_…\" yeh kaam seconds mein kar deta hai!",
         "whyItCanGoViral": "Secret/free browser-ready tools drive very high \"Save\" and \"Comment LINK\" engagement because viewers want to test them immediately.",
         "visualIdea": "Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.",
@@ -423,7 +506,7 @@
         ],
         "sourceName": "Hugging Face Spaces",
         "sourceUrl": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
-        "publishedAt": "2026-12-27T19:48:44.682Z"
+        "publishedAt": "2026-12-27T19:54:29.970Z"
       },
       "scoredBy": "heuristic"
     },
@@ -431,8 +514,8 @@
       "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
       "normalizedUrl": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
       "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "05d16b15ae8a",
         "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
@@ -441,6 +524,11 @@
         "viralScore": 75,
         "viralArchetype": "Big Tech Drop",
         "velocityBadge": "⚡ Trending on 2 Sources",
+        "summaryBullets": [
+          "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+          "Also covered by 1 more source: BleepingComputer.",
+          "Source: TechCrunch (Global) · Signal: ⚡ Trending on 2 Sources."
+        ],
         "hinglishHook": "Abhi internet pe yeh tech story tezi se viral ho rahi hai — \"Vodafone says cyberattack affected ‘limited…\" — 30 second mein poori kahani samjho!",
         "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
         "visualIdea": "Fast zoom onto the TechCrunch article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -465,8 +553,8 @@
       "url": "https://www.techmeme.com/261227/p10#a261227p10",
       "normalizedUrl": "https://www.techmeme.com/261227/p10",
       "title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff…",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "0b02bef4a44d",
         "title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff…",
@@ -475,6 +563,11 @@
         "viralScore": 75,
         "viralArchetype": "Big Tech Drop",
         "velocityBadge": "🚨 Fresh < 2h ago",
+        "summaryBullets": [
+          "Lawrence Abrams / BleepingComputer: Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on…",
+          "Source: Techmeme (Global) · Signal: 🚨 Fresh < 2h ago.",
+          "Breaking headline — open original source link for full quote & stats before filming."
+        ],
         "hinglishHook": "Yeh science breakthrough miss mat karna — \"Florida's Orlando Health says an attack using…\" — lakhs logon ki life badal sakta hai!",
         "whyItCanGoViral": "High-impact science and health breakthroughs trigger strong positive shares across friends and family groups.",
         "visualIdea": "Fast zoom onto the Techmeme article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -493,8 +586,8 @@
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "normalizedUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "19b4133537e3",
         "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -503,6 +596,11 @@
         "viralScore": 75,
         "viralArchetype": "Big Tech Drop",
         "velocityBadge": "🚨 Fresh < 2h ago",
+        "summaryBullets": [
+          "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+          "Source: TechCrunch (Global) · Signal: 🚨 Fresh < 2h ago.",
+          "Breaking headline — open original source link for full quote & stats before filming."
+        ],
         "hinglishHook": "Agar AI aur tech follow karte ho, toh \"Google says it’s adding guardrails to prevent…\" aapki feed mein aaj zaroor aane wala hai!",
         "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
         "visualIdea": "Fast zoom onto the TechCrunch article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -521,8 +619,8 @@
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "normalizedUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=rss&at_campaign=rss",
       "title": "Sale of Meta smart glasses banned in Netherlands",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "ad061d5d035a",
         "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -531,6 +629,11 @@
         "viralScore": 74,
         "viralArchetype": "Big Tech Drop",
         "velocityBadge": "⚡ Trending on 2 Sources",
+        "summaryBullets": [
+          "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+          "Also covered by 1 more source: Economic Times Tech.",
+          "Source: BBC Technology (India focus) · Signal: ⚡ Trending on 2 Sources."
+        ],
         "hinglishHook": "Yeh update quietly drop hua hai — \"Sale of Meta smart glasses banned in Netherlands\" — par iska impact bohot bada ho sakta hai!",
         "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
         "visualIdea": "Fast zoom onto the BBC Technology article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -555,8 +658,8 @@
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNLVlGeEczeE5VLW5PN01vUG5IRWpza0pxcVdJR2l0U1RteWlXcVB5SkV3aWF6WEhuZUV0SG9jeldQQzBxMzhOVkhtQlpUeThER21XNnpBWFc1Tk4wZTljVXh0dWR4eUZta2dLU2k3SzRYcVJsM1RrYW5OM1NFS3YwWXdjbTk2eHlKdmJ5d2JkSEhLdWdyU1FjSU1wNXZlMExENWxwX1ZXcjk5NFpKd1o1a3dYcDIzaHczVlVzRnBtMnd1ZWxwRE9RNndoUUxEWS03OERxNTNOeE9EcTBaQUNqbXFjVEJuSmRURkpLRnQ1d2hoWVRBMDlxcFVJYmRmcHptc0U0RUtJajJvTTVz0gGSAkFVX3lxTE5qMTROLXJDWUxubFVuRHZvR0NtZUhTMGZ5S0daQ0FjbksxcW5COFpwR0VvUzdFNHY3ajgtSUZRcDhCWENnbGtGWkVyVGV6SFNrZUFoOXBxdUgyYzNSMHpRbmJqX2p0V1ZoQ3BfNVJUVzhJODRhUEprYXR3dm1PbThIZ2tyc3hOV3RMNmlZc2dWU05uN2E3dzhsT1NpQnZLTVBzcHFnNGFOQnFjelNCMy1TT0hwMUdTUms5NkMxVVB1cXhLbERCbm9hc1RKTVQtVWJ4ZTNGT2RFa1Y5R1U3YU5Day1tWm5sc3JQd0NEVEVlLUI5dlVHUDZPRTc1YnNrLW1rcG80RDJvUDYtemNPT1FvcXc?oc=5",
       "normalizedUrl": "https://news.google.com/rss/articles/cbmijajbvv95cuxnlvlgeeczee5vlw5pn01vug5irwpza0pxcvdjr2l0u1rtewlxcvb5skv3awf6wehuzuv0sg9jeldqqzbxmzhovkhtqlpuether21xnnpbwfc1tk4wztljvxh0dwr4euzta2dlu2k3szrycvjsm1rryw5om1nfs3ywwxdjbtk2ehlkdmj5d2jksehldwdyu1fjsu1wnxzlmexenwxwx1zxcjk5nfpkd1o1a3dycdizahczvlvzrnbtmnd1zwxwre9rnndouuxews03oerxntnoee9ectbaqunqbxfjvejusmrurkplrnq1d2howvrbmdlxcfvjymrmchptc0u0rutjajjvttvz0ggsakfvx3lxte5qmtrolxjdwuxubfvurhzvr0ntzuhtmgz5s0daq0fjbksxcw5cofpwr0vvuzdfnhy3ajgtsuzrcdhcwennbgtgwkvyvgv6sfnrzufooxbxdugyyznsmhprbmjqx2p0v1zoq3bfnvjuvzhjodrhuepryxr3dm1pbthiz2tyc3hov3rmnmlzc2dwu05un2e3dzhst1npqnzltvbzchfnngfoqnfjelncmy1tt0hwmudtums5nkmxvvb1cxhlbercbm9hc1rktvqtvwj4ztngt2rfa1y5r1u3yu5day1twm5sc3jqd0nevevllui5dlvhudzprtc1ynnrlw1rcg80rdjvudytemnpt1fvcxc",
       "title": "India cybersecurity 2026: AI threats rise as CERT-In reports surge in incidents and new regulations take effec",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "f9a1d2081aac",
         "title": "India cybersecurity 2026: AI threats rise as CERT-In reports surge in incidents and new regulations take effec",
@@ -565,6 +668,10 @@
         "viralScore": 74,
         "viralArchetype": "Urgent Cyber Alert",
         "velocityBadge": "🇮🇳 Rising in India",
+        "summaryBullets": [
+          "Covered by CNBC TV18 (Google News India Cyber & ISRO).",
+          "Security/alert update relevant for users monitoring scams, data leaks, and policy changes."
+        ],
         "hinglishHook": "Ruko! Agar aap apna phone ya laptop daily use karte ho, toh yeh naya alert — \"India cybersecurity 2026\" — bilkul ignore mat karna!",
         "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
         "visualIdea": "Dark red alert banner overlay with the headline from Google News India Cyber & ISRO, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
@@ -583,8 +690,8 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM05sUmhaOGIwLTdUV08xV0d5aHE4bXBBU0JTeU5kLWtZZ0NLTGpGQXZLSExHc1pMOUxXQVBzN3YwQUV3YjZZSjJwYnpzV2VaZEF4a2dUdWphMFVZb2VpSVVSUWFwWnpnbk9vaXE1Y09qSHI2VVVCY2g5U0l3U1MwWlZLcDRMSjM4bVNDQUJOWUdMbXgxTllDS0JmT0k2SmJSd3lZbUtYNmhYRkhTdk8yOTBpLVNuNGpwVXhDTURicl9LWWZhUEZJV1IyRlVQRnVzYWZR?oc=5",
       "normalizedUrl": "https://news.google.com/rss/articles/cbmi0wfbvv95cuxom05sumhaogiwltduv08xv0d5ahe4bxbbu0jteu5klwtzz0nltgpgqxzlsexhc1pmouxxqvbzn3ywquv3yjzzsjjwynpzv2vazef4a2dudwphmfvzb2vpsvvsuwfwwnpnbk9vaxe1y09qshi2vvvcy2g5u0l3u1mwwlzlcdrmsjm4bvndqujowudmbxgxtllds0jmt0k2smjsd3lzbutynmhyrkhtdk8yotbplvnungpwvxhdturicl9lwwzhuezjv1iyrlvqrnvzywzr",
       "title": "10.75 Lakh Cyber Incidents In Six Months: How AI-Fuelled Cyberattacks Rattled India In 2026",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "8d58618ecc76",
         "title": "10.75 Lakh Cyber Incidents In Six Months: How AI-Fuelled Cyberattacks Rattled India In 2026",
@@ -593,6 +700,10 @@
         "viralScore": 74,
         "viralArchetype": "Urgent Cyber Alert",
         "velocityBadge": "🇮🇳 Rising in India",
+        "summaryBullets": [
+          "Covered by NDTV Profit (Google News India Cyber & ISRO).",
+          "Security/alert update relevant for users monitoring scams, data leaks, and policy changes."
+        ],
         "hinglishHook": "Warning bhai! Abhi ek bada cyber alert saamne aaya hai: 10.75 Lakh Cyber Incidents In Six Months. 2 minute nikaal ke apna account safe kar lo!",
         "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
         "visualIdea": "Dark red alert banner overlay with the headline from Google News India Cyber & ISRO, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
@@ -607,12 +718,47 @@
       },
       "scoredBy": "heuristic"
     },
+    "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter": {
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "normalizedUrl": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "title": "arezoumarita2-spec/ai-image-video-generators-no-filter: Compare AI image and video generators by quality, consistency and cost per result.…",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
+      "card": {
+        "id": "800b32a291bd",
+        "title": "arezoumarita2-spec/ai-image-video-generators-no-filter: Compare AI image and video generators by quality, consistency and cost per result.…",
+        "category": "github",
+        "region": "global",
+        "viralScore": 74,
+        "viralArchetype": "Free Open-Source Gem",
+        "velocityBadge": "🔥 +828 Stars Today",
+        "summaryBullets": [
+          "Compare AI image and video generators by quality, consistency and cost per result.",
+          "Explore the tools and read full reviews at https://aicompanionexplorer.com.",
+          "Topics: ai-image-generator-free, ai-image-generator-online, ai-image-generator-pc, uncensored-ai-image-video-generator.",
+          "Built in open-source stack.",
+          "GitHub traction: +828 stars/day · 2,866 total stars · 5 forks · created ~4d ago."
+        ],
+        "hinglishHook": "Agar tech aur coding pasand hai, toh \"arezoumarita2-spec/ai-image-video-generators-no…\" zaroor dekho — +828 stars ke saath internet pe explode ho raha hai!",
+        "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
+        "visualIdea": "Screen-record the GitHub README & demo GIF of arezoumarita2-spec/ai-image-video-generators-no…, zoom into the live star counter (+828 stars), then show a quick split-screen before/after install.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: \"Agar tech aur coding pasand hai, toh \"arezoumarita2-spec/ai-image-video-generators-no…\" zaroor dekho — +828 stars ke saath internet pe explode ho raha hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
+          "10-35s Core Breakdown/Demo: Show what arezoumarita2-spec/ai-image-video-generators-no… actually replaces, scroll through 2-3 killer features in its README, and highlight zero subscription cost.",
+          "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
+        ],
+        "sourceName": "GitHub Breakout API",
+        "sourceUrl": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+        "publishedAt": "2026-12-24T08:52:02Z"
+      },
+      "scoredBy": "heuristic"
+    },
     "https://github.com/jualatikah/rob": {
       "url": "https://github.com/jualatikah/rob",
       "normalizedUrl": "https://github.com/jualatikah/rob",
       "title": "jualatikah/rob: New breakout open-source project gaining rapid developer traction on GitHub.",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "047f334f6471",
         "title": "jualatikah/rob: New breakout open-source project gaining rapid developer traction on GitHub.",
@@ -621,11 +767,17 @@
         "viralScore": 74,
         "viralArchetype": "Free Open-Source Gem",
         "velocityBadge": "🔥 +547 Stars Today",
-        "hinglishHook": "Agar tech aur coding pasand hai, toh \"jualatikah/rob\" zaroor dekho — +547 stars ke saath internet pe explode ho raha hai!",
+        "summaryBullets": [
+          "New breakout open-source project gaining rapid developer traction on GitHub.",
+          "Topics: rob-run-cheat-overlay.",
+          "Gained 2,319 stars and 3 forks in 4 days (~547 stars/day).",
+          "Tech stack: Built primarily in CSS (open-source)."
+        ],
+        "hinglishHook": "Bhai, GitHub pe abhi \"jualatikah/rob\" viral ho raha hai — +547 stars mil chuke hain, aur yeh bilkul free open-source hai!",
         "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
         "visualIdea": "Screen-record the GitHub README & demo GIF of jualatikah/rob, zoom into the live star counter (+547 stars), then show a quick split-screen before/after install.",
         "reelScriptOutline": [
-          "0-10s Hook & Context: \"Agar tech aur coding pasand hai, toh \"jualatikah/rob\" zaroor dekho — +547 stars ke saath internet pe explode ho raha hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
+          "0-10s Hook & Context: \"Bhai, GitHub pe abhi \"jualatikah/rob\" viral ho raha hai — +547 stars mil chuke hain, aur yeh bilkul free open-source hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
           "10-35s Core Breakdown/Demo: Show what jualatikah/rob actually replaces, scroll through 2-3 killer features in its README (built in CSS), and highlight zero subscription cost.",
           "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
         ],
@@ -639,8 +791,8 @@
       "url": "https://github.com/vunokfertoas/codex-jailbreak",
       "normalizedUrl": "https://github.com/vunokfertoas/codex-jailbreak",
       "title": "vunokfertoas/codex-jailbreak: Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek…",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "b02abcae9959",
         "title": "vunokfertoas/codex-jailbreak: Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek…",
@@ -649,11 +801,17 @@
         "viralScore": 74,
         "viralArchetype": "Free Open-Source Gem",
         "velocityBadge": "🔥 +274 Stars Today",
-        "hinglishHook": "Bhai, GitHub pe abhi \"vunokfertoas/codex-jailbreak\" viral ho raha hai — +274 stars mil chuke hain, aur yeh bilkul free open-source hai!",
+        "summaryBullets": [
+          "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。.",
+          "Topics: ai-jailbreak, codex, codex-cli, codex-jailbreak, jailbreak, llm-security.",
+          "Gained 1,616 stars and 25 forks in 6 days (~274 stars/day).",
+          "Tech stack: Built primarily in Python (open-source)."
+        ],
+        "hinglishHook": "Paid apps ko bye bolo — \"vunokfertoas/codex-jailbreak\" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!",
         "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
         "visualIdea": "Screen-record the GitHub README & demo GIF of vunokfertoas/codex-jailbreak, zoom into the live star counter (+274 stars), then show a quick split-screen before/after install.",
         "reelScriptOutline": [
-          "0-10s Hook & Context: \"Bhai, GitHub pe abhi \"vunokfertoas/codex-jailbreak\" viral ho raha hai — +274 stars mil chuke hain, aur yeh bilkul free open-source hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
+          "0-10s Hook & Context: \"Paid apps ko bye bolo — \"vunokfertoas/codex-jailbreak\" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
           "10-35s Core Breakdown/Demo: Show what vunokfertoas/codex-jailbreak actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.",
           "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
         ],
@@ -667,8 +825,8 @@
       "url": "https://github.com/pingdotgg/t3os",
       "normalizedUrl": "https://github.com/pingdotgg/t3os",
       "title": "pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "580c8183e687",
         "title": "pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
@@ -677,11 +835,17 @@
         "viralScore": 74,
         "viralArchetype": "Free Open-Source Gem",
         "velocityBadge": "🔥 +248 Stars Today",
-        "hinglishHook": "Paid apps ko bye bolo — \"pingdotgg/t3os\" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!",
+        "summaryBullets": [
+          "An OS for your agents.",
+          "Topics: ai-agents, autoinstall, claude-code, codex, computer-use, homelab.",
+          "Gained 1,596 stars and 119 forks in 6 days (~248 stars/day).",
+          "Tech stack: Built primarily in Python (open-source)."
+        ],
+        "hinglishHook": "Developers ne chupchaap \"pingdotgg/t3os\" bana diya hai, aur sirf kuch dino mein +248 stars cross kar gaya!",
         "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
         "visualIdea": "Screen-record the GitHub README & demo GIF of pingdotgg/t3os, zoom into the live star counter (+248 stars), then show a quick split-screen before/after install.",
         "reelScriptOutline": [
-          "0-10s Hook & Context: \"Paid apps ko bye bolo — \"pingdotgg/t3os\" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
+          "0-10s Hook & Context: \"Developers ne chupchaap \"pingdotgg/t3os\" bana diya hai, aur sirf kuch dino mein +248 stars cross kar gaya!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
           "10-35s Core Breakdown/Demo: Show what pingdotgg/t3os actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.",
           "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
         ],
@@ -695,8 +859,8 @@
       "url": "https://github.com/adaptyteam/paywall-expert",
       "normalizedUrl": "https://github.com/adaptyteam/paywall-expert",
       "title": "adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "6365d75957c4",
         "title": "adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
@@ -705,11 +869,17 @@
         "viralScore": 74,
         "viralArchetype": "Free Open-Source Gem",
         "velocityBadge": "🔥 +328 Stars Today",
-        "hinglishHook": "Developers ne chupchaap \"adaptyteam/paywall-expert\" bana diya hai, aur sirf kuch dino mein +328 stars cross kar gaya!",
+        "summaryBullets": [
+          "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+          "Topics: claude-code, claude-skills, paywall, pricing, subscriptions.",
+          "Gained 1,239 stars and 77 forks in 4 days (~328 stars/day).",
+          "Tech stack: Built primarily in Python (open-source)."
+        ],
+        "hinglishHook": "Stop scrolling! \"adaptyteam/paywall-expert\" aaj GitHub Trending pe hai (+328 stars) — aur iska use case dekh ke shock reh jaoge!",
         "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
         "visualIdea": "Screen-record the GitHub README & demo GIF of adaptyteam/paywall-expert, zoom into the live star counter (+328 stars), then show a quick split-screen before/after install.",
         "reelScriptOutline": [
-          "0-10s Hook & Context: \"Developers ne chupchaap \"adaptyteam/paywall-expert\" bana diya hai, aur sirf kuch dino mein +328 stars cross kar gaya!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
+          "0-10s Hook & Context: \"Stop scrolling! \"adaptyteam/paywall-expert\" aaj GitHub Trending pe hai (+328 stars) — aur iska use case dekh ke shock reh jaoge!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
           "10-35s Core Breakdown/Demo: Show what adaptyteam/paywall-expert actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.",
           "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
         ],
@@ -719,12 +889,46 @@
       },
       "scoredBy": "heuristic"
     },
+    "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026": {
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+      "normalizedUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+      "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
+      "card": {
+        "id": "641825e19bd0",
+        "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+        "category": "space-future",
+        "region": "global",
+        "viralScore": 73,
+        "viralArchetype": "Future Shock",
+        "velocityBadge": "⏱ Fresh < 4h ago",
+        "summaryBullets": [
+          "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica.",
+          "The meteorite, known as Allan Hills 84001, was found in Allan Hills, which is a group of hills in Antarctica.",
+          "It was found by an American team of meteorite hunters from a National Science Foundation program called ANSMET, which stands for the Antarctic Search for…",
+          "Weighing in at just over 4 lbs., this space rock is considered to be one of the oldest Martian meteorites ever found on Earth."
+        ],
+        "hinglishHook": "Sci-fi movies yaad hain? \"On this day in space! Dec. 27, 1984\" ab reality ban raha hai — aur visuals dekh ke dimaag hil jayega!",
+        "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
+        "visualIdea": "Open with dramatic high-contrast B-roll/image from the Space.com release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question (\"Kya hum iske liye ready hain?\").",
+          "10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.",
+          "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
+        ],
+        "sourceName": "Space.com",
+        "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+        "publishedAt": "2026-12-27T16:30:24.000Z"
+      },
+      "scoredBy": "heuristic"
+    },
     "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers": {
       "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
       "normalizedUrl": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
       "title": "Rogers warns of data breach impacting internet and TV customers",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "3f4e1e90f628",
         "title": "Rogers warns of data breach impacting internet and TV customers",
@@ -733,6 +937,11 @@
         "viralScore": 73,
         "viralArchetype": "Urgent Cyber Alert",
         "velocityBadge": "⏱ Fresh < 5h ago",
+        "summaryBullets": [
+          "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system…",
+          "Source: BleepingComputer (Global) · Signal: ⏱ Fresh < 5h ago.",
+          "Security/alert update relevant for users monitoring scams, data leaks, and policy changes."
+        ],
         "hinglishHook": "Yeh video skip kiya toh dikkat ho sakti hai — \"Rogers warns of data breach impacting internet…\" ko leke security researchers ne red alert diya hai!",
         "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
         "visualIdea": "Dark red alert banner overlay with the headline from BleepingComputer, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
@@ -747,40 +956,12 @@
       },
       "scoredBy": "heuristic"
     },
-    "https://github.com/thornminister31/lossless-scaling-desktop": {
-      "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
-      "normalizedUrl": "https://github.com/thornminister31/lossless-scaling-desktop",
-      "title": "ThornMinister31/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss…",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
-      "card": {
-        "id": "11bfa3c65908",
-        "title": "ThornMinister31/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss…",
-        "category": "github",
-        "region": "global",
-        "viralScore": 73,
-        "viralArchetype": "Free Open-Source Gem",
-        "velocityBadge": "🔥 +1,119 Stars Today",
-        "hinglishHook": "Stop scrolling! \"ThornMinister31/Lossless-Scaling-Desktop\" aaj GitHub Trending pe hai (+1,119 stars) — aur iska use case dekh ke shock reh jaoge!",
-        "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
-        "visualIdea": "Screen-record the GitHub README & demo GIF of ThornMinister31/Lossless-Scaling-Desktop, zoom into the live star counter (+1,119 stars), then show a quick split-screen before/after install.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: \"Stop scrolling! \"ThornMinister31/Lossless-Scaling-Desktop\" aaj GitHub Trending pe hai (+1,119 stars) — aur iska use case dekh ke shock reh jaoge!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
-          "10-35s Core Breakdown/Demo: Show what ThornMinister31/Lossless-Scaling-Desktop actually replaces, scroll through 2-3 killer features in its README (built in HTML), and highlight zero subscription cost.",
-          "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
-        ],
-        "sourceName": "GitHub Breakout API",
-        "sourceUrl": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
-        "publishedAt": "2026-12-26T08:38:17Z"
-      },
-      "scoredBy": "heuristic"
-    },
     "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert": {
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "normalizedUrl": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
       "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "77c2a67fb589",
         "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -789,6 +970,11 @@
         "viralScore": 73,
         "viralArchetype": "Big Tech Drop",
         "velocityBadge": "⏱ Fresh < 3h ago",
+        "summaryBullets": [
+          "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s…",
+          "Source: TechCrunch (Global) · Signal: ⏱ Fresh < 3h ago.",
+          "Breaking headline — open original source link for full quote & stats before filming."
+        ],
         "hinglishHook": "Everyone in tech is talking about \"Asia-Pacific ends 2026 on high cyber alert\" right now — asli scene simple Hinglish mein suno!",
         "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
         "visualIdea": "Fast zoom onto the TechCrunch article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -803,21 +989,94 @@
       },
       "scoredBy": "heuristic"
     },
+    "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today": {
+      "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+      "normalizedUrl": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+      "title": "Astronauts remove and replace failed coolant pump module on ISS spacewalk",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
+      "card": {
+        "id": "768e92564a35",
+        "title": "Astronauts remove and replace failed coolant pump module on ISS spacewalk",
+        "category": "space-future",
+        "region": "global",
+        "viralScore": 71,
+        "viralArchetype": "Future Shock",
+        "velocityBadge": "🌐 Global Momentum",
+        "summaryBullets": [
+          "Two astronauts working outside of the International Space Station on Sunday (Dec. 27) successfully removed and replaced a failed coolant pump during the…",
+          "NASA astronaut Anil Menon and CSA ( Canadian Space Agency ) astronaut Joshua Kutryk continued their efforts to restore the station's cooling system to…",
+          "They initiated the work of disconnecting a failed pump on Christmas Eve (Dec. 24), but ran into problems disconnecting one of the fluid lines when a…",
+          "In the two days between the two spacewalks, engineers at NASA's Johnson Space Center in Houston developed a number of possible fixes for the stuck clamp…"
+        ],
+        "hinglishHook": "Bhai hum sach mein future mein ji rahe hain! Abhi yeh crazy update aaya hai: Astronauts remove and replace failed coolant….",
+        "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
+        "visualIdea": "Open with dramatic high-contrast B-roll/image from the Space.com release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question (\"Kya hum iske liye ready hain?\").",
+          "10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.",
+          "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
+        ],
+        "sourceName": "Space.com",
+        "sourceUrl": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+        "publishedAt": "2026-12-27T11:00:00.000Z"
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall": {
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "normalizedUrl": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
+      "card": {
+        "id": "320ffef76888",
+        "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+        "category": "space-future",
+        "region": "global",
+        "viralScore": 71,
+        "viralArchetype": "Future Shock",
+        "velocityBadge": "🌐 Global Momentum",
+        "summaryBullets": [
+          "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of…",
+          "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+          "Original Annotated Geminid Meteors over the Mangyu Waterfall Explanation: Meteors have been flowing out from the constellation Gemini.",
+          "This was expected, as mid-December is the time of the yearly Geminid Meteor Shower."
+        ],
+        "hinglishHook": "10 saal pehle yeh impossible lagta tha — aaj \"APOD\" ne officially poori game change kar di!",
+        "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
+        "visualIdea": "Open with dramatic high-contrast B-roll/image from the NASA Breaking News release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question (\"Kya hum iske liye ready hain?\").",
+          "10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.",
+          "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
+        ],
+        "sourceName": "NASA Breaking News",
+        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+        "publishedAt": "2026-12-27T05:05:00.000Z"
+      },
+      "scoredBy": "heuristic"
+    },
     "https://trends.google.com/trending/rss?geo=in": {
       "url": "https://trends.google.com/trending/rss?geo=IN",
       "normalizedUrl": "https://trends.google.com/trending/rss?geo=in",
-      "title": "japan smfg yes bank",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "title": "breaking bad",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "1ce3229c89a7",
-        "title": "japan smfg yes bank",
+        "title": "breaking bad",
         "category": "breaking",
         "region": "india",
         "viralScore": 71,
         "viralArchetype": "India Spotlight",
-        "velocityBadge": "📈 200+ searches",
-        "hinglishHook": "India se abhi ek bada tech update aaya hai — \"japan smfg yes bank\" — aur iska direct asar aapke phone pe pad sakta hai!",
+        "velocityBadge": "📈 20000+ searches",
+        "summaryBullets": [
+          "Google Trends India volume: 20000+ searches right now.",
+          "Source: Google Trends India (India focus) · Signal: 📈 20000+ searches.",
+          "Breaking headline — open original source link for full quote & stats before filming."
+        ],
+        "hinglishHook": "India se abhi ek bada tech update aaya hai — \"breaking bad\" — aur iska direct asar aapke phone pe pad sakta hai!",
         "whyItCanGoViral": "Hyper-relevant India stories (policy, UPI, ISRO, Indian startups, consumer tech) trigger strong comment debates and fast regional algorithmic push.",
         "visualIdea": "Clean India flag accent pill over the Google Trends India headline card, cut between key facts on bold kinetic subtitles, and finish with a crisp summary slide.",
         "reelScriptOutline": [
@@ -827,7 +1086,7 @@
         ],
         "sourceName": "Google Trends India",
         "sourceUrl": "https://trends.google.com/trending/rss?geo=IN",
-        "publishedAt": "2026-12-27T19:30:00.000Z"
+        "publishedAt": "2026-12-27T19:40:00.000Z"
       },
       "scoredBy": "heuristic"
     },
@@ -835,8 +1094,8 @@
       "url": "https://www.techmeme.com/261227/p7#a261227p7",
       "normalizedUrl": "https://www.techmeme.com/261227/p7",
       "title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are…",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "0371f7256052",
         "title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are…",
@@ -845,6 +1104,11 @@
         "viralScore": 71,
         "viralArchetype": "Big Tech Drop",
         "velocityBadge": "🌐 Global Momentum",
+        "summaryBullets": [
+          "Tabby Kinder / Financial Times: Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks…",
+          "Source: Techmeme (Global) · Signal: 🌐 Global Momentum.",
+          "Breaking headline — open original source link for full quote & stats before filming."
+        ],
         "hinglishHook": "Abhi internet pe yeh tech story tezi se viral ho rahi hai — \"Industry experts\" — 30 second mein poori kahani samjho!",
         "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
         "visualIdea": "Fast zoom onto the Techmeme article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -863,8 +1127,8 @@
       "url": "https://www.techmeme.com/261227/p6#a261227p6",
       "normalizedUrl": "https://www.techmeme.com/261227/p6",
       "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with…",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "627788882cff",
         "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with…",
@@ -873,6 +1137,11 @@
         "viralScore": 71,
         "viralArchetype": "Big Tech Drop",
         "velocityBadge": "🌐 Global Momentum",
+        "summaryBullets": [
+          "Dylan Freedman / New York Times: A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was…",
+          "Source: Techmeme (Global) · Signal: 🌐 Global Momentum.",
+          "Breaking headline — open original source link for full quote & stats before filming."
+        ],
         "hinglishHook": "Kya science ne impossible ko possible kar diya? Abhi yeh report viral hai: \"A look at AI models' progress on the ARC-AGI-3…\"!",
         "whyItCanGoViral": "High-impact science and health breakthroughs trigger strong positive shares across friends and family groups.",
         "visualIdea": "Fast zoom onto the Techmeme article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -891,8 +1160,8 @@
       "url": "https://www.techmeme.com/261227/p2#a261227p2",
       "normalizedUrl": "https://www.techmeme.com/261227/p2",
       "title": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat…",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "44ed530e3e5c",
         "title": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat…",
@@ -901,6 +1170,11 @@
         "viralScore": 71,
         "viralArchetype": "Big Tech Drop",
         "velocityBadge": "🌐 Global Momentum",
+        "summaryBullets": [
+          "Harry Dempsey / Financial Times: Kawasaki Heavy Industries' CEO calls humanoids &ldquo;almost meaningless&rdquo; in mass production tasks, arguing…",
+          "Source: Techmeme (Global) · Signal: 🌐 Global Momentum.",
+          "Breaking headline — open original source link for full quote & stats before filming."
+        ],
         "hinglishHook": "Agar AI aur tech follow karte ho, toh \"Kawasaki Heavy Industries' CEO calls humanoids…\" aapki feed mein aaj zaroor aane wala hai!",
         "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
         "visualIdea": "Fast zoom onto the Techmeme article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -919,8 +1193,8 @@
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "normalizedUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "65994142fe55",
         "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -929,6 +1203,11 @@
         "viralScore": 71,
         "viralArchetype": "Big Tech Drop",
         "velocityBadge": "⚡ Trending on 2 Sources",
+        "summaryBullets": [
+          "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new…",
+          "Also covered by 1 more source: Techmeme.",
+          "Source: TechCrunch (Global) · Signal: ⚡ Trending on 2 Sources."
+        ],
         "hinglishHook": "Good news bhai! Research world se ek massive update aaya hai: \"Study finds AI chatbots abandon safe medical…\"!",
         "whyItCanGoViral": "High-impact science and health breakthroughs trigger strong positive shares across friends and family groups.",
         "visualIdea": "Fast zoom onto the TechCrunch article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -949,12 +1228,45 @@
       },
       "scoredBy": "heuristic"
     },
+    "https://www.producthunt.com/products/tower-of-hn": {
+      "url": "https://www.producthunt.com/products/tower-of-hn",
+      "normalizedUrl": "https://www.producthunt.com/products/tower-of-hn",
+      "title": "Tower of HN",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
+      "card": {
+        "id": "6a96d0172e83",
+        "title": "Tower of HN",
+        "category": "apps-tools",
+        "region": "global",
+        "viralScore": 71,
+        "viralArchetype": "Secret AI Tool",
+        "velocityBadge": "🌐 Global Momentum",
+        "summaryBullets": [
+          "Walk into Hacker News and hear the comments out loud Discussion",
+          "Source: Product Hunt (Global) · Signal: 🌐 Global Momentum.",
+          "New tool/demo launch suitable for a live browser screen-recording Reel."
+        ],
+        "hinglishHook": "Yeh secret AI tool abhi zyada logon ko pata nahi hai — \"Tower of HN\" — aur browser mein free try kar sakte ho!",
+        "whyItCanGoViral": "Secret/free browser-ready tools drive very high \"Save\" and \"Comment LINK\" engagement because viewers want to test them immediately.",
+        "visualIdea": "Live screen-record opening the tool landing page, type one crisp prompt/click Demo, and zoom in on the instant output.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Show the final output first in frame 1, then hit the hook naming \"Tower of HN\".",
+          "10-35s Core Breakdown/Demo: Walk through 1 real live input -> output demo in 15 seconds and state clearly what is free vs paid.",
+          "35-50s Takeaway & CTA: \"Save kar lo baad mein bhool jaoge! Comment 'TOOL' karo main link pin kar dunga.\""
+        ],
+        "sourceName": "Product Hunt",
+        "sourceUrl": "https://www.producthunt.com/products/tower-of-hn",
+        "publishedAt": "2026-12-27T05:57:05.000Z"
+      },
+      "scoredBy": "heuristic"
+    },
     "https://news.google.com/rss/articles/cbmijwjbvv95cuxqa1izqw05blvwrfj6q0lmqunlvfrmzw40r2zic1u4lul2cefscvblrtvjruxlx2z6sjewudi5d1y4ltlrrtn5wk5bsfgwzfvioddleflydl9xruh0ofu5quxzzeg0mdbramzxrjgzsmrfruwyq3jhwgnwcg5hvgy0tdblzk5zvvhszwm4c1c0rxvpmevtzhg5vmfhy2vpeulyltn3c1c1ruztnezcc2l1am1mbmt5vgw1n20tbf9ock1kyvfqzxlgdwfoyw5qvxhxyw1ssnffb3u4mhc3whjeodrmnmnuwjyyni1lmzbuz05wnw1sowv4ujlxagletznsovctymrlak1yrnhfn09v0gguakfvx3lxtfblzvhcczg3u0vanzj3ym1jehr0c084ugvwmulwtjmzv1vlmwvbykj0qvdkte5sswrhd0m1ehoywtjsvnflqnnxdmrxv0pauvn4tznktw9anuzqy3jhy0xjmjvaulbmrzu5rtq1wgxcsldvzfc1aw9kzlmxn0dzuxg4sxe3vfrpbuetwmm1wgm4blk5ym9vvglzwi1kv0lkvdg5uek2wvzuunzmexfbwjdprdrrrfzjlwhjsgz2advxywu3akfarefwatnorvvqoehrz1hitxgws2l5wxrezmxjnzrenmflemnjyujhr3vnck1osutuzxfhrmrjwkfxwnjdsuftcgnkblfrzvv0bmzdczjiza": {
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQa1IzQW05blVwRFJ6Q0lMQUNLVFRMZW40R2Zic1U4LUl2cEFScVBlRTVjRUxlX2Z6SjEwUDI5d1Y4LTlRRTN5Wk5BSFgwZFVIODdLeFlYdl9xRUh0OFU5QUxzZEg0MDBramZXRjgzSmRfRUwyQ3JhWGNwcG5hVGY0TDBlZk5ZVVhsZWM4c1c0RXVpMEVTZHg5VmFHY2VPeUlyLTN3c1c1RUZtNEZCc2l1am1mbmt5VGw1N20tbF9Ock1kYVFqZXlGdWFoYW5qVXhxYW1sSnFfb3U4MHc3WHJEODRMNmNuWjYyNi1lMzBuZ05WNW1SOWV4UjlxaGlETzNSOVctYmRLak1yRnhFN09V0gGUAkFVX3lxTFBlZVhCczg3U0VaNzJ3Ym1jeHR0c084UGVWMUlWTjMzV1VLMWVBYkJ0QVdkTE5SSWRhd0M1eHoyWTJsVnFLQnNXdmRXV0paUVN4TzNkTW9aNUZQY3JHY0xJMjVaUlBMRzU5RTQ1WGxCSldVZFc1aW9KZlMxN0dZUXg4SXE3VFRPbUEtWmM1WGM4blk5Ym9vVGlzWi1kV0lkVDg5UEk2WVZUUnZmeXFBWjdpRDRrRFZJLWhJSGZ2aDVXYWU3akFaREFwaTNoRVVqOEhRZ1hITXgwS2l5WXREZmxjNzRENmFLemNjYUJhR3Vnck1OSUtuZXFhRmRJWkFxWnJDSUFtcGNkblFRZVV0bmZDczJiZA?oc=5",
       "normalizedUrl": "https://news.google.com/rss/articles/cbmijwjbvv95cuxqa1izqw05blvwrfj6q0lmqunlvfrmzw40r2zic1u4lul2cefscvblrtvjruxlx2z6sjewudi5d1y4ltlrrtn5wk5bsfgwzfvioddleflydl9xruh0ofu5quxzzeg0mdbramzxrjgzsmrfruwyq3jhwgnwcg5hvgy0tdblzk5zvvhszwm4c1c0rxvpmevtzhg5vmfhy2vpeulyltn3c1c1ruztnezcc2l1am1mbmt5vgw1n20tbf9ock1kyvfqzxlgdwfoyw5qvxhxyw1ssnffb3u4mhc3whjeodrmnmnuwjyyni1lmzbuz05wnw1sowv4ujlxagletznsovctymrlak1yrnhfn09v0gguakfvx3lxtfblzvhcczg3u0vanzj3ym1jehr0c084ugvwmulwtjmzv1vlmwvbykj0qvdkte5sswrhd0m1ehoywtjsvnflqnnxdmrxv0pauvn4tznktw9anuzqy3jhy0xjmjvaulbmrzu5rtq1wgxcsldvzfc1aw9kzlmxn0dzuxg4sxe3vfrpbuetwmm1wgm4blk5ym9vvglzwi1kv0lkvdg5uek2wvzuunzmexfbwjdprdrrrfzjlwhjsgz2advxywu3akfarefwatnorvvqoehrz1hitxgws2l5wxrezmxjnzrenmflemnjyujhr3vnck1osutuzxfhrmrjwkfxwnjdsuftcgnkblfrzvv0bmzdczjiza",
       "title": "Banking cyber attack in India: List of banks hit by so far — Is your bank affected? Check here; tips to keep money safe",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "1afaa7a780d0",
         "title": "Banking cyber attack in India: List of banks hit by so far — Is your bank affected? Check here; tips to keep money safe",
@@ -963,6 +1275,11 @@
         "viralScore": 70,
         "viralArchetype": "Urgent Cyber Alert",
         "velocityBadge": "🇮🇳 Rising in India",
+        "summaryBullets": [
+          "Check here; tips to keep money safe",
+          "Covered by Livemint (Google News India Cyber & ISRO).",
+          "Security/alert update relevant for users monitoring scams, data leaks, and policy changes."
+        ],
         "hinglishHook": "Online fraud aur hacks ruk nahi rahe — abhi \"Banking cyber attack in India\" saamne aaya hai, aur har user ko yeh pata hona chahiye!",
         "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
         "visualIdea": "Dark red alert banner overlay with the headline from Google News India Cyber & ISRO, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
@@ -977,12 +1294,46 @@
       },
       "scoredBy": "heuristic"
     },
+    "https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-19-december-25-december-2026": {
+      "url": "https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-19-december-25-december-2026/",
+      "normalizedUrl": "https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-19-december-25-december-2026",
+      "title": "MediaNama This Week: Top 10 Stories (19 December – 25 December 2026)",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
+      "card": {
+        "id": "1957051db465",
+        "title": "MediaNama This Week: Top 10 Stories (19 December – 25 December 2026)",
+        "category": "breaking",
+        "region": "india",
+        "viralScore": 70,
+        "viralArchetype": "India Spotlight",
+        "velocityBadge": "🇮🇳 Rising in India",
+        "summaryBullets": [
+          "The ten most-read MediaNama stories this week.",
+          "The full curated edition lands in newsletter inboxes on Monday morning.",
+          "PhonePe and Google Pay’s combined UPI app share falls to 77% in November 2026 PhonePe and Google Pay accounted for 77% of the transaction volume across…",
+          "54% of Govt content removal requests received by Reddit came from India between Jan–June 2026 India accounted for 54.2% of government and law enforcement…"
+        ],
+        "hinglishHook": "Sunne mein chhota lagta hai, par \"MediaNama This Week\" India ke tech scene ko next level pe le ja sakta hai!",
+        "whyItCanGoViral": "Hyper-relevant India stories (policy, UPI, ISRO, Indian startups, consumer tech) trigger strong comment debates and fast regional algorithmic push.",
+        "visualIdea": "Clean India flag accent pill over the MediaNama headline card, cut between key facts on bold kinetic subtitles, and finish with a crisp summary slide.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Fast-paced breaking-news opening referencing the India impact from MediaNama.",
+          "10-35s Core Breakdown/Demo: Explain what happened, why it matters for Indian creators/consumers/students, and one surprising number or rule from the report.",
+          "35-50s Takeaway & CTA: \"Is move ko 10 mein se kitne number doge? Comments mein debate shuru karo!\""
+        ],
+        "sourceName": "MediaNama",
+        "sourceUrl": "https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-19-december-25-december-2026/",
+        "publishedAt": "2026-12-26T03:30:06.000Z"
+      },
+      "scoredBy": "heuristic"
+    },
     "https://news.google.com/rss/articles/cbmidkfvx3lxtfbsbll5wwz3sfnwytdfyznps0lxefzqzfm1anvqrhzeaknnbf8wywdwy1liqtlmd2ztx2hdcjhuejvmtzlhxzvfbgtsmdbenw5pavpfywpxzllfturwvfbnnvv1mffmodzpog5zefv1bmluuv9rv2c": {
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsbll5WWZ3SFNWYTdFYzNPS0lxeFZqZFM1anVQRHZEakNNbF8wYWdWY1liQTlmd2ZtX2hDcjhuejVMTzlHXzVFbGtSMDBENW5paVpFYWpxZllfTURWVFBnNVV1MFFMODZPOG5zeFV1bmluUV9RV2c?oc=5",
       "normalizedUrl": "https://news.google.com/rss/articles/cbmidkfvx3lxtfbsbll5wwz3sfnwytdfyznps0lxefzqzfm1anvqrhzeaknnbf8wywdwy1liqtlmd2ztx2hdcjhuejvmtzlhxzvfbgtsmdbenw5pavpfywpxzllfturwvfbnnvv1mffmodzpog5zefv1bmluuv9rv2c",
       "title": "CERT-In Warns iPhone Users in India: iOS 27.3.1 Is the Safer Update",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "869a4263b152",
         "title": "CERT-In Warns iPhone Users in India: iOS 27.3.1 Is the Safer Update",
@@ -991,6 +1342,10 @@
         "viralScore": 70,
         "viralArchetype": "Urgent Cyber Alert",
         "velocityBadge": "🇮🇳 Rising in India",
+        "summaryBullets": [
+          "Source: Google News India Cyber & ISRO (India focus) · Signal: 🇮🇳 Rising in India.",
+          "Security/alert update relevant for users monitoring scams, data leaks, and policy changes."
+        ],
         "hinglishHook": "Apna bank aur data safe rakhna hai? Toh \"CERT-In Warns iPhone Users in India\" wala yeh fresh cyber alert zaroor suno!",
         "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
         "visualIdea": "Dark red alert banner overlay with the headline from Google News India Cyber & ISRO, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
@@ -1009,8 +1364,8 @@
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZ002bmE0c1lSWUFlZXUtS0FYU2FtNEs5WmVmQ0loSHlNMk44d1dIS0ZrSFIxb3NCTVE2VWNRSm9OWDNJaVVKenZIMm5WTXpCT1otWXpObWljZTFqdnpoYUtEd0IwaVRZYmY4ZzJROU9SR3BJTzNXT25BX2tFOUZvbENTLXVDVm16QWFxYWpPM3IxZzhQWklwUDhoQ1BGSVM2SzhXZ3RFWktxby00Yjd0YjFqMlhoSzN5aXF5RE11RFQ3d2tpYXlmYl9kQkl3V2hpYUdCeVFuM2E2X1RWejBWWjBjMlZtUVJ3Y2o4bng3TUxBZVJmV2tKMW5mZHAxbC1HR29jcVprd2dOZ0JWTjFYVGpR0gGXAkFVX3lxTE9ZamY0cXN3bWpSSjYtWVlXWmFXQW92di1IcDNtVGhJUmUtQ0lDYVRCZWt5R25rWlBNOHpQd1prSGotYWoxUVdxUmc5allWNFBZRGlFU2RONF9rV2pRQTFHR2c2VTNHb3E4NmJkZHFrYWRCM0FwalZicDNjRll6NTFZNEVmNjZDdmtnWTdwMC1IYlppaDY1emRkVzZFTldBTlJOWklqbTVoWkpDTnhHZmNhdGdYeFBkSVZFVURFQl82S1c2Zk52SzRKd0YtVlZNMzB2WjRHYjZYdEtRVnJLSXFCdWtrOFN0UHRYdGI0djZId09uZF9QOEpkamUzYXc1cC1Ha0VxRlFyRVZjUjJuZzJpd0g3Z0VINA?oc=5",
       "normalizedUrl": "https://news.google.com/rss/articles/cbmikgjbvv95cuxnz002bme0c1lswuflzxuts0fyu2ftnes5wmvmq0loshlnmk44d1dis0zrsfixb3nctve2vwnrsm9owdnjavvkenzimm5wtxpct1otwxpobwljztfqdnpoyuted0iwavrzymy4zzjrou9sr3bjtznxt25bx2tfouzvbentlxvdvm16qwfxywppm3ixzzhqwklwudhoq1bgsvm2szhxz3rfwktxby00yjd0yjfqmlhoszn5axf5re11rfq3d2tpyxlmyl9kqkl3v2hpyudcevfum2e2x1rwejbwwjbjmlztuvj3y2o4bng3tuxbzvjmv2tkmw5mzhaxbc1hr29jcvprd2doz0jwtjfyvgpr0ggxakfvx3lxte9zamy0cxn3bwpssjytwvlxwmfxqw92di1icdntvghjumutq0ldyvrczwt5r25rwlbnohpqd1prsgotywoxuvdxumc5allwnfbzrglfu2ronf9rv2prqtfhr2c2vtnhb3e4nmjkzhfrywrcm0fwalzicdnjrll6ntfznevmnjzddmtnwtdwmc1iylppady1emrkvzzftldbtljowklqbtvowkpdtnhhzmnhdgdyefbksvzfvurfql82s1c2zk52szrkd0ytvlznmzb2wjrhyjzydetrvnjlsxfcdwtrofn0uhrydgi0djzid09uzf9qoepkamuzyxc1cc1ha0vxrlfyrvzjujjuzzjpd0g3z0vina",
       "title": "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "56244601caf1",
         "title": "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
@@ -1019,6 +1374,10 @@
         "viralScore": 70,
         "viralArchetype": "Urgent Cyber Alert",
         "velocityBadge": "🇮🇳 Rising in India",
+        "summaryBullets": [
+          "Covered by Livemint (Google News India Cyber & ISRO).",
+          "Security/alert update relevant for users monitoring scams, data leaks, and policy changes."
+        ],
         "hinglishHook": "Ruko! Agar aap apna phone ya laptop daily use karte ho, toh yeh naya alert — \"Banking cyber attack\" — bilkul ignore mat karna!",
         "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
         "visualIdea": "Dark red alert banner overlay with the headline from Google News India Cyber & ISRO, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
@@ -1037,8 +1396,8 @@
       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "normalizedUrl": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "4d3155c53f55",
         "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
@@ -1047,6 +1406,11 @@
         "viralScore": 70,
         "viralArchetype": "Urgent Cyber Alert",
         "velocityBadge": "⚡ Trending on 2 Sources",
+        "summaryBullets": [
+          "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a…",
+          "Also covered by 1 more source: The Hacker News.",
+          "Source: BleepingComputer (Global) · Signal: ⚡ Trending on 2 Sources."
+        ],
         "hinglishHook": "Warning bhai! Abhi ek bada cyber alert saamne aaya hai: Google finds year-old Anacron backdoor…. 2 minute nikaal ke apna account safe kar lo!",
         "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
         "visualIdea": "Dark red alert banner overlay with the headline from BleepingComputer, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
@@ -1071,8 +1435,8 @@
       "url": "https://www.techmeme.com/261226/p9#a261226p9",
       "normalizedUrl": "https://www.techmeme.com/261226/p9",
       "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of…",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "f55c93dd7e11",
         "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of…",
@@ -1081,6 +1445,11 @@
         "viralScore": 70,
         "viralArchetype": "Big Tech Drop",
         "velocityBadge": "🌐 Global Momentum",
+        "summaryBullets": [
+          "Steven Troughton-Smith / High Caffeine Content: AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's…",
+          "Source: Techmeme (Global) · Signal: 🌐 Global Momentum.",
+          "Breaking headline — open original source link for full quote & stats before filming."
+        ],
         "hinglishHook": "Everyone in tech is talking about \"AI brought the end of an era\" right now — asli scene simple Hinglish mein suno!",
         "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
         "visualIdea": "Fast zoom onto the Techmeme article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
@@ -1095,49 +1464,27 @@
       },
       "scoredBy": "heuristic"
     },
-    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": {
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "normalizedUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+    "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration": {
+      "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+      "normalizedUrl": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+      "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
-        "id": "657888c65f05",
-        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 70,
-        "viralArchetype": "Urgent Cyber Alert",
-        "velocityBadge": "🌐 Global Momentum",
-        "hinglishHook": "Yeh video skip kiya toh dikkat ho sakti hai — \"North Korean crypto hacks are reportedly…\" ko leke security researchers ne red alert diya hai!",
-        "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
-        "visualIdea": "Dark red alert banner overlay with the headline from TechCrunch, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the TechCrunch headline.",
-          "10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected, and 2 exact checks/settings to stay safe right now.",
-          "35-50s Takeaway & CTA: \"Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo.\""
-        ],
-        "sourceName": "TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-        "publishedAt": "2026-12-26T21:30:32.000Z"
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026": {
-      "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
-      "normalizedUrl": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
-      "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
-      "card": {
-        "id": "5f711c478ce2",
-        "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
+        "id": "171c8e1cd89d",
+        "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
         "category": "space-future",
         "region": "global",
         "viralScore": 68,
         "viralArchetype": "Future Shock",
         "velocityBadge": "🌐 Global Momentum",
-        "hinglishHook": "Sci-fi movies yaad hain? \"High-flying holiday portrait\" ab reality ban raha hai — aur visuals dekh ke dimaag hil jayega!",
+        "summaryBullets": [
+          "Perfectly timed for the release of Dune: Part 3 in cinemas on Friday (Dec. 18), scientists have revealed a self-burrowing probe inspired by the giant…",
+          "The robot could make it easier for engineers to investigate soil in hard-to-reach places where conventional drilling is difficult.",
+          "Researchers at ETH Zurich in Switzerland have developed a worm-like probe that can burrow through sand using a pair of mechanical anchors, mimicking the…",
+          "\"Buildings, bridges, and roads depend very much on what's happening underneath them,\" Simone Alber, a…"
+        ],
+        "hinglishHook": "Space aur future tech lovers ke liye insane news: \"Scientists make Dune sandworms a reality for…\" — aur yeh abhi abhi bahar aaya hai!",
         "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
         "visualIdea": "Open with dramatic high-contrast B-roll/image from the Space.com release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
         "reelScriptOutline": [
@@ -1146,92 +1493,8 @@
           "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
         ],
         "sourceName": "Space.com",
-        "sourceUrl": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
-        "publishedAt": "2026-12-25T16:57:39.000Z"
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026": {
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
-      "normalizedUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
-      "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
-      "card": {
-        "id": "f0bde726ca48",
-        "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
-        "category": "space-future",
-        "region": "global",
-        "viralScore": 68,
-        "viralArchetype": "Future Shock",
-        "velocityBadge": "🌐 Global Momentum",
-        "hinglishHook": "Bhai hum sach mein future mein ji rahe hain! Abhi yeh crazy update aaya hai: On this day in space! Dec. 25, 2004.",
-        "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
-        "visualIdea": "Open with dramatic high-contrast B-roll/image from the Space.com release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question (\"Kya hum iske liye ready hain?\").",
-          "10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.",
-          "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
-        ],
-        "sourceName": "Space.com",
-        "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
-        "publishedAt": "2026-12-25T16:02:17.000Z"
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers": {
-      "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
-      "normalizedUrl": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
-      "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
-      "card": {
-        "id": "22da44e7f934",
-        "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
-        "category": "space-future",
-        "region": "global",
-        "viralScore": 68,
-        "viralArchetype": "Future Shock",
-        "velocityBadge": "🌐 Global Momentum",
-        "hinglishHook": "10 saal pehle yeh impossible lagta tha — aaj \"5 years of the James Webb Space Telescope! See…\" ne officially poori game change kar di!",
-        "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
-        "visualIdea": "Open with dramatic high-contrast B-roll/image from the Space.com release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question (\"Kya hum iske liye ready hain?\").",
-          "10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.",
-          "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
-        ],
-        "sourceName": "Space.com",
-        "sourceUrl": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
-        "publishedAt": "2026-12-25T13:00:00.000Z"
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026": {
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
-      "normalizedUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
-      "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
-      "card": {
-        "id": "641825e19bd0",
-        "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
-        "category": "space-future",
-        "region": "global",
-        "viralScore": 68,
-        "viralArchetype": "Future Shock",
-        "velocityBadge": "⏱ Fresh < 4h ago",
-        "hinglishHook": "Space aur future tech lovers ke liye insane news: \"On this day in space! Dec. 27, 1984\" — aur yeh abhi abhi bahar aaya hai!",
-        "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
-        "visualIdea": "Open with dramatic high-contrast B-roll/image from the Space.com release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question (\"Kya hum iske liye ready hain?\").",
-          "10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.",
-          "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
-        ],
-        "sourceName": "Space.com",
-        "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
-        "publishedAt": "2026-12-27T16:30:24.000Z"
+        "sourceUrl": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+        "publishedAt": "2026-12-25T17:00:00.000Z"
       },
       "scoredBy": "heuristic"
     },
@@ -1239,8 +1502,8 @@
       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/indias-ai-revolution-1-million-gpus-data-the-future-of-ai/videoshow/137010997.cms",
       "normalizedUrl": "https://economictimes.indiatimes.com/tech/artificial-intelligence/indias-ai-revolution-1-million-gpus-data-the-future-of-ai/videoshow/137010997.cms",
       "title": "India's AI Revolution: 1 Million GPUs, Data & the Future of AI",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
+      "firstSeenAt": "2026-12-27T19:54:38.209Z",
+      "lastSeenAt": "2026-12-27T19:54:38.209Z",
       "card": {
         "id": "c8b260989e73",
         "title": "India's AI Revolution: 1 Million GPUs, Data & the Future of AI",
@@ -1249,7 +1512,11 @@
         "viralScore": 67,
         "viralArchetype": "India Spotlight",
         "velocityBadge": "🇮🇳 Rising in India",
-        "hinglishHook": "Sunne mein chhota lagta hai, par \"India's AI Revolution\" India ke tech scene ko next level pe le ja sakta hai!",
+        "summaryBullets": [
+          "Source: Economic Times Tech (India focus) · Signal: 🇮🇳 Rising in India.",
+          "Breaking headline — open original source link for full quote & stats before filming."
+        ],
+        "hinglishHook": "Breaking India Tech: \"India's AI Revolution\" — 30 seconds mein samjho actually kya hua aur tumhein kya karna chahiye!",
         "whyItCanGoViral": "Hyper-relevant India stories (policy, UPI, ISRO, Indian startups, consumer tech) trigger strong comment debates and fast regional algorithmic push.",
         "visualIdea": "Clean India flag accent pill over the Economic Times Tech headline card, cut between key facts on bold kinetic subtitles, and finish with a crisp summary slide.",
         "reelScriptOutline": [
@@ -1260,62 +1527,6 @@
         "sourceName": "Economic Times Tech",
         "sourceUrl": "https://economictimes.indiatimes.com/tech/artificial-intelligence/indias-ai-revolution-1-million-gpus-data-the-future-of-ai/videoshow/137010997.cms",
         "publishedAt": "2026-12-24T09:53:59.000Z"
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://economictimes.indiatimes.com/tech/internet/india-the-next-global-innovation-capital-ai-rd-population-scale-innovation/videoshow/137010716.cms": {
-      "url": "https://economictimes.indiatimes.com/tech/internet/india-the-next-global-innovation-capital-ai-rd-population-scale-innovation/videoshow/137010716.cms",
-      "normalizedUrl": "https://economictimes.indiatimes.com/tech/internet/india-the-next-global-innovation-capital-ai-rd-population-scale-innovation/videoshow/137010716.cms",
-      "title": "India: The Next Global Innovation Capital | AI, R&D & Population-Scale Innovation",
-      "firstSeenAt": "2026-12-27T19:48:52.267Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
-      "card": {
-        "id": "4b1131deec4d",
-        "title": "India: The Next Global Innovation Capital | AI, R&D & Population-Scale Innovation",
-        "category": "breaking",
-        "region": "india",
-        "viralScore": 67,
-        "viralArchetype": "India Spotlight",
-        "velocityBadge": "🇮🇳 Rising in India",
-        "hinglishHook": "Breaking India Tech: \"India\" — 30 seconds mein samjho actually kya hua aur tumhein kya karna chahiye!",
-        "whyItCanGoViral": "Hyper-relevant India stories (policy, UPI, ISRO, Indian startups, consumer tech) trigger strong comment debates and fast regional algorithmic push.",
-        "visualIdea": "Clean India flag accent pill over the Economic Times Tech headline card, cut between key facts on bold kinetic subtitles, and finish with a crisp summary slide.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Fast-paced breaking-news opening referencing the India impact from Economic Times Tech.",
-          "10-35s Core Breakdown/Demo: Explain what happened, why it matters for Indian creators/consumers/students, and one surprising number or rule from the report.",
-          "35-50s Takeaway & CTA: \"Is move ko 10 mein se kitne number doge? Comments mein debate shuru karo!\""
-        ],
-        "sourceName": "Economic Times Tech",
-        "sourceUrl": "https://economictimes.indiatimes.com/tech/internet/india-the-next-global-innovation-capital-ai-rd-population-scale-innovation/videoshow/137010716.cms",
-        "publishedAt": "2026-12-24T09:44:35.000Z"
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://eprint.iacr.org/2026/3595": {
-      "url": "https://eprint.iacr.org/2026/3595",
-      "normalizedUrl": "https://eprint.iacr.org/2026/3595",
-      "title": "New Collision Attacks on SHA-512",
-      "firstSeenAt": "2026-12-27T19:49:25.264Z",
-      "lastSeenAt": "2026-12-27T19:49:25.264Z",
-      "card": {
-        "id": "037e0a470c09",
-        "title": "New Collision Attacks on SHA-512",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 79,
-        "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⚡ 50 pts/hr on HN",
-        "hinglishHook": "Abhi internet pe yeh tech story tezi se viral ho rahi hai — \"New Collision Attacks on SHA-512\" — 30 second mein poori kahani samjho!",
-        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
-        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
-          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
-          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
-        ],
-        "sourceName": "Hacker News",
-        "sourceUrl": "https://eprint.iacr.org/2026/3595",
-        "publishedAt": "2026-12-27T11:10:56.000Z"
       },
       "scoredBy": "heuristic"
     }

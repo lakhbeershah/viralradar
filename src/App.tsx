@@ -174,7 +174,7 @@ export default function App() {
       if (score85Only && card.viralScore < 85) return false;
       if (last6HoursOnly && new Date(card.publishedAt).getTime() < sixHoursAgo) return false;
       if (q) {
-        const hay = `${card.title} ${card.hinglishHook} ${card.sourceName} ${card.viralArchetype} ${card.visualIdea} ${card.whyItCanGoViral} ${card.category}`.toLowerCase();
+        const hay = `${card.title} ${(card.summaryBullets ?? []).join(' ')} ${card.hinglishHook} ${card.sourceName} ${card.viralArchetype} ${card.visualIdea} ${card.whyItCanGoViral} ${card.category}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;

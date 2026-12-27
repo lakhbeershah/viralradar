@@ -10,6 +10,24 @@ interface HNItem {
   descendants?: number;
   time?: number;
   type?: string;
+  kids?: number[];
+  deleted?: boolean;
+  dead?: boolean;
+}
+
+async function fetchTopCommentSnippet(kids?: number[]): Promise<string> {
+  if (!kids || kids.length === 0) return '';
+  try {
+    const comment = await fetchJson<HNItem>(
+      `https://hacker-news.firebaseio.com/v0/item/${kids[0]}.json`,
+      {},
+      3_500,
+    );
+    if (!comment || comment.deleted || comment.dead || !comment.text) return '';
+    return truncate(stripHtml(comment.text).replace(/^"+|"+$/g, '').replace(/"/g, "'"), 175);
+  } catch {
+    return '';
+  }
 }
 
 async function fetchHackerNews(): Promise<RawCandidate[]> {
@@ -43,10 +61,16 @@ async function fetchHackerNews(): Promise<RawCandidate[]> {
       item.url && /^https?:\/\//i.test(item.url)
         ? item.url
         : `https://news.ycombinator.com/item?id=${item.id}`;
-    const snippet = item.text ? truncate(stripHtml(item.text), 260) : '';
+    const snippet = item.text ? truncate(stripHtml(item.text), 520) : '';
+    let domain = '';
+    try {
+      domain = new URL(targetUrl).hostname.replace(/^www\./, '');
+    } catch {
+      domain = 'news.ycombinator.com';
+    }
     const summary = snippet
-      ? `${snippet} (${score} pts, ${comments} comments, ${pointsPerHour} pts/hr on HN)`
-      : `${isShowHn ? 'New Show HN developer launch. ' : 'Trending on Hacker News. '}${score} upvotes and ${comments} comments (~${pointsPerHour} pts/hr).`;
+      ? `${snippet} | Link: ${domain}. | Traction: ${score} upvotes, ${comments} comments (~${pointsPerHour} pts/hr on HN).`
+      : `Hosted on ${domain} — reached ${score} upvotes and ${comments} comments (~${pointsPerHour} pts/hr on Hacker News).`;
 
     candidates.push({
       id: makeId(`hn:${item.id}`),
@@ -66,9 +90,29 @@ async function fetchHackerNews(): Promise<RawCandidate[]> {
     });
   }
 
-  return candidates
+  const topItems = candidates
     .sort((a, b) => (b.rawMetrics.pointsPerHour ?? 0) - (a.rawMetrics.pointsPerHour ?? 0))
     .slice(0, 18);
+
+  // Enrich top 10 HN stories that have no self-text with their #1 community comment for real discussion context
+  const rawById = new Map<string, HNItem>();
+  for (const res of settled) {
+    if (res.status === 'fulfilled' && res.value?.id) {
+      rawById.set(makeId(`hn:${res.value.id}`), res.value);
+    }
+  }
+  await Promise.allSettled(
+    topItems.slice(0, 10).map(async (cand) => {
+      const raw = rawById.get(cand.id);
+      if (!raw || raw.text) return;
+      const topComment = await fetchTopCommentSnippet(raw.kids);
+      if (topComment) {
+        cand.summary = `${cand.summary} Top HN comment: "${topComment}"`;
+      }
+    }),
+  );
+
+  return topItems;
 }
 
 export const hackerNewsSources: SourceTask[] = [

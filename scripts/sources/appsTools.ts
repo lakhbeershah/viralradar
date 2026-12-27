@@ -32,10 +32,14 @@ async function fetchHuggingFaceSpaces(): Promise<RawCandidate[]> {
       const likes = space.likes ?? 0;
       const trendingScore = space.trendingScore ?? 0;
 
+      const tagSnippet = space.tags?.length
+        ? ` Tags: ${space.tags.filter((t) => !t.startsWith('region:')).slice(0, 5).join(', ')}.`
+        : '';
+
       return {
         id: makeId(`hf-space:${space.id}`),
         title,
-        summary: `${shortDesc} SDK: ${space.sdk ?? 'web'}. ${likes.toLocaleString()} likes, trending score ${trendingScore}. Try live in browser for Reel screen-recording!`,
+        summary: `${shortDesc}.${tagSnippet} Powered by ${space.sdk ?? 'web'} SDK on Hugging Face Spaces. ${likes.toLocaleString()} likes with trending score ${Math.round(trendingScore)}. Interactive browser demo ready to test live.`.replace(/\.\./g, '.'),
         url: `https://huggingface.co/spaces/${space.id}`,
         sourceName: 'Hugging Face Spaces',
         category: 'apps-tools',

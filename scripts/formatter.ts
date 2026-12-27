@@ -47,6 +47,11 @@ export function formatTextReport(payload: ViralFeedPayload): string {
     );
     lines.push(`Velocity: ${card.velocityBadge} | Source: ${card.sourceName} (${age})`);
     lines.push('');
+    lines.push(`  KEY SUMMARY POINTS:`);
+    (card.summaryBullets ?? []).forEach((pt) => {
+      lines.push(`  • ${pt}`);
+    });
+    lines.push('');
     lines.push(`  3-SEC HINGLISH HOOK:`);
     lines.push(`  "${card.hinglishHook}"`);
     lines.push('');

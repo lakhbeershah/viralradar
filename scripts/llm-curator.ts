@@ -108,6 +108,143 @@ function computeHeuristicScore(c: RawCandidate): number {
   return clamped;
 }
 
+function cleanSentence(s: string): string {
+  return s
+    .replace(/\s+/g, ' ')
+    .replace(/\s+([,.;:!?])/g, '$1')
+    .replace(/\b(Read more|Continue reading|Click here|The post .* appeared first on .*)\.?$/i, '')
+    .replace(/^[-•*·|]\s+/, '')
+    .trim();
+}
+
+function splitIntoSentences(text: string): string[] {
+  if (!text) return [];
+  const cleaned = text
+    .replace(/\r?\n+/g, '. ')
+    .replace(/\s+/g, ' ')
+    .replace(/\b(Mr|Mrs|Ms|Dr|Prof|Inc|Ltd|Co|U\.S|U\.K|e\.g|i\.e|vs|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\./gi, '$1<DOT>')
+    .replace(/(\d)\.(\d)/g, '$1<DOT>$2');
+
+  return cleaned
+    .split(/(?<=[.!?])\s+(?=[A-Z0-9"“‘])|\s+\|\s+/)
+    .map((s) => cleanSentence(s.replace(/<DOT>/g, '.')))
+    .filter((s) => s.length >= 20);
+}
+
+function extractSummaryBullets(c: RawCandidate): string[] {
+  const bullets: string[] = [];
+  const seenLower = new Set<string>();
+
+  const pushUnique = (raw: string, maxLen = 155) => {
+    const cleaned = cleanSentence(raw);
+    if (cleaned.length < 18) return;
+    const key = cleaned.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 42);
+    if (!key || seenLower.has(key)) return;
+    // Skip near-duplicate of headline alone
+    if (cleaned.toLowerCase() === c.title.toLowerCase()) return;
+    seenLower.add(key);
+    bullets.push(truncate(cleaned, maxLen));
+  };
+
+  // Extract Top HN comment separately BEFORE sentence splitting so quotes aren't broken mid-sentence
+  let hnComment = '';
+  let mainSummary = c.summary;
+  const commentMatch = c.summary.match(/Top HN comment:\s*"([\s\S]*)"$/);
+  if (commentMatch) {
+    hnComment = cleanSentence(commentMatch[1]);
+    mainSummary = c.summary.slice(0, commentMatch.index).trim();
+  }
+
+  // Clean trailing duplicate source name from Google News summaries
+  if (c.sourceName.startsWith('Google News')) {
+    mainSummary = mainSummary.replace(/\s+(NDTV Profit|CNBC TV18|Times of India|The Hindu|Economic Times|Livemint|India Today|Hindustan Times|Business Standard|Moneycontrol|Gadgets 360|TechCrunch)$/i, '').trim();
+  }
+
+  // 1. Pull real factual sentences from the fetched article/repo/API summary
+  const sentences = splitIntoSentences(mainSummary);
+  for (const s of sentences) {
+    if (bullets.length >= 4) break;
+    // Skip generic boilerplate filler phrases
+    if (/^ranked among today's top repositories on github trending\.?$/i.test(s)) continue;
+    if (/^community discussion on hacker news/i.test(s)) continue;
+    // If Google News summary is literally just the title verbatim, skip duplication
+    const titlePrefix = c.title.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 35);
+    const sPrefix = s.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 35);
+    if (c.sourceName.startsWith('Google News') && titlePrefix && sPrefix === titlePrefix) continue;
+    pushUnique(s);
+  }
+
+  // 2. Attach intact Top HN comment bullet ("what people in trending are saying")
+  if (hnComment && bullets.length < 5) {
+    pushUnique(`Top HN comment: "${truncate(hnComment, 130)}"`, 165);
+  }
+
+  // 3. Add structured factual bullets from real metrics & metadata (without duplicating existing stats)
+  const hasStatsBullet = bullets.some((b) => /\b(stars|forks|pts\/hr|upvotes|likes)\b/i.test(b));
+  if (c.category === 'github' && !hasStatsBullet) {
+    const statParts: string[] = [];
+    if (c.rawMetrics.starsToday) statParts.push(`+${c.rawMetrics.starsToday.toLocaleString()} stars/day`);
+    if (c.rawMetrics.stars) statParts.push(`${c.rawMetrics.stars.toLocaleString()} total stars`);
+    if (c.rawMetrics.forks) statParts.push(`${c.rawMetrics.forks.toLocaleString()} forks`);
+    if (c.rawMetrics.repoAgeDays) statParts.push(`created ~${Math.max(1, Math.round(c.rawMetrics.repoAgeDays))}d ago`);
+    if (statParts.length > 0 && bullets.length < 5) {
+      pushUnique(`GitHub traction: ${statParts.join(' · ')}.`);
+    }
+  }
+  if (c.category === 'github' && c.rawMetrics.language && bullets.length < 5 && !bullets.some((b) => b.includes(c.rawMetrics.language!))) {
+    pushUnique(`Tech stack: Built primarily in ${c.rawMetrics.language} (open-source).`);
+  }
+  if (c.sourceName.startsWith('Hacker News') && c.rawMetrics.points && bullets.length < 5 && !hasStatsBullet) {
+    pushUnique(
+      `HN velocity: ${c.rawMetrics.points.toLocaleString()} upvotes · ${c.rawMetrics.comments ?? 0} comments (~${c.rawMetrics.pointsPerHour ?? 0} pts/hr).`,
+    );
+  }
+  if (c.sourceName === 'Hugging Face Spaces' && c.rawMetrics.likes !== undefined && bullets.length < 5 && !hasStatsBullet) {
+    pushUnique(
+      `HF traction: ${c.rawMetrics.likes.toLocaleString()} likes · trending score ${Math.round(c.rawMetrics.trendingScore ?? 0)}.`,
+    );
+  }
+
+  // 4. Cross-source or regional momentum context
+  if (c.relatedSources && c.relatedSources.length > 0 && bullets.length < 5) {
+    const names = c.relatedSources.map((r) => r.name).join(', ');
+    pushUnique(`Also covered by ${c.relatedSources.length} more source${c.relatedSources.length > 1 ? 's' : ''}: ${names}.`);
+  }
+  if (c.rawMetrics.approxTraffic && bullets.length < 5) {
+    pushUnique(`Google Trends India volume: ${c.rawMetrics.approxTraffic} searches right now.`);
+  }
+
+  // 5. Crisp non-debug fallback bullets so cards always give useful scan points (never internal +15/+6 scores)
+  if (bullets.length < 3) {
+    const outletMatch = c.summary.match(/\s(NDTV Profit|CNBC TV18|Times of India|The Hindu|Economic Times|Livemint|India Today|Hindustan Times|Business Standard|Moneycontrol|Gadgets 360)$/i);
+    if (outletMatch) {
+      pushUnique(`Covered by ${outletMatch[1]} (${c.sourceName}).`);
+    } else {
+      pushUnique(
+        `Source: ${c.sourceName}${c.region === 'india' ? ' (India focus)' : ' (Global)'} · Signal: ${buildVelocityBadge(c)}.`,
+      );
+    }
+  }
+  if (bullets.length < 3) {
+    const angle =
+      c.category === 'cyber-india'
+        ? 'Security/alert update relevant for users monitoring scams, data leaks, and policy changes.'
+        : c.category === 'space-future'
+          ? 'Space/science update — strong visual storytelling angle for Reels.'
+          : c.category === 'apps-tools'
+            ? 'New tool/demo launch suitable for a live browser screen-recording Reel.'
+            : c.category === 'github'
+              ? 'Open-source repository — check README/demo GIF directly from the source link.'
+              : 'Breaking headline — open original source link for full quote & stats before filming.';
+    pushUnique(angle);
+  }
+  if (bullets.length === 0) {
+    pushUnique(truncate(c.title, 150));
+  }
+
+  return bullets.slice(0, 5);
+}
+
 function generateHeuristicCard(c: RawCandidate, variantSeed = 0): ViralTopicCard {
   const archetype = inferArchetype(c);
   const viralScore = computeHeuristicScore(c);
@@ -259,6 +396,7 @@ function generateHeuristicCard(c: RawCandidate, variantSeed = 0): ViralTopicCard
     viralScore,
     viralArchetype: archetype,
     velocityBadge,
+    summaryBullets: extractSummaryBullets(c),
     hinglishHook,
     whyItCanGoViral,
     visualIdea,
@@ -332,6 +470,10 @@ function sanitizeCard(raw: Record<string, unknown>, fallbackCandidate: RawCandid
       : heuristic.reelScriptOutline;
 
   const title = truncate(String(raw.title ?? '').trim() || heuristic.title, 140);
+  const rawBullets = Array.isArray(raw.summaryBullets)
+    ? raw.summaryBullets.map((b) => cleanSentence(String(b ?? ''))).filter((b) => b.length >= 10).slice(0, 5)
+    : [];
+  const summaryBullets = rawBullets.length >= 3 ? rawBullets : heuristic.summaryBullets;
   const hinglishHook = String(raw.hinglishHook ?? '').trim() || heuristic.hinglishHook;
   const whyItCanGoViral = String(raw.whyItCanGoViral ?? '').trim() || heuristic.whyItCanGoViral;
   const visualIdea = String(raw.visualIdea ?? '').trim() || heuristic.visualIdea;
@@ -350,6 +492,7 @@ function sanitizeCard(raw: Record<string, unknown>, fallbackCandidate: RawCandid
     viralScore,
     viralArchetype,
     velocityBadge,
+    summaryBullets,
     hinglishHook,
     whyItCanGoViral,
     visualIdea,
@@ -371,7 +514,7 @@ async function callLlmCurator(
   const compactBatch = candidates.map((c) => ({
     id: c.id,
     title: c.title,
-    summary: truncate(c.summary, 220),
+    summary: truncate(c.summary, 700),
     sourceName: c.sourceName,
     sourceUrl: c.url,
     category: c.category,
@@ -403,6 +546,7 @@ Rules:
       "viralScore": 0-100 integer,
       "viralArchetype": "Free Open-Source Gem" | "Big Tech Drop" | "Urgent Cyber Alert" | "Future Shock" | "Secret AI Tool" | "India Spotlight",
       "velocityBadge": "e.g. 🔥 +840 Stars Today or ⚡ Trending on 3 Sources or 🚨 Fresh < 2h ago",
+      "summaryBullets": ["4 to 5 crisp, factual bullet points summarizing EVERYTHING important in this story: what happened, who built/said it, key numbers/features/comments, and why it matters. No filler, strictly grounded in input."],
       "hinglishHook": "Spoken 3-second opening line in natural conversational Delhi Hinglish (Roman script)",
       "whyItCanGoViral": "1-sentence audience psychology explanation",
       "visualIdea": "Specific B-roll or screen-recording instruction for the Reel",
@@ -499,10 +643,12 @@ export async function curateViralTopics(
   for (const c of candidates) {
     const norm = normalizeUrl(c.url);
     const cached = activeEntries[norm];
-    // Reuse cached LLM card (or cached heuristic card only when LLM is not newly available)
+    // Reuse cached card only when it already has summaryBullets and LLM isn't newly available
     const canReuse =
       !forceRescore &&
       Boolean(cached) &&
+      Array.isArray(cached.card.summaryBullets) &&
+      cached.card.summaryBullets.length > 0 &&
       (cached.scoredBy === 'llm' || !hasLlmKey);
 
     if (canReuse && cached) {

@@ -205,6 +205,23 @@ export function ScriptModal({
             </p>
           </div>
 
+          {/* Key Summary Points inside Modal */}
+          {card.summaryBullets && card.summaryBullets.length > 0 && (
+            <div className="rounded-xl border border-cyan-500/25 border-l-4 border-l-cyan-400 bg-cyan-500/[0.05] p-4 space-y-2">
+              <span className="text-xs font-bold uppercase tracking-wider text-cyan-300">
+                📌 Key Summary Points
+              </span>
+              <ul className="space-y-1.5 text-sm leading-relaxed text-slate-100">
+                {card.summaryBullets.map((pt, i) => (
+                  <li key={i} className="flex items-start gap-2.5">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-400" aria-hidden="true" />
+                    <span>{pt}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           {/* 3-Sec Hinglish Hook */}
           <div className="rounded-xl border border-emerald-500/30 border-l-4 border-l-emerald-400 bg-emerald-500/[0.08] p-4 space-y-2.5">
             <div className="flex items-center justify-between gap-2">

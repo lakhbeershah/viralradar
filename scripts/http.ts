@@ -11,7 +11,9 @@ const rssParser = new Parser({
     item: [
       ['ht:approx_traffic', 'approxTraffic'],
       ['media:description', 'mediaDescription'],
+      ['content:encoded', 'contentEncoded'],
       ['dc:creator', 'creator'],
+      ['ht:news_item', 'newsItems'],
     ],
   },
 });
@@ -172,13 +174,36 @@ export async function fetchRssFeed(config: RssFeedConfig): Promise<RawCandidate[
       if (!link || !/^https?:\/\//i.test(link)) return null;
 
       const extended = item as unknown as Record<string, unknown>;
-      const summaryRaw =
-        item.contentSnippet ??
-        (typeof extended.mediaDescription === 'string' ? extended.mediaDescription : '') ??
-        item.content ??
-        item.summary ??
-        '';
-      const summary = truncate(stripHtml(summaryRaw), 320);
+      const contentEncoded = typeof extended.contentEncoded === 'string' ? stripHtml(extended.contentEncoded) : '';
+      const mediaDesc = typeof extended.mediaDescription === 'string' ? stripHtml(extended.mediaDescription) : '';
+      const snippet = stripHtml(item.contentSnippet ?? '');
+      const fullContent = stripHtml(item.content ?? '');
+      const rssSummary = stripHtml(item.summary ?? '');
+
+      // Google Trends RSS embeds related article headlines inside ht:news_item
+      let trendsContext = '';
+      if (Array.isArray(extended.newsItems)) {
+        const titles = extended.newsItems
+          .map((ni) => {
+            const obj = ni as Record<string, unknown>;
+            const rawNewsTitle = obj['ht:news_item_title'];
+            const rawSrc = obj['ht:news_item_source'];
+            const t = Array.isArray(rawNewsTitle) ? String(rawNewsTitle[0] ?? '') : String(rawNewsTitle ?? '');
+            const s = Array.isArray(rawSrc) ? String(rawSrc[0] ?? '') : String(rawSrc ?? '');
+            const cleanT = stripHtml(t);
+            const cleanS = stripHtml(s);
+            return cleanT ? (cleanS ? `${cleanT} (${cleanS})` : cleanT) : '';
+          })
+          .filter(Boolean)
+          .slice(0, 4);
+        trendsContext = titles.join('. ');
+      }
+
+      // Pick the richest clean text available (up to 950 chars) so we can build 4-5 real summary points
+      const candidatesText = [trendsContext, contentEncoded, fullContent, rssSummary, mediaDesc, snippet]
+        .filter((t) => t.length > 0)
+        .sort((a, b) => b.length - a.length);
+      const summary = truncate(candidatesText[0] ?? '', 950);
       const approxTraffic =
         typeof extended.approxTraffic === 'string' ? extended.approxTraffic.trim() : undefined;
 

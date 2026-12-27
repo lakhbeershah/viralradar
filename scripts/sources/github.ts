@@ -47,12 +47,12 @@ async function fetchGitHubVelocityRepos(): Promise<RawCandidate[]> {
     const starsPerDay = Math.round(repo.stargazers_count / ageDays);
     const desc = repo.description?.trim() || 'New breakout open-source project gaining rapid developer traction on GitHub.';
     const langText = repo.language ? ` [${repo.language}]` : '';
-    const topicsText = repo.topics?.length ? ` Topics: ${repo.topics.slice(0, 5).join(', ')}.` : '';
+    const topicsText = repo.topics?.length ? ` Topics: ${repo.topics.slice(0, 6).join(', ')}.` : '';
 
     return {
       id: makeId(`gh-api:${repo.full_name}`),
       title: `${repo.full_name}${langText}: ${desc}`.slice(0, 180),
-      summary: `${desc}${topicsText} ${repo.stargazers_count.toLocaleString()} stars in ${Math.max(1, Math.round(ageDays))}d (~${starsPerDay}/day).`,
+      summary: `${desc}.${topicsText} Built in ${repo.language || 'open-source stack'}. Gained ${repo.stargazers_count.toLocaleString()} stars and ${repo.forks_count.toLocaleString()} forks in ${Math.max(1, Math.round(ageDays))} days (~${starsPerDay.toLocaleString()} stars/day).`.replace(/\.\./g, '.'),
       url: repo.html_url,
       sourceName: 'GitHub Breakout API',
       category: 'github',
@@ -114,11 +114,17 @@ async function fetchGitHubTrendingDaily(): Promise<RawCandidate[]> {
 
     const summary = desc || 'Trending open-source repository surging on GitHub Trending today.';
     const langTag = language ? ` [${language}]` : '';
+    const langSentence = language ? `Primary language: ${language}.` : 'Open-source stack on GitHub.';
+    const statsParts = [];
+    if (starsToday > 0) statsParts.push(`+${starsToday.toLocaleString()} stars today`);
+    if (stars > 0) statsParts.push(`${stars.toLocaleString()} total stars`);
+    if (forks > 0) statsParts.push(`${forks.toLocaleString()} forks`);
+    const statsSentence = statsParts.length > 0 ? `Momentum: ${statsParts.join(', ')}.` : '';
 
     results.push({
       id: makeId(`gh-trending:${fullName}`),
       title: `${fullName}${langTag}: ${summary}`.slice(0, 180),
-      summary: `${summary} ${starsToday ? `+${starsToday.toLocaleString()} stars today.` : ''} Total: ${stars.toLocaleString()} stars.`.trim(),
+      summary: `${summary}. ${langSentence} ${statsSentence} Ranked among today's top repositories on GitHub Trending.`.replace(/\.\./g, '.').trim(),
       url: `https://github.com/${fullName}`,
       sourceName: 'GitHub Trending',
       category: 'github',

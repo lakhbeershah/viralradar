@@ -41,9 +41,9 @@ async function fetchRedditSub(subreddit: string, limit: number): Promise<RawCand
           : `https://www.reddit.com${post.permalink}`;
       const ups = post.ups ?? 0;
       const comments = post.num_comments ?? 0;
-      const textSnippet = post.selftext ? truncate(stripHtml(post.selftext), 240) : '';
+      const textSnippet = post.selftext ? truncate(stripHtml(post.selftext), 600) : '';
       const summary = textSnippet
-        ? `${textSnippet} (${ups.toLocaleString()} upvotes, ${comments} comments on r/${subreddit})`
+        ? `${textSnippet} Traction: ${ups.toLocaleString()} upvotes and ${comments} comments on r/${subreddit}.`
         : `Trending on r/${subreddit} with ${ups.toLocaleString()} upvotes and ${comments} comments.`;
 
       return {

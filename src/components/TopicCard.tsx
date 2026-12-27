@@ -34,12 +34,25 @@ export function TopicCard({
   onToggleFilmed,
   onNotify,
 }: TopicCardProps) {
+  const [copiedSummary, setCopiedSummary] = useState(false);
   const [copiedHook, setCopiedHook] = useState(false);
   const [expanded, setExpanded] = useState(false);
 
   const scoreStyle = getScoreStyle(card.viralScore);
   const archetypeClass = getArchetypeClass(card.viralArchetype);
   const relativeTime = formatRelativeTime(card.publishedAt);
+  const summaryPoints = card.summaryBullets ?? [];
+
+  const handleCopySummary = async (e: React.MouseEvent) => {
+    e.stopPropagation();
+    const text = `${card.title}\n${summaryPoints.map((pt) => `• ${pt}`).join('\n')}`;
+    const ok = await copyToClipboard(text);
+    if (ok) {
+      setCopiedSummary(true);
+      onNotify('Summary points copied!');
+      setTimeout(() => setCopiedSummary(false), 1800);
+    }
+  };
 
   const handleCopyHook = async (e: React.MouseEvent) => {
     e.stopPropagation();
@@ -136,36 +149,67 @@ export function TopicCard({
           </div>
         </div>
 
-        {/* Highlighted 3-Sec Hinglish Hook Box */}
-        <div className="rounded-xl border border-emerald-500/20 border-l-[3px] border-l-emerald-400 bg-emerald-500/[0.06] p-3 space-y-2">
+        {/* Outside Card: Key Summary Bullet Points (4-5 crisp points) */}
+        <div className="rounded-xl border border-cyan-500/20 border-l-[3px] border-l-cyan-400 bg-cyan-500/[0.045] p-3 space-y-2">
           <div className="flex items-center justify-between gap-2">
-            <span className="text-[10.5px] font-bold uppercase tracking-wider text-emerald-300">
-              🎙️ 3-Sec Hinglish Hook
+            <span className="text-[10.5px] font-bold uppercase tracking-wider text-cyan-300">
+              📌 Summary • {summaryPoints.length} Key Points
             </span>
             <button
               type="button"
-              onClick={handleCopyHook}
-              className={`inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-[11px] font-semibold transition ${
-                copiedHook
-                  ? 'border-emerald-400/50 bg-emerald-500/25 text-emerald-200'
-                  : 'border-slate-700/80 bg-slate-900/90 text-slate-200 hover:border-emerald-400/50 hover:text-emerald-200'
+              onClick={handleCopySummary}
+              className={`inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-[10.5px] font-semibold transition ${
+                copiedSummary
+                  ? 'border-cyan-400/50 bg-cyan-500/25 text-cyan-200'
+                  : 'border-slate-700/80 bg-slate-900/90 text-slate-300 hover:border-cyan-400/50 hover:text-cyan-200'
               }`}
             >
-              {copiedHook ? <Check className="h-3 w-3" /> : <Copy className="h-3 w-3" />}
-              <span>{copiedHook ? 'Copied' : 'Copy Hook'}</span>
+              {copiedSummary ? <Check className="h-3 w-3" /> : <Copy className="h-3 w-3" />}
+              <span>{copiedSummary ? 'Copied' : 'Copy'}</span>
             </button>
           </div>
-          <p className="text-[13px] leading-relaxed text-slate-100/95 font-medium">
-            “{card.hinglishHook}”
-          </p>
+          <ul className="space-y-1.5 text-[12.5px] leading-[1.45] text-slate-100/92">
+            {summaryPoints.map((point, idx) => (
+              <li key={idx} className="flex items-start gap-2">
+                <span
+                  className="mt-[6px] h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-400/85"
+                  aria-hidden="true"
+                />
+                <span>{point}</span>
+              </li>
+            ))}
+          </ul>
         </div>
 
-        {/* Inline Expandable Quick Outline */}
+        {/* Inline Expandable Drawer: 3-Sec Hinglish Hook + 45-50s Script Outline */}
         {expanded && (
-          <div className="rounded-xl border border-slate-800 bg-slate-950/75 p-3 space-y-2.5 text-xs">
+          <div className="rounded-xl border border-slate-800 bg-slate-950/80 p-3 space-y-2.5 text-xs">
+            <div className="rounded-lg border border-emerald-500/25 border-l-2 border-l-emerald-400 bg-emerald-500/[0.06] p-2.5 space-y-1.5">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-300">
+                  🎙️ 3-Sec Hinglish Hook
+                </span>
+                <button
+                  type="button"
+                  onClick={handleCopyHook}
+                  className={`inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[10px] font-semibold transition ${
+                    copiedHook
+                      ? 'border-emerald-400/50 bg-emerald-500/25 text-emerald-200'
+                      : 'border-slate-700/80 bg-slate-900 text-slate-200 hover:border-emerald-400/50 hover:text-emerald-200'
+                  }`}
+                >
+                  {copiedHook ? <Check className="h-2.5 w-2.5" /> : <Copy className="h-2.5 w-2.5" />}
+                  <span>{copiedHook ? 'Copied' : 'Copy Hook'}</span>
+                </button>
+              </div>
+              <p className="text-[12.5px] leading-snug text-slate-100 font-medium">
+                “{card.hinglishHook}”
+              </p>
+            </div>
+
             <div className="space-y-1.5">
               <div className="font-semibold text-slate-300 uppercase tracking-wider text-[10px]">
-                45-Sec Script Outline
+                45–50s Script Outline
               </div>
               <ol className="space-y-1.5 text-slate-300 leading-relaxed">
                 {card.reelScriptOutline.map((step, i) => (
