@@ -1,14 +1,14 @@
 ==============================================================================
 VIRALRADAR — AI TECH & BREAKING NEWS REEL IDEATION REPORT (GLOBAL + INDIA EDITION)
 ==============================================================================
-Generated   : 28 Dec 2026, 1:29 am IST (2026-12-27T19:59:49.898Z)
+Generated   : 28 Dec 2026, 4:53 am IST (2026-12-27T23:23:13.187Z)
 Engine Mode : HEURISTIC (Deterministic Heuristic Scorer)
-Sources     : 19/21 live | 262 raw items fetched | 24 top Reel ideas ranked
+Sources     : 19/21 live | 263 raw items fetched | 24 top Reel ideas ranked
 ==============================================================================
 
 [#01] Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
 Score: 89/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +384 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub Trending (1m ago)
+Velocity: 🔥 +384 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub Trending (3h ago)
 
   KEY SUMMARY POINTS:
   • 📡 Your own AI-powered news radar.
@@ -37,7 +37,7 @@ Velocity: 🔥 +384 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub Tr
 
 [#02] yushui2022/Moltskin-Browser: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local…
 Score: 88/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +227 Stars Today | Source: GitHub Trending (1m ago)
+Velocity: 🔥 +227 Stars Today | Source: GitHub Trending (3h ago)
 
   KEY SUMMARY POINTS:
   • Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex…
@@ -63,7 +63,7 @@ Velocity: 🔥 +227 Stars Today | Source: GitHub Trending (1m ago)
 
 [#03] kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 Score: 88/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +881 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub Trending Weekly (18h ago)
+Velocity: 🔥 +881 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub Trending Weekly (21h ago)
 
   KEY SUMMARY POINTS:
   • Reverse engineer any website into a typed API client.
@@ -87,12 +87,12 @@ Velocity: 🔥 +881 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub Tr
   Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.
 
   PRIMARY SOURCE: https://github.com/kalil0321/reverse-api-engineer
-  CROSS-SOURCES : Product Hunt -> https://www.producthunt.com/products/reverse-api-engineer
+  CROSS-SOURCES : Hacker News -> https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20
 ------------------------------------------------------------------------------
 
 [#04] google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos
 Score: 87/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +505 Stars Today | Source: GitHub Trending (1m ago)
+Velocity: 🔥 +505 Stars Today | Source: GitHub Trending (3h ago)
 
   KEY SUMMARY POINTS:
   • Skills, prompts, and scripts used to build and reproduce Gemini model demos.
@@ -118,7 +118,7 @@ Velocity: 🔥 +505 Stars Today | Source: GitHub Trending (1m ago)
 
 [#05] sergebulaev/linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft…
 Score: 85/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +679 Stars Today | Source: GitHub Trending (0m ago)
+Velocity: 🔥 +679 Stars Today | Source: GitHub Trending (3h ago)
 
   KEY SUMMARY POINTS:
   • Claude skills for LinkedIn.
@@ -146,7 +146,7 @@ Velocity: 🔥 +679 Stars Today | Source: GitHub Trending (0m ago)
 
 [#06] NVIDIA/warp: A Python framework for GPU-accelerated simulation, robotics, and machine learning.
 Score: 85/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +208 Stars Today | Source: GitHub Trending (0m ago)
+Velocity: 🔥 +208 Stars Today | Source: GitHub Trending (3h ago)
 
   KEY SUMMARY POINTS:
   • A Python framework for GPU-accelerated simulation, robotics, and machine learning.
@@ -170,61 +170,9 @@ Velocity: 🔥 +208 Stars Today | Source: GitHub Trending (0m ago)
   PRIMARY SOURCE: https://github.com/NVIDIA/warp
 ------------------------------------------------------------------------------
 
-[#07] The anime girl blocking bots from websites
+[#07] New stool test detects 90% of colorectal cancer cases
 Score: 82/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ 37 pts/hr on HN | Source: Hacker News (26m ago)
-
-  KEY SUMMARY POINTS:
-  • Hosted on keyspace.blog — reached 15 upvotes and 5 comments (~35.9 pts/hr on Hacker News).
-  • Source: Hacker News (Global) · Signal: ⚡ 36 pts/hr on HN.
-  • Breaking headline — open original source link for full quote & stats before filming.
-
-  3-SEC HINGLISH HOOK:
-  "Agar AI aur tech follow karte ho, toh "The anime girl blocking bots from websites" aapki feed mein aaj zaroor aane wala hai!"
-
-  45-SEC REEL SCRIPT OUTLINE:
-  1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
-  2. 10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.
-  3. 35-50s Takeaway & CTA: "Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!"
-
-  VISUAL / SCREEN-RECORD IDEA:
-  Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
-
-  WHY IT CAN GO VIRAL:
-  Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
-
-  PRIMARY SOURCE: https://www.keyspace.blog/p/the-anime-girl-protecting-websites
-------------------------------------------------------------------------------
-
-[#08] Things AI won't do in 2027
-Score: 82/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ 43 pts/hr on HN | Source: Hacker News (41m ago)
-
-  KEY SUMMARY POINTS:
-  • Hosted on arnoldkling.substack.com — reached 28 upvotes and 12 comments (~41.9 pts/hr on Hacker News).
-  • Top HN comment: "Will AI only 'arrive' for some when it fixes the unfixable? AI might do those things, but indirectly. Most of the list is the…"
-  • Source: Hacker News (Global) · Signal: ⚡ 42 pts/hr on HN.
-
-  3-SEC HINGLISH HOOK:
-  "Bhai, Hacker News pe abhi sabse badi khabar yeh chal rahi hai: "Things AI won't do in 2027"!"
-
-  45-SEC REEL SCRIPT OUTLINE:
-  1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
-  2. 10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.
-  3. 35-50s Takeaway & CTA: "Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!"
-
-  VISUAL / SCREEN-RECORD IDEA:
-  Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
-
-  WHY IT CAN GO VIRAL:
-  Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
-
-  PRIMARY SOURCE: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027
-------------------------------------------------------------------------------
-
-[#09] New stool test detects 90% of colorectal cancer cases
-Score: 82/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ 46 pts/hr on HN | Source: Hacker News (1h ago)
+Velocity: ⚡ 44 pts/hr on HN | Source: Hacker News (4h ago)
 
   KEY SUMMARY POINTS:
   • Hosted on sciencedaily.com — reached 55 upvotes and 13 comments (~45.5 pts/hr on Hacker News).
@@ -248,9 +196,35 @@ Velocity: ⚡ 46 pts/hr on HN | Source: Hacker News (1h ago)
   PRIMARY SOURCE: https://www.sciencedaily.com/releases/2026/12/261220230524.htm
 ------------------------------------------------------------------------------
 
-[#10] JSON Huang: an algorithm for parsing JSON on GPUs
+[#08] AI debt insurance cost surges to record level
 Score: 80/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ 74 pts/hr on HN | Source: Hacker News (3h ago)
+Velocity: ⚡ 36 pts/hr on HN | Source: Hacker News (3h ago)
+
+  KEY SUMMARY POINTS:
+  • Hosted on ft.com — reached 139 upvotes and 74 comments (~35.6 pts/hr on Hacker News).
+  • Top HN comment: "This is the best chart I could find to compare to the great financial crisis. It looks like the banks CDS topped out at a little…"
+  • Source: Hacker News (Global) · Signal: ⚡ 36 pts/hr on HN.
+
+  3-SEC HINGLISH HOOK:
+  "Abhi internet pe yeh tech story tezi se viral ho rahi hai — "AI debt insurance cost surges to record level" — 30 second mein poori kahani samjho!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
+  2. 10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.
+  3. 35-50s Takeaway & CTA: "Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
+
+  WHY IT CAN GO VIRAL:
+  Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
+
+  PRIMARY SOURCE: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de
+------------------------------------------------------------------------------
+
+[#09] JSON Huang: an algorithm for parsing JSON on GPUs
+Score: 80/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
+Velocity: ⚡ 62 pts/hr on HN | Source: Hacker News (6h ago)
 
   KEY SUMMARY POINTS:
   • Hosted on chunkofcoal.com — reached 232 upvotes and 51 comments (~74 pts/hr on Hacker News).
@@ -274,9 +248,9 @@ Velocity: ⚡ 74 pts/hr on HN | Source: Hacker News (3h ago)
   PRIMARY SOURCE: http://chunkofcoal.com/posts/gpu-json/
 ------------------------------------------------------------------------------
 
-[#11] Pulling Up the Ladder, Locking Down the Future
+[#10] Pulling Up the Ladder, Locking Down the Future
 Score: 80/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ 71 pts/hr on HN | Source: Hacker News (4h ago)
+Velocity: ⚡ 94 pts/hr on HN | Source: Hacker News (8h ago)
 
   KEY SUMMARY POINTS:
   • Hosted on joshstrange.com — reached 352 upvotes and 154 comments (~71.3 pts/hr on Hacker News).
@@ -300,17 +274,17 @@ Velocity: ⚡ 71 pts/hr on HN | Source: Hacker News (4h ago)
   PRIMARY SOURCE: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
 ------------------------------------------------------------------------------
 
-[#12] Dedicated Cryptanalysis Safeguards for Gemini
-Score: 80/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ 28 pts/hr on HN · ⚡ Trending on 2 Sources | Source: Hacker News (4h ago)
+[#11] Tinyapps.org: catalog of <1.44MB software for Windows and Mac
+Score: 79/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
+Velocity: ⚡ 30 pts/hr on HN | Source: Hacker News (9h ago)
 
   KEY SUMMARY POINTS:
-  • Hosted on deepmind.google — reached 137 upvotes and 161 comments (~27.6 pts/hr on Hacker News).
-  • Also covered by 1 more source: Techmeme.
-  • Source: Hacker News (Global) · Signal: ⚡ 28 pts/hr on HN · ⚡ Trending on 2 Sources.
+  • Hosted on tinyapps.org — reached 290 upvotes and 56 comments (~30.1 pts/hr on Hacker News).
+  • Source: Hacker News (Global) · Signal: ⚡ 30 pts/hr on HN.
+  • Breaking headline — open original source link for full quote & stats before filming.
 
   3-SEC HINGLISH HOOK:
-  "Abhi internet pe yeh tech story tezi se viral ho rahi hai — "Dedicated Cryptanalysis Safeguards for Gemini" — 30 second mein poori kahani samjho!"
+  "Agar AI aur tech follow karte ho, toh "Tinyapps.org" aapki feed mein aaj zaroor aane wala hai!"
 
   45-SEC REEL SCRIPT OUTLINE:
   1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
@@ -323,13 +297,65 @@ Velocity: ⚡ 28 pts/hr on HN · ⚡ Trending on 2 Sources | Source: Hacker News
   WHY IT CAN GO VIRAL:
   Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
 
-  PRIMARY SOURCE: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
-  CROSS-SOURCES : Techmeme -> https://www.techmeme.com/261227/p9#a261227p9
+  PRIMARY SOURCE: https://tinyapps.org/
 ------------------------------------------------------------------------------
 
-[#13] local-llm-leaderboard (OpenEvals/local-llm-leaderboard): Live interactive static demo trending right now on Hugging Face Spaces.
+[#12] Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023
+Score: 79/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
+Velocity: ⚡ 33 pts/hr on HN | Source: Hacker News (9h ago)
+
+  KEY SUMMARY POINTS:
+  • Hosted on epoch.ai — reached 258 upvotes and 181 comments (~39.7 pts/hr on Hacker News).
+  • Top HN comment: "Shower thought: what happens in some far future scenario where the price of doped and etched silicon goes to nearly zero, and…"
+  • Source: Hacker News (Global) · Signal: ⚡ 40 pts/hr on HN.
+
+  3-SEC HINGLISH HOOK:
+  "Yeh update quietly drop hua hai — "Nvidia's AI chips use 6" — par iska impact bohot bada ho sakta hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
+  2. 10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.
+  3. 35-50s Takeaway & CTA: "Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
+
+  WHY IT CAN GO VIRAL:
+  Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
+
+  PRIMARY SOURCE: https://epoch.ai/data-insights/nvidia-euv-capacity-share
+------------------------------------------------------------------------------
+
+[#13] Qwen-Image-Edit-Rapid-AIO-Loras-Experimental (PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental): Live interactive gradio demo trending…
 Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #1209 | Source: Hugging Face Spaces (1m ago)
+Velocity: 🚀 HF Trend #58 | Source: Hugging Face Spaces (0m ago)
+
+  KEY SUMMARY POINTS:
+  • Live interactive gradio demo trending right now on Hugging Face Spaces.
+  • Tags: gradio, mcp-server.
+  • Powered by gradio SDK on Hugging Face Spaces.
+  • 116 likes with trending score 58.
+
+  3-SEC HINGLISH HOOK:
+  "Yeh secret AI tool abhi zyada logon ko pata nahi hai — "Qwen-Image-Edit-Rapid-AIO-Loras-Experimental…" — aur browser mein free try kar sakte ho!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Show the final output first in frame 1, then hit the hook naming "Qwen-Image-Edit-Rapid-AIO-Loras-Experimental…".
+  2. 10-35s Core Breakdown/Demo: Walk through 1 real live input -> output demo in 15 seconds and state clearly what is free vs paid.
+  3. 35-50s Takeaway & CTA: "Save kar lo baad mein bhool jaoge! Comment 'TOOL' karo main link pin kar dunga."
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.
+
+  WHY IT CAN GO VIRAL:
+  Secret/free browser-ready tools drive very high "Save" and "Comment LINK" engagement because viewers want to test them immediately.
+
+  PRIMARY SOURCE: https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental
+------------------------------------------------------------------------------
+
+[#14] local-llm-leaderboard (OpenEvals/local-llm-leaderboard): Live interactive static demo trending right now on Hugging Face Spaces.
+Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
+Velocity: 🚀 HF Trend #1224 | Source: Hugging Face Spaces (3h ago)
 
   KEY SUMMARY POINTS:
   • Live interactive static demo trending right now on Hugging Face Spaces.
@@ -354,9 +380,9 @@ Velocity: 🚀 HF Trend #1209 | Source: Hugging Face Spaces (1m ago)
   PRIMARY SOURCE: https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard
 ------------------------------------------------------------------------------
 
-[#14] harness-leaderboard (harness-hub/harness-leaderboard): Live interactive docker demo trending right now on Hugging Face Spaces.
+[#15] harness-leaderboard (harness-hub/harness-leaderboard): Live interactive docker demo trending right now on Hugging Face Spaces.
 Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #174 | Source: Hugging Face Spaces (1m ago)
+Velocity: 🚀 HF Trend #170 | Source: Hugging Face Spaces (3h ago)
 
   KEY SUMMARY POINTS:
   • Live interactive docker demo trending right now on Hugging Face Spaces.
@@ -381,9 +407,9 @@ Velocity: 🚀 HF Trend #174 | Source: Hugging Face Spaces (1m ago)
   PRIMARY SOURCE: https://huggingface.co/spaces/harness-hub/harness-leaderboard
 ------------------------------------------------------------------------------
 
-[#15] Myspace (Poij3012/Myspace): Live interactive gradio demo trending right now on Hugging Face Spaces.
+[#16] Myspace (Poij3012/Myspace): Live interactive gradio demo trending right now on Hugging Face Spaces.
 Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #150 | Source: Hugging Face Spaces (1m ago)
+Velocity: 🚀 HF Trend #150 | Source: Hugging Face Spaces (3h ago)
 
   KEY SUMMARY POINTS:
   • Live interactive gradio demo trending right now on Hugging Face Spaces.
@@ -408,9 +434,9 @@ Velocity: 🚀 HF Trend #150 | Source: Hugging Face Spaces (1m ago)
   PRIMARY SOURCE: https://huggingface.co/spaces/Poij3012/Myspace
 ------------------------------------------------------------------------------
 
-[#16] ActionMeshV2 (facebook/ActionMeshV2): Live interactive gradio demo trending right now on Hugging Face Spaces.
+[#17] ActionMeshV2 (facebook/ActionMeshV2): Live interactive gradio demo trending right now on Hugging Face Spaces.
 Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #135 | Source: Hugging Face Spaces (1m ago)
+Velocity: 🚀 HF Trend #136 | Source: Hugging Face Spaces (3h ago)
 
   KEY SUMMARY POINTS:
   • Live interactive gradio demo trending right now on Hugging Face Spaces.
@@ -435,9 +461,9 @@ Velocity: 🚀 HF Trend #135 | Source: Hugging Face Spaces (1m ago)
   PRIMARY SOURCE: https://huggingface.co/spaces/facebook/ActionMeshV2
 ------------------------------------------------------------------------------
 
-[#17] Wan_2.2_I2V_14B_Custom_Lora (Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora): Live interactive gradio demo trending right now on Hugging Face…
+[#18] Wan_2.2_I2V_14B_Custom_Lora (Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora): Live interactive gradio demo trending right now on Hugging Face…
 Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #128 | Source: Hugging Face Spaces (1m ago)
+Velocity: 🚀 HF Trend #129 | Source: Hugging Face Spaces (3h ago)
 
   KEY SUMMARY POINTS:
   • Live interactive gradio demo trending right now on Hugging Face Spaces.
@@ -462,36 +488,9 @@ Velocity: 🚀 HF Trend #128 | Source: Hugging Face Spaces (1m ago)
   PRIMARY SOURCE: https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora
 ------------------------------------------------------------------------------
 
-[#18] bfs-best-face-swap (hugging-apps/bfs-best-face-swap): Live interactive gradio demo trending right now on Hugging Face Spaces.
-Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #99 | Source: Hugging Face Spaces (1m ago)
-
-  KEY SUMMARY POINTS:
-  • Live interactive gradio demo trending right now on Hugging Face Spaces.
-  • Tags: gradio, mcp-server.
-  • Powered by gradio SDK on Hugging Face Spaces.
-  • 1,565 likes with trending score 99.
-
-  3-SEC HINGLISH HOOK:
-  "Yeh secret AI tool abhi zyada logon ko pata nahi hai — "bfs-best-face-swap (hugging-apps/bfs-best-face…" — aur browser mein free try kar sakte ho!"
-
-  45-SEC REEL SCRIPT OUTLINE:
-  1. 0-10s Hook & Context: Show the final output first in frame 1, then hit the hook naming "bfs-best-face-swap (hugging-apps/bfs-best-face…".
-  2. 10-35s Core Breakdown/Demo: Walk through 1 real live input -> output demo in 15 seconds and state clearly what is free vs paid.
-  3. 35-50s Takeaway & CTA: "Save kar lo baad mein bhool jaoge! Comment 'TOOL' karo main link pin kar dunga."
-
-  VISUAL / SCREEN-RECORD IDEA:
-  Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.
-
-  WHY IT CAN GO VIRAL:
-  Secret/free browser-ready tools drive very high "Save" and "Comment LINK" engagement because viewers want to test them immediately.
-
-  PRIMARY SOURCE: https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
-------------------------------------------------------------------------------
-
 [#19] 10.75 Lakh Cyber Incidents In Six Months: How AI-Fuelled Cyberattacks Rattled India In 2026
 Score: 74/100 (WATCHLIST) | Archetype: Urgent Cyber Alert | Region: INDIA | Category: CYBER-INDIA
-Velocity: 🇮🇳 Rising in India | Source: Google News India Cyber & ISRO (7h ago)
+Velocity: 🇮🇳 Rising in India | Source: Google News India Cyber & ISRO (10h ago)
 
   KEY SUMMARY POINTS:
   • Covered by NDTV Profit (Google News India Cyber & ISRO).
@@ -516,7 +515,7 @@ Velocity: 🇮🇳 Rising in India | Source: Google News India Cyber & ISRO (7h 
 
 [#20] India cybersecurity 2026: AI threats rise as CERT-In reports surge in incidents and new regulations take effec
 Score: 74/100 (WATCHLIST) | Archetype: Urgent Cyber Alert | Region: INDIA | Category: CYBER-INDIA
-Velocity: 🇮🇳 Rising in India | Source: Google News India Cyber & ISRO (11h ago)
+Velocity: 🇮🇳 Rising in India | Source: Google News India Cyber & ISRO (14h ago)
 
   KEY SUMMARY POINTS:
   • Covered by CNBC TV18 (Google News India Cyber & ISRO).
@@ -568,7 +567,7 @@ Velocity: ⚡ Trending on 2 Sources | Source: BBC Technology (3d ago)
 
 [#22] On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica
 Score: 73/100 (WATCHLIST) | Archetype: Future Shock | Region: GLOBAL | Category: SPACE-FUTURE
-Velocity: ⏱ Fresh < 4h ago | Source: Space.com (3h ago)
+Velocity: 🌐 Global Momentum | Source: Space.com (6h ago)
 
   KEY SUMMARY POINTS:
   • On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica.
@@ -595,7 +594,7 @@ Velocity: ⏱ Fresh < 4h ago | Source: Space.com (3h ago)
 
 [#23] breaking bad
 Score: 71/100 (WATCHLIST) | Archetype: India Spotlight | Region: INDIA | Category: BREAKING
-Velocity: 📈 20000+ searches | Source: Google Trends India (20m ago)
+Velocity: 📈 2000+ searches | Source: Google Trends India (3h ago)
 
   KEY SUMMARY POINTS:
   • Google Trends India volume: 20000+ searches right now.
@@ -621,7 +620,7 @@ Velocity: 📈 20000+ searches | Source: Google Trends India (20m ago)
 
 [#24] Astronauts remove and replace failed coolant pump module on ISS spacewalk
 Score: 71/100 (WATCHLIST) | Archetype: Future Shock | Region: GLOBAL | Category: SPACE-FUTURE
-Velocity: 🌐 Global Momentum | Source: Space.com (9h ago)
+Velocity: 🌐 Global Momentum | Source: Space.com (12h ago)
 
   KEY SUMMARY POINTS:
   • Two astronauts working outside of the International Space Station on Sunday (Dec. 27) successfully removed and replaced a failed coolant pump during the…
@@ -652,36 +651,36 @@ Velocity: 🌐 Global Momentum | Source: Space.com (9h ago)
 02. [82] opendatalab/MinerU: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. | ⭐ 87,033 stars (GitHub Trending) -> https://github.com/opendatalab/MinerU
 03. [82] openai/whisper: Robust Speech Recognition via Large-Scale Weak Supervision | ⭐ 116,187 stars (GitHub Trending) -> https://github.com/openai/whisper
 04. [75] hacksider/Deep-Live-Cam: real time face swap and one-click video deepfake with only a single image | ⭐ 102,632 stars (GitHub Trending Weekly) -> https://github.com/hacksider/Deep-Live-Cam
-05. [89] Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 | ⭐ 20,838 stars (GitHub Trending) -> https://github.com/Thysrael/Horizon
-06. [88] kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. | ⭐ 13,787 stars (GitHub Trending Weekly) -> https://github.com/kalil0321/reverse-api-engineer
-07. [75] HKUDS/Vibe-Trading: "Vibe-Trading: Your Personal Trading Agent" | ⭐ 44,257 stars (GitHub Trending Weekly) -> https://github.com/HKUDS/Vibe-Trading
-08. [82] Leonxlnx/cinetic: Cinematic launch films and motion design from code, directed by your coding agent. | ⭐ 14,283 stars (GitHub Trending Weekly) -> https://github.com/Leonxlnx/cinetic
-09. [82] HeyPuter/everything: We're rebuilding and open-sourcing the world’s software from scratch. | ⭐ 14,058 stars (GitHub Trending) -> https://github.com/HeyPuter/everything
-10. [82] google/or-tools: Google's Operations Research tools: | ⭐ 15,866 stars (GitHub Trending) -> https://github.com/google/or-tools
-11. [87] google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos | ⭐ 11,211 stars (GitHub Trending) -> https://github.com/google-gemini/demolab
-12. [80] mlflow/mlflow: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug… | ⭐ 30,613 stars (GitHub Trending Weekly) -> https://github.com/mlflow/mlflow
+05. [80] sickn33/agentic-awesome-skills: 4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog… | ⭐ 55,433 stars (GitHub Trending Weekly) -> https://github.com/sickn33/agentic-awesome-skills
+06. [89] Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 | ⭐ 20,838 stars (GitHub Trending) -> https://github.com/Thysrael/Horizon
+07. [88] kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. | ⭐ 13,787 stars (GitHub Trending Weekly) -> https://github.com/kalil0321/reverse-api-engineer
+08. [75] HKUDS/Vibe-Trading: "Vibe-Trading: Your Personal Trading Agent" | ⭐ 44,257 stars (GitHub Trending Weekly) -> https://github.com/HKUDS/Vibe-Trading
+09. [82] Leonxlnx/cinetic: Cinematic launch films and motion design from code, directed by your coding agent. | ⭐ 14,283 stars (GitHub Trending Weekly) -> https://github.com/Leonxlnx/cinetic
+10. [82] HeyPuter/everything: We're rebuilding and open-sourcing the world’s software from scratch. | ⭐ 14,058 stars (GitHub Trending) -> https://github.com/HeyPuter/everything
+11. [82] google/or-tools: Google's Operations Research tools: | ⭐ 15,866 stars (GitHub Trending) -> https://github.com/google/or-tools
+12. [87] google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos | ⭐ 11,211 stars (GitHub Trending) -> https://github.com/google-gemini/demolab
 
 SOURCE HEALTH TELEMETRY
 ------------------------------------------------------------------------------
-[OK]   GitHub Breakout API              (github      ) — 20 items in 643ms
-[OK]   GitHub Trending                  (github      ) — 13 items in 1046ms
-[OK]   GitHub Trending Weekly (48h Mega) (github      ) — 14 items in 993ms
-[OK]   Hacker News                      (ai-tech     ) — 18 items in 784ms
-[OK]   Techmeme                         (ai-tech     ) — 15 items in 324ms
-[OK]   The Verge                        (ai-tech     ) — 10 items in 169ms
-[OK]   TechCrunch                       (ai-tech     ) — 15 items in 216ms
-[OK]   Google Official Blog             (ai-tech     ) — 12 items in 321ms
-[OK]   Product Hunt                     (apps-tools  ) — 16 items in 253ms
-[OK]   Hugging Face Spaces              (apps-tools  ) — 15 items in 344ms
-[OK]   Space.com                        (space-future) — 14 items in 624ms
-[OK]   NASA Breaking News               (space-future) — 10 items in 428ms
-[OK]   The Hacker News                  (cyber-india ) — 14 items in 562ms
-[OK]   BleepingComputer                 (cyber-india ) — 14 items in 354ms
-[OK]   Google News India Cyber & ISRO   (cyber-india ) — 14 items in 776ms
-[OK]   BBC Technology                   (breaking    ) — 14 items in 477ms
-[OK]   Economic Times Tech              (breaking    ) — 14 items in 547ms
-[OK]   MediaNama                        (breaking    ) — 10 items in 505ms
-[OK]   Google Trends India              (breaking    ) — 10 items in 589ms
+[OK]   GitHub Breakout API              (github      ) — 20 items in 559ms
+[OK]   GitHub Trending                  (github      ) — 13 items in 1019ms
+[OK]   GitHub Trending Weekly (48h Mega) (github      ) — 15 items in 931ms
+[OK]   Hacker News                      (ai-tech     ) — 18 items in 492ms
+[OK]   Techmeme                         (ai-tech     ) — 15 items in 286ms
+[OK]   The Verge                        (ai-tech     ) — 10 items in 229ms
+[OK]   TechCrunch                       (ai-tech     ) — 15 items in 191ms
+[OK]   Google Official Blog             (ai-tech     ) — 12 items in 312ms
+[OK]   Product Hunt                     (apps-tools  ) — 16 items in 259ms
+[OK]   Hugging Face Spaces              (apps-tools  ) — 15 items in 245ms
+[OK]   Space.com                        (space-future) — 14 items in 410ms
+[OK]   NASA Breaking News               (space-future) — 10 items in 338ms
+[OK]   The Hacker News                  (cyber-india ) — 14 items in 509ms
+[OK]   BleepingComputer                 (cyber-india ) — 14 items in 314ms
+[OK]   Google News India Cyber & ISRO   (cyber-india ) — 14 items in 735ms
+[OK]   BBC Technology                   (breaking    ) — 14 items in 632ms
+[OK]   Economic Times Tech              (breaking    ) — 14 items in 324ms
+[OK]   MediaNama                        (breaking    ) — 10 items in 361ms
+[OK]   Google Trends India              (breaking    ) — 10 items in 424ms
 [FAIL] Reddit r/technology              (breaking    ) — Error: HTTP 403 Blocked
 [FAIL] Reddit r/SideProject             (apps-tools  ) — Error: HTTP 403 Blocked
 ==============================================================================
