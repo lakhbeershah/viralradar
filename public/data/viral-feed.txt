@@ -1,14 +1,43 @@
 ==============================================================================
 VIRALRADAR — AI TECH & BREAKING NEWS REEL IDEATION REPORT (GLOBAL + INDIA EDITION)
 ==============================================================================
-Generated   : 30 Dec 2026, 2:18 pm IST (2026-12-30T08:48:24.153Z)
+Generated   : 30 Dec 2026, 10:11 pm IST (2026-12-30T16:41:28.042Z)
 Engine Mode : HEURISTIC (Deterministic Heuristic Scorer)
 Sources     : 19/21 live | 264 raw items fetched | 24 top Reel ideas ranked
 ==============================================================================
 
-[#01] pbakaus/impeccable: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI…
+[#01] coreyhaines31/marketingskills: Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+Score: 94/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
+Velocity: 🔥 +375 Stars Today · ⚡ Trending on 3 Sources | Source: GitHub Trending (0m ago)
+
+  KEY SUMMARY POINTS:
+  • Marketing skills for Claude Code and AI agents.
+  • CRO, copywriting, SEO, analytics, and growth engineering.
+  • Primary language: JavaScript.
+  • Momentum: +375 stars today, 69,740 total stars, 10,466 forks.
+  • Also covered by 2 more sources: GitHub Trending Weekly, GitHub Breakout API.
+
+  3-SEC HINGLISH HOOK:
+  "Bhai, GitHub pe abhi "coreyhaines31/marketingskills" viral ho raha hai — +375 stars mil chuke hain, aur yeh bilkul free open-source hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: "Bhai, GitHub pe abhi "coreyhaines31/marketingskills" viral ho raha hai — +375 stars mil chuke hain, aur yeh bilkul free open-source hai!" — flash the GitHub star graph immediately so viewers stop scrolling.
+  2. 10-35s Core Breakdown/Demo: Show what coreyhaines31/marketingskills actually replaces, scroll through 2-3 killer features in its README (built in JavaScript), and highlight zero subscription cost.
+  3. 35-50s Takeaway & CTA: "Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Screen-record the GitHub README & demo GIF of coreyhaines31/marketingskills, zoom into the live star counter (+375 stars), then show a quick split-screen before/after install.
+
+  WHY IT CAN GO VIRAL:
+  Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.
+
+  PRIMARY SOURCE: https://github.com/coreyhaines31/marketingskills
+  CROSS-SOURCES : GitHub Trending Weekly -> https://github.com/sergebulaev/linkedin-skills | GitHub Breakout API -> https://github.com/AgentlyLabs/OpenFactory
+------------------------------------------------------------------------------
+
+[#02] pbakaus/impeccable: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI…
 Score: 89/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +820 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub Trending (19h ago)
+Velocity: 🔥 +1,077 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub Trending (1d ago)
 
   KEY SUMMARY POINTS:
   • The design vocabulary for your coding agent.
@@ -35,9 +64,9 @@ Velocity: 🔥 +820 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub Tr
   CROSS-SOURCES : GitHub Trending Weekly -> https://github.com/Leonxlnx/cinetic
 ------------------------------------------------------------------------------
 
-[#02] constantterm/gln: New breakout open-source project gaining rapid developer traction on GitHub.
+[#03] constantterm/gln: New breakout open-source project gaining rapid developer traction on GitHub.
 Score: 89/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +1,675 Stars Today | Source: GitHub Breakout API (1d ago)
+Velocity: 🔥 +1,521 Stars Today | Source: GitHub Breakout API (1d ago)
 
   KEY SUMMARY POINTS:
   • New breakout open-source project gaining rapid developer traction on GitHub.
@@ -63,9 +92,9 @@ Velocity: 🔥 +1,675 Stars Today | Source: GitHub Breakout API (1d ago)
   CROSS-SOURCES : Hacker News -> https://github.com/constantterm/gln
 ------------------------------------------------------------------------------
 
-[#03] Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
+[#04] Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
 Score: 89/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +1,041 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub Trending (2d ago)
+Velocity: 🔥 +1,041 Stars Today | Source: GitHub Trending (2d ago)
 
   KEY SUMMARY POINTS:
   • 📡 Your own AI-powered news radar.
@@ -92,9 +121,35 @@ Velocity: 🔥 +1,041 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub 
   CROSS-SOURCES : GitHub Trending Weekly -> https://github.com/Thysrael/Horizon
 ------------------------------------------------------------------------------
 
-[#04] kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+[#05] yushui2022/Moltskin-Browser: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local…
 Score: 88/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +2,199 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub Trending Weekly (3d ago)
+Velocity: 🔥 +600 Stars Today | Source: GitHub Trending (2d ago)
+
+  KEY SUMMARY POINTS:
+  • Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex…
+  • Primary language: Python.
+  • Momentum: +227 stars today, 1,054 total stars, 222 forks.
+
+  3-SEC HINGLISH HOOK:
+  "Developers ne chupchaap "yushui2022/Moltskin-Browser" bana diya hai, aur sirf kuch dino mein +227 stars cross kar gaya!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: "Developers ne chupchaap "yushui2022/Moltskin-Browser" bana diya hai, aur sirf kuch dino mein +227 stars cross kar gaya!" — flash the GitHub star graph immediately so viewers stop scrolling.
+  2. 10-35s Core Breakdown/Demo: Show what yushui2022/Moltskin-Browser actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.
+  3. 35-50s Takeaway & CTA: "Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!"
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Screen-record the GitHub README & demo GIF of yushui2022/Moltskin-Browser, zoom into the live star counter (+227 stars), then show a quick split-screen before/after install.
+
+  WHY IT CAN GO VIRAL:
+  Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.
+
+  PRIMARY SOURCE: https://github.com/yushui2022/Moltskin-Browser
+------------------------------------------------------------------------------
+
+[#06] kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+Score: 88/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
+Velocity: 🔥 +1,647 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub Trending Weekly (3d ago)
 
   KEY SUMMARY POINTS:
   • Reverse engineer any website into a typed API client.
@@ -121,70 +176,17 @@ Velocity: 🔥 +2,199 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub 
   CROSS-SOURCES : GitHub Breakout API -> https://github.com/andrew-babo/gflow4ai
 ------------------------------------------------------------------------------
 
-[#05] BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team
-Score: 87/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +1,029 Stars Today · ⚡ Trending on 2 Sources | Source: GitHub Trending (1d ago)
+[#07] Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio
+Score: 84/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: INDIA | Category: BREAKING
+Velocity: ⚡ Trending on 4 Sources | Source: BBC Technology (1h ago)
 
   KEY SUMMARY POINTS:
-  • Autonomous Hacking Agent for Red Team.
-  • Primary language: Python.
-  • Momentum: +1,547 stars today, 26,808 total stars, 4,686 forks.
+  • Alexandr Wang apologised for his language and said his comments had been taken "out of context".
+  • Also covered by 3 more sources: Economic Times Tech, TechCrunch, The Verge.
+  • Source: BBC Technology (India focus) · Signal: ⚡ Trending on 4 Sources.
 
   3-SEC HINGLISH HOOK:
-  "Bhai, GitHub pe abhi "BitterSecurity/Decepticon" viral ho raha hai — +1,547 stars mil chuke hain, aur yeh bilkul free open-source hai!"
-
-  45-SEC REEL SCRIPT OUTLINE:
-  1. 0-10s Hook & Context: "Bhai, GitHub pe abhi "BitterSecurity/Decepticon" viral ho raha hai — +1,547 stars mil chuke hain, aur yeh bilkul free open-source hai!" — flash the GitHub star graph immediately so viewers stop scrolling.
-  2. 10-35s Core Breakdown/Demo: Show what BitterSecurity/Decepticon actually replaces, scroll through 2-3 killer features in its README (built in Python), and highlight zero subscription cost.
-  3. 35-50s Takeaway & CTA: "Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!"
-
-  VISUAL / SCREEN-RECORD IDEA:
-  Screen-record the GitHub README & demo GIF of BitterSecurity/Decepticon, zoom into the live star counter (+1,547 stars), then show a quick split-screen before/after install.
-
-  WHY IT CAN GO VIRAL:
-  Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.
-
-  PRIMARY SOURCE: https://github.com/BitterSecurity/Decepticon
-  CROSS-SOURCES : GitHub Trending Weekly -> https://github.com/BitterSecurity/Decepticon
-------------------------------------------------------------------------------
-
-[#06] thisnick/agent-wechat: Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
-Score: 85/100 (MEGA VIRAL) | Archetype: Free Open-Source Gem | Region: GLOBAL | Category: GITHUB
-Velocity: 🔥 +1,877 Stars Today | Source: GitHub Trending (1d ago)
-
-  KEY SUMMARY POINTS:
-  • Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端.
-  • Primary language: Rust.
-  • Momentum: +1,183 stars today, 2,848 total stars, 1,343 forks.
-
-  3-SEC HINGLISH HOOK:
-  "Paid apps ko bye bolo — "thisnick/agent-wechat" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!"
-
-  45-SEC REEL SCRIPT OUTLINE:
-  1. 0-10s Hook & Context: "Paid apps ko bye bolo — "thisnick/agent-wechat" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!" — flash the GitHub star graph immediately so viewers stop scrolling.
-  2. 10-35s Core Breakdown/Demo: Show what thisnick/agent-wechat actually replaces, scroll through 2-3 killer features in its README (built in Rust), and highlight zero subscription cost.
-  3. 35-50s Takeaway & CTA: "Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!"
-
-  VISUAL / SCREEN-RECORD IDEA:
-  Screen-record the GitHub README & demo GIF of thisnick/agent-wechat, zoom into the live star counter (+1,183 stars), then show a quick split-screen before/after install.
-
-  WHY IT CAN GO VIRAL:
-  Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.
-
-  PRIMARY SOURCE: https://github.com/thisnick/agent-wechat
-------------------------------------------------------------------------------
-
-[#07] Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, "Trust. Earned in…
-Score: 82/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ Trending on 2 Sources | Source: Techmeme (1h ago)
-
-  KEY SUMMARY POINTS:
-  • Shikhar Gupta / CNBC: Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, &ldquo;Trust.
-  • Lost in buckets.&rdquo; &mdash; Kyle Mack was halfway through writing a LinkedIn post defending Anthropic's right to restrict how customers use Claude…
-  • Also covered by 1 more source: The Hacker News.
-
-  3-SEC HINGLISH HOOK:
-  "Abhi internet pe yeh tech story tezi se viral ho rahi hai — "Backlash over Claude Desktop fraud prevention…" — 30 second mein poori kahani samjho!"
+  "Abhi internet pe yeh tech story tezi se viral ho rahi hai — "Meta AI boss apologises for using slur and…" — 30 second mein poori kahani samjho!"
 
   45-SEC REEL SCRIPT OUTLINE:
   1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
@@ -192,18 +194,18 @@ Velocity: ⚡ Trending on 2 Sources | Source: Techmeme (1h ago)
   3. 35-50s Takeaway & CTA: "Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!"
 
   VISUAL / SCREEN-RECORD IDEA:
-  Fast zoom onto the Techmeme article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
+  Fast zoom onto the BBC Technology article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
 
   WHY IT CAN GO VIRAL:
   Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
 
-  PRIMARY SOURCE: https://www.techmeme.com/261230/p10#a261230p10
-  CROSS-SOURCES : The Hacker News -> https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html
+  PRIMARY SOURCE: https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss
+  CROSS-SOURCES : Economic Times Tech -> https://economictimes.indiatimes.com/tech/artificial-intelligence/meta-ai-chief-apologizes-for-using-dehumanising-slur/articleshow/137156517.cms | TechCrunch -> https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/ | The Verge -> https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
 ------------------------------------------------------------------------------
 
 [#08] Google says cutting-edge AI code stolen in Christmas hack
 Score: 82/100 (STRONG TREND) | Archetype: Urgent Cyber Alert | Region: GLOBAL | Category: BREAKING
-Velocity: ⚡ Trending on 3 Sources | Source: BBC Technology (7h ago)
+Velocity: ⏱ Fresh < 6h ago | Source: BBC Technology (15h ago)
 
   KEY SUMMARY POINTS:
   • The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
@@ -225,12 +227,12 @@ Velocity: ⚡ Trending on 3 Sources | Source: BBC Technology (7h ago)
   Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.
 
   PRIMARY SOURCE: https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss
-  CROSS-SOURCES : The Hacker News -> https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html | BleepingComputer -> https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+  CROSS-SOURCES : Techmeme -> https://www.techmeme.com/261229/p15#a261229p15
 ------------------------------------------------------------------------------
 
 [#09] A 26-year-old glibc bug that gives you root without a password
 Score: 82/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ 85 pts/hr on HN | Source: Hacker News (12h ago)
+Velocity: ⚡ 64 pts/hr on HN · ⚡ Trending on 2 Sources | Source: Hacker News (20h ago)
 
   KEY SUMMARY POINTS:
   • Hosted on wakefield.co — reached 33 upvotes and 0 comments (~62.2 pts/hr on Hacker News).
@@ -252,11 +254,12 @@ Velocity: ⚡ 85 pts/hr on HN | Source: Hacker News (12h ago)
   Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
 
   PRIMARY SOURCE: https://wakefield.co/research/glibc-local-privilege-escalation
+  CROSS-SOURCES : BleepingComputer -> https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/
 ------------------------------------------------------------------------------
 
 [#10] Hackers exploit critical RCE flaw in ByteDance AI agent
 Score: 82/100 (STRONG TREND) | Archetype: Urgent Cyber Alert | Region: GLOBAL | Category: CYBER-INDIA
-Velocity: ⚡ Trending on 2 Sources | Source: BleepingComputer (13h ago)
+Velocity: ⚡ Trending on 2 Sources | Source: BleepingComputer (21h ago)
 
   KEY SUMMARY POINTS:
   • A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without…
@@ -281,38 +284,62 @@ Velocity: ⚡ Trending on 2 Sources | Source: BleepingComputer (13h ago)
   CROSS-SOURCES : The Hacker News -> https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html
 ------------------------------------------------------------------------------
 
-[#11] NASA, Artemis Accords Partners Build Momentum for Lunar Exploration
-Score: 82/100 (STRONG TREND) | Archetype: Future Shock | Region: GLOBAL | Category: SPACE-FUTURE
-Velocity: ⚡ Trending on 2 Sources | Source: NASA Breaking News (1d ago)
+[#11] 'I'd like to speak to a human.' In California, that will soon be a right
+Score: 80/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
+Velocity: ⚡ 38 pts/hr on HN | Source: Hacker News (2h ago)
 
   KEY SUMMARY POINTS:
-  • More than 40 representatives of the Artemis Accords signatories, including NASA Deputy Administrator Matt Anderson, met Oct. 6, 2026, for a principals…
-  • Credit: UAE Space Agency NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance…
-  • With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords.
-  • A record 20 nations representing regions around the world and space programs of all sizes signed the accords in 2026, bringing the total to 79 by year’s…
-  • Also covered by 1 more source: Space.com.
+  • Hosted on washingtonpost.com — reached 93 upvotes and 58 comments (~38.2 pts/hr on Hacker News).
+  • Top HN comment: "I tried to sign up for a neobank app recently only to find that there was already an account tied to my new phone number (its…"
+  • Source: Hacker News (Global) · Signal: ⚡ 38 pts/hr on HN.
 
   3-SEC HINGLISH HOOK:
-  "Sci-fi movies yaad hain? "NASA, Artemis Accords Partners Build Momentum…" ab reality ban raha hai — aur visuals dekh ke dimaag hil jayega!"
+  "Bhai, Hacker News pe abhi sabse badi khabar yeh chal rahi hai: "'I'd like to speak to a human.' In California…"!"
 
   45-SEC REEL SCRIPT OUTLINE:
-  1. 0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question ("Kya hum iske liye ready hain?").
-  2. 10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.
-  3. 35-50s Takeaway & CTA: "Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!"
+  1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
+  2. 10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.
+  3. 35-50s Takeaway & CTA: "Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!"
 
   VISUAL / SCREEN-RECORD IDEA:
-  Open with dramatic high-contrast B-roll/image from the NASA Breaking News release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.
+  Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.
 
   WHY IT CAN GO VIRAL:
-  Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.
+  Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
 
-  PRIMARY SOURCE: https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/
-  CROSS-SOURCES : Space.com -> https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live
+  PRIMARY SOURCE: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/
 ------------------------------------------------------------------------------
 
-[#12] Beating Neural Nets with Code
+[#12] Apache Software Foundation discloses breach, resets credentials
+Score: 80/100 (STRONG TREND) | Archetype: Urgent Cyber Alert | Region: GLOBAL | Category: CYBER-INDIA
+Velocity: ⚡ Trending on 2 Sources | Source: BleepingComputer (2h ago)
+
+  KEY SUMMARY POINTS:
+  • The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December…
+  • Also covered by 1 more source: The Hacker News.
+  • Source: BleepingComputer (Global) · Signal: ⚡ Trending on 2 Sources.
+
+  3-SEC HINGLISH HOOK:
+  "Ruko! Agar aap apna phone ya laptop daily use karte ho, toh yeh naya alert — "Apache Software Foundation discloses breach…" — bilkul ignore mat karna!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the BleepingComputer headline.
+  2. 10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected, and 2 exact checks/settings to stay safe right now.
+  3. 35-50s Takeaway & CTA: "Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo."
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Dark red alert banner overlay with the headline from BleepingComputer, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.
+
+  WHY IT CAN GO VIRAL:
+  Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.
+
+  PRIMARY SOURCE: https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/
+  CROSS-SOURCES : The Hacker News -> https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html
+------------------------------------------------------------------------------
+
+[#13] Beating Neural Nets with Code
 Score: 80/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ 32 pts/hr on HN | Source: Hacker News (2h ago)
+Velocity: 🌐 Global Momentum | Source: Hacker News (10h ago)
 
   KEY SUMMARY POINTS:
   • Hosted on trinkle23897.github.io — reached 70 upvotes and 15 comments (~31.6 pts/hr on Hacker News).
@@ -336,9 +363,9 @@ Velocity: ⚡ 32 pts/hr on HN | Source: Hacker News (2h ago)
   PRIMARY SOURCE: https://trinkle23897.github.io/beating-neural-nets/
 ------------------------------------------------------------------------------
 
-[#13] Claude Opus 5.6 silently sabotaged project over its own ethical judgments
+[#14] Claude Opus 5.6 silently sabotaged project over its own ethical judgments
 Score: 80/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ 87 pts/hr on HN | Source: Hacker News (4h ago)
+Velocity: ⚡ 89 pts/hr on HN | Source: Hacker News (12h ago)
 
   KEY SUMMARY POINTS:
   • Hosted on twitter.com — reached 361 upvotes and 163 comments (~87 pts/hr on Hacker News).
@@ -362,9 +389,9 @@ Velocity: ⚡ 87 pts/hr on HN | Source: Hacker News (4h ago)
   PRIMARY SOURCE: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072
 ------------------------------------------------------------------------------
 
-[#14] Happy 17th Birthday to Krebsonsecurity.com
+[#15] Happy 17th Birthday to Krebsonsecurity.com
 Score: 80/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ 28 pts/hr on HN | Source: Hacker News (9h ago)
+Velocity: 🌐 Global Momentum | Source: Hacker News (17h ago)
 
   KEY SUMMARY POINTS:
   • Hosted on krebsonsecurity.com — reached 104 upvotes and 6 comments (~47.8 pts/hr on Hacker News).
@@ -388,17 +415,17 @@ Velocity: ⚡ 28 pts/hr on HN | Source: Hacker News (9h ago)
   PRIMARY SOURCE: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/
 ------------------------------------------------------------------------------
 
-[#15] Why is everyone making the same game?
+[#16] Europe's Electricity, Live
 Score: 80/100 (STRONG TREND) | Archetype: Big Tech Drop | Region: GLOBAL | Category: AI-TECH
-Velocity: ⚡ 50 pts/hr on HN | Source: Hacker News (10h ago)
+Velocity: ⚡ 36 pts/hr on HN | Source: Hacker News (23h ago)
 
   KEY SUMMARY POINTS:
-  • Hosted on hkattelu.com — reached 278 upvotes and 200 comments (~77.6 pts/hr on Hacker News).
-  • Top HN comment: "I was in a RPG Maker developer community when I was a teenager over 20 years ago and most every game there was also kind of the…"
-  • Source: Hacker News (Global) · Signal: ⚡ 78 pts/hr on HN.
+  • Hosted on 380kv.eu — reached 351 upvotes and 140 comments (~97 pts/hr on Hacker News).
+  • Top HN comment: "Im gonna be honest i read the post title and immediately wanted to shoot my head off from the claudism ('X, Y', 'Noun…"
+  • Source: Hacker News (Global) · Signal: ⚡ 97 pts/hr on HN.
 
   3-SEC HINGLISH HOOK:
-  "Bhai, Hacker News pe abhi sabse badi khabar yeh chal rahi hai: "Why is everyone making the same game?"!"
+  "Abhi internet pe yeh tech story tezi se viral ho rahi hai — "Europe's Electricity, Live" — 30 second mein poori kahani samjho!"
 
   45-SEC REEL SCRIPT OUTLINE:
   1. 0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.
@@ -411,93 +438,148 @@ Velocity: ⚡ 50 pts/hr on HN | Source: Hacker News (10h ago)
   WHY IT CAN GO VIRAL:
   Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.
 
-  PRIMARY SOURCE: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/
+  PRIMARY SOURCE: https://380kv.eu/
 ------------------------------------------------------------------------------
 
-[#16] Citrix discloses breach, urges customers to rotate credentials
+[#17] Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack
 Score: 80/100 (STRONG TREND) | Archetype: Urgent Cyber Alert | Region: GLOBAL | Category: CYBER-INDIA
-Velocity: ⚡ Trending on 2 Sources | Source: BleepingComputer (1d ago)
+Velocity: ⚡ Trending on 2 Sources | Source: The Hacker News (1d ago)
 
   KEY SUMMARY POINTS:
-  • Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials…
-  • Also covered by 1 more source: The Hacker News.
-  • Source: BleepingComputer (Global) · Signal: ⚡ Trending on 2 Sources.
+  • Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies…
+  • The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.
+  • "The attacker exploited a vulnerability involving an employee
+  • Also covered by 1 more source: BleepingComputer.
 
   3-SEC HINGLISH HOOK:
-  "Yeh video skip kiya toh dikkat ho sakti hai — "Citrix discloses breach, urges customers to…" ko leke security researchers ne red alert diya hai!"
+  "Warning bhai! Abhi ek bada cyber alert saamne aaya hai: Google Confirms Hackers Stole Gemini 4 AI…. 2 minute nikaal ke apna account safe kar lo!"
 
   45-SEC REEL SCRIPT OUTLINE:
-  1. 0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the BleepingComputer headline.
+  1. 0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the The Hacker News headline.
   2. 10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected, and 2 exact checks/settings to stay safe right now.
   3. 35-50s Takeaway & CTA: "Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo."
 
   VISUAL / SCREEN-RECORD IDEA:
-  Dark red alert banner overlay with the headline from BleepingComputer, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.
+  Dark red alert banner overlay with the headline from The Hacker News, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.
 
   WHY IT CAN GO VIRAL:
   Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.
 
-  PRIMARY SOURCE: https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/
-  CROSS-SOURCES : The Hacker News -> https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html
+  PRIMARY SOURCE: https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+  CROSS-SOURCES : BleepingComputer -> https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
 ------------------------------------------------------------------------------
 
-[#17] How India’s proposed online safety rules could change the way messaging apps work
-Score: 77/100 (STRONG TREND) | Archetype: India Spotlight | Region: INDIA | Category: BREAKING
-Velocity: 🇮🇳 Rising in India | Source: MediaNama (20h ago)
+[#18] Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond
+Score: 79/100 (STRONG TREND) | Archetype: India Spotlight | Region: INDIA | Category: SPACE-FUTURE
+Velocity: 🚨 Fresh < 2h ago | Source: Space.com (41m ago)
 
   KEY SUMMARY POINTS:
-  • India’s online safety consultation paper wants messaging apps to interoperate across rival platforms, stamp messages with tamper-resistant origin and…
-  • For encrypted messaging providers such as WhatsApp and Signal, the central question is whether these obligations can coexist in practice.
-  • The proposals appear in Section 22 of the Ministry of Electronics and Information Technology’s (MeitY) December 24 consultation paper, which sets out…
-  • Before those technical boundaries can be drawn, however, the framework first establishes how internet messaging and calling apps are legally distinct…
+  • It was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond.
+  • NASA's Artemis II mission sent astronauts on the first crewed journey around the moon in more than 50 years, while SpaceX hit major milestones in its…
+  • Meanwhile, China advanced its reusable rocket technology, private launch companies in India and Europe made history with new orbital launches, and…
+  • From spectacular launch snapshots to once-in-a-lifetime views from space, here are 12 of the best spaceflight photos captured in 2026.
 
   3-SEC HINGLISH HOOK:
-  "India se abhi ek bada tech update aaya hai — "How India’s proposed online safety rules could…" — aur iska direct asar aapke phone pe pad sakta hai!"
+  "India se abhi ek bada tech update aaya hai — "Best spaceflight photos of 2026" — aur iska direct asar aapke phone pe pad sakta hai!"
 
   45-SEC REEL SCRIPT OUTLINE:
-  1. 0-10s Hook & Context: Fast-paced breaking-news opening referencing the India impact from MediaNama.
+  1. 0-10s Hook & Context: Fast-paced breaking-news opening referencing the India impact from Space.com.
   2. 10-35s Core Breakdown/Demo: Explain what happened, why it matters for Indian creators/consumers/students, and one surprising number or rule from the report.
   3. 35-50s Takeaway & CTA: "Is move ko 10 mein se kitne number doge? Comments mein debate shuru karo!"
 
   VISUAL / SCREEN-RECORD IDEA:
-  Clean India flag accent pill over the MediaNama headline card, cut between key facts on bold kinetic subtitles, and finish with a crisp summary slide.
+  Clean India flag accent pill over the Space.com headline card, cut between key facts on bold kinetic subtitles, and finish with a crisp summary slide.
 
   WHY IT CAN GO VIRAL:
   Hyper-relevant India stories (policy, UPI, ISRO, Indian startups, consumer tech) trigger strong comment debates and fast regional algorithmic push.
 
-  PRIMARY SOURCE: https://www.medianama.com/2026/12/223-meity-online-safety-paper-messaging-apps-interoperability-proposal/
+  PRIMARY SOURCE: https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond
 ------------------------------------------------------------------------------
 
-[#18] Will SIM binding disrupt WhatsApp access? Raghav Chadha seeks clarity in Parliament
-Score: 77/100 (STRONG TREND) | Archetype: India Spotlight | Region: INDIA | Category: BREAKING
-Velocity: 🇮🇳 Rising in India | Source: MediaNama (21h ago)
+[#19] Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code
+Score: 77/100 (STRONG TREND) | Archetype: Urgent Cyber Alert | Region: GLOBAL | Category: CYBER-INDIA
+Velocity: ⚡ Trending on 2 Sources | Source: The Hacker News (1d ago)
 
   KEY SUMMARY POINTS:
-  • BJP MP Raghav Chadha on December 28 asked in Parliament how SIM binding will affect WhatsApp users with dual-SIM phones, Wi-Fi-only devices and overseas…
-  • He also questioned whether businesses using WhatsApp Web would face logouts.
-  • While Chadha supported the anti-fraud objective stated by the government in its directive of SIM binding, he sought clarity on how the requirements would…
-  • You can read our coverage of the directive here.
+  • Anthropic on Tuesday said it has removed an "intrusive module" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar…
+  • In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a "fraud prevention test" that was run on…
+  • Also covered by 1 more source: BleepingComputer.
 
   3-SEC HINGLISH HOOK:
-  "Sunne mein chhota lagta hai, par "Will SIM binding disrupt WhatsApp access?…" India ke tech scene ko next level pe le ja sakta hai!"
+  "Warning bhai! Abhi ek bada cyber alert saamne aaya hai: Anthropic Removes Hidden Claude Desktop…. 2 minute nikaal ke apna account safe kar lo!"
 
   45-SEC REEL SCRIPT OUTLINE:
-  1. 0-10s Hook & Context: Fast-paced breaking-news opening referencing the India impact from MediaNama.
-  2. 10-35s Core Breakdown/Demo: Explain what happened, why it matters for Indian creators/consumers/students, and one surprising number or rule from the report.
-  3. 35-50s Takeaway & CTA: "Is move ko 10 mein se kitne number doge? Comments mein debate shuru karo!"
+  1. 0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the The Hacker News headline.
+  2. 10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected, and 2 exact checks/settings to stay safe right now.
+  3. 35-50s Takeaway & CTA: "Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo."
 
   VISUAL / SCREEN-RECORD IDEA:
-  Clean India flag accent pill over the MediaNama headline card, cut between key facts on bold kinetic subtitles, and finish with a crisp summary slide.
+  Dark red alert banner overlay with the headline from The Hacker News, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.
 
   WHY IT CAN GO VIRAL:
-  Hyper-relevant India stories (policy, UPI, ISRO, Indian startups, consumer tech) trigger strong comment debates and fast regional algorithmic push.
+  Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.
 
-  PRIMARY SOURCE: https://www.medianama.com/2026/12/223-raghav-chadha-sim-binding-whatsapp-users/
+  PRIMARY SOURCE: https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html
+  CROSS-SOURCES : BleepingComputer -> https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/
 ------------------------------------------------------------------------------
 
-[#19] Krea2T-Revamped (Zenx122/Krea2T-Revamped): Live interactive gradio demo trending right now on Hugging Face Spaces.
+[#20] tinyasr (mrfakename/tinyasr): Live interactive static demo trending right now on Hugging Face Spaces.
 Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #52 | Source: Hugging Face Spaces (7h ago)
+Velocity: 🚀 HF Trend #48 | Source: Hugging Face Spaces (0m ago)
+
+  KEY SUMMARY POINTS:
+  • Live interactive static demo trending right now on Hugging Face Spaces.
+  • Powered by static SDK on Hugging Face Spaces.
+  • 49 likes with trending score 48.
+  • Interactive browser demo ready to test live.
+
+  3-SEC HINGLISH HOOK:
+  "Yeh secret AI tool abhi zyada logon ko pata nahi hai — "tinyasr (mrfakename/tinyasr)" — aur browser mein free try kar sakte ho!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Show the final output first in frame 1, then hit the hook naming "tinyasr (mrfakename/tinyasr)".
+  2. 10-35s Core Breakdown/Demo: Walk through 1 real live input -> output demo in 15 seconds and state clearly what is free vs paid.
+  3. 35-50s Takeaway & CTA: "Save kar lo baad mein bhool jaoge! Comment 'TOOL' karo main link pin kar dunga."
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.
+
+  WHY IT CAN GO VIRAL:
+  Secret/free browser-ready tools drive very high "Save" and "Comment LINK" engagement because viewers want to test them immediately.
+
+  PRIMARY SOURCE: https://huggingface.co/spaces/mrfakename/tinyasr
+------------------------------------------------------------------------------
+
+[#21] Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls
+Score: 76/100 (STRONG TREND) | Archetype: Urgent Cyber Alert | Region: GLOBAL | Category: CYBER-INDIA
+Velocity: ⚡ Trending on 2 Sources | Source: The Hacker News (1h ago)
+
+  KEY SUMMARY POINTS:
+  • UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive…
+  • The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that…
+  • Also covered by 1 more source: BleepingComputer.
+
+  3-SEC HINGLISH HOOK:
+  "Yeh video skip kiya toh dikkat ho sakti hai — "Ubiquiti Patches Critical Authentication…" ko leke security researchers ne red alert diya hai!"
+
+  45-SEC REEL SCRIPT OUTLINE:
+  1. 0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the The Hacker News headline.
+  2. 10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected, and 2 exact checks/settings to stay safe right now.
+  3. 35-50s Takeaway & CTA: "Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo."
+
+  VISUAL / SCREEN-RECORD IDEA:
+  Dark red alert banner overlay with the headline from The Hacker News, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.
+
+  WHY IT CAN GO VIRAL:
+  Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.
+
+  PRIMARY SOURCE: https://thehackernews.com/2026/12/ubiquiti-patches-critical.html
+  CROSS-SOURCES : BleepingComputer -> https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/
+------------------------------------------------------------------------------
+
+[#22] Krea2T-Revamped (Zenx122/Krea2T-Revamped): Live interactive gradio demo trending right now on Hugging Face Spaces.
+Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
+Velocity: 🚀 HF Trend #53 | Source: Hugging Face Spaces (14h ago)
 
   KEY SUMMARY POINTS:
   • Live interactive gradio demo trending right now on Hugging Face Spaces.
@@ -522,36 +604,9 @@ Velocity: 🚀 HF Trend #52 | Source: Hugging Face Spaces (7h ago)
   PRIMARY SOURCE: https://huggingface.co/spaces/Zenx122/Krea2T-Revamped
 ------------------------------------------------------------------------------
 
-[#20] CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws
-Score: 76/100 (STRONG TREND) | Archetype: Urgent Cyber Alert | Region: GLOBAL | Category: CYBER-INDIA
-Velocity: ⚡ Trending on 2 Sources | Source: The Hacker News (20h ago)
-
-  KEY SUMMARY POINTS:
-  • The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure…
-  • The vulnerabilities are listed below -
-  • Also covered by 1 more source: BleepingComputer.
-
-  3-SEC HINGLISH HOOK:
-  "Online fraud aur hacks ruk nahi rahe — abhi "CISA Warns of Active Attacks Exploiting…" saamne aaya hai, aur har user ko yeh pata hona chahiye!"
-
-  45-SEC REEL SCRIPT OUTLINE:
-  1. 0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the The Hacker News headline.
-  2. 10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected, and 2 exact checks/settings to stay safe right now.
-  3. 35-50s Takeaway & CTA: "Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo."
-
-  VISUAL / SCREEN-RECORD IDEA:
-  Dark red alert banner overlay with the headline from The Hacker News, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.
-
-  WHY IT CAN GO VIRAL:
-  Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.
-
-  PRIMARY SOURCE: https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html
-  CROSS-SOURCES : BleepingComputer -> https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/
-------------------------------------------------------------------------------
-
-[#21] neutts-mini-1 (neuphonic/neutts-mini-1): Live interactive gradio demo trending right now on Hugging Face Spaces.
+[#23] neutts-mini-1 (neuphonic/neutts-mini-1): Live interactive gradio demo trending right now on Hugging Face Spaces.
 Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #66 | Source: Hugging Face Spaces (1d ago)
+Velocity: 🚀 HF Trend #73 | Source: Hugging Face Spaces (1d ago)
 
   KEY SUMMARY POINTS:
   • Live interactive gradio demo trending right now on Hugging Face Spaces.
@@ -576,73 +631,18 @@ Velocity: 🚀 HF Trend #66 | Source: Hugging Face Spaces (1d ago)
   PRIMARY SOURCE: https://huggingface.co/spaces/neuphonic/neutts-mini-1
 ------------------------------------------------------------------------------
 
-[#22] Qwen-Image-Edit-Rapid-AIO-Loras-Experimental (PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental): Live interactive gradio demo trending…
-Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #51 | Source: Hugging Face Spaces (2d ago)
-
-  KEY SUMMARY POINTS:
-  • Live interactive gradio demo trending right now on Hugging Face Spaces.
-  • Tags: gradio, mcp-server.
-  • Powered by gradio SDK on Hugging Face Spaces.
-  • 116 likes with trending score 58.
-
-  3-SEC HINGLISH HOOK:
-  "Yeh secret AI tool abhi zyada logon ko pata nahi hai — "Qwen-Image-Edit-Rapid-AIO-Loras-Experimental…" — aur browser mein free try kar sakte ho!"
-
-  45-SEC REEL SCRIPT OUTLINE:
-  1. 0-10s Hook & Context: Show the final output first in frame 1, then hit the hook naming "Qwen-Image-Edit-Rapid-AIO-Loras-Experimental…".
-  2. 10-35s Core Breakdown/Demo: Walk through 1 real live input -> output demo in 15 seconds and state clearly what is free vs paid.
-  3. 35-50s Takeaway & CTA: "Save kar lo baad mein bhool jaoge! Comment 'TOOL' karo main link pin kar dunga."
-
-  VISUAL / SCREEN-RECORD IDEA:
-  Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.
-
-  WHY IT CAN GO VIRAL:
-  Secret/free browser-ready tools drive very high "Save" and "Comment LINK" engagement because viewers want to test them immediately.
-
-  PRIMARY SOURCE: https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental
-------------------------------------------------------------------------------
-
-[#23] local-llm-leaderboard (OpenEvals/local-llm-leaderboard): Live interactive static demo trending right now on Hugging Face Spaces.
-Score: 76/100 (STRONG TREND) | Archetype: Secret AI Tool | Region: GLOBAL | Category: APPS-TOOLS
-Velocity: 🚀 HF Trend #1113 | Source: Hugging Face Spaces (2d ago)
-
-  KEY SUMMARY POINTS:
-  • Live interactive static demo trending right now on Hugging Face Spaces.
-  • Powered by static SDK on Hugging Face Spaces.
-  • 1,295 likes with trending score 1209.
-  • Interactive browser demo ready to test live.
-
-  3-SEC HINGLISH HOOK:
-  "Yeh secret AI tool abhi zyada logon ko pata nahi hai — "local-llm-leaderboard (OpenEvals/local-llm-lead…" — aur browser mein free try kar sakte ho!"
-
-  45-SEC REEL SCRIPT OUTLINE:
-  1. 0-10s Hook & Context: Show the final output first in frame 1, then hit the hook naming "local-llm-leaderboard (OpenEvals/local-llm-lead…".
-  2. 10-35s Core Breakdown/Demo: Walk through 1 real live input -> output demo in 15 seconds and state clearly what is free vs paid.
-  3. 35-50s Takeaway & CTA: "Save kar lo baad mein bhool jaoge! Comment 'TOOL' karo main link pin kar dunga."
-
-  VISUAL / SCREEN-RECORD IDEA:
-  Live screen-record opening the Hugging Face Space directly in browser, type one crisp prompt/click Demo, and zoom in on the instant output.
-
-  WHY IT CAN GO VIRAL:
-  Secret/free browser-ready tools drive very high "Save" and "Comment LINK" engagement because viewers want to test them immediately.
-
-  PRIMARY SOURCE: https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard
-------------------------------------------------------------------------------
-
-[#24] APOD: 2026 December 30 – Geminids Above the Road to a New Year
+[#24] Home of human spaceflight... from space | Space photo of the day for Dec. 30, 2026
 Score: 75/100 (STRONG TREND) | Archetype: Future Shock | Region: GLOBAL | Category: SPACE-FUTURE
-Velocity: ⚡ Trending on 2 Sources | Source: NASA Breaking News (3h ago)
+Velocity: 🚨 Fresh < 2h ago | Source: Space.com (29m ago)
 
   KEY SUMMARY POINTS:
-  • APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of…
-  • Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
-  • Geminids Above the Road to a New Year Explanation: How does the Earth shower?
-  • Today’s composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026.
-  • Also covered by 1 more source: Google Official Blog.
+  • Houston, Texas is in view in this photo taken during a Dec. 27, 2026 spacewalk outside of the International Space Station. (Image credit: NASA/Anil…
+  • NASA astronaut Anil Menon shared this photo of Houston, Texas that he took during the second of three spacewalks to restore the cooling system for the…
+  • "Passing over Houston.
+  • Josh spotted his house, Heather, and new born," wrote Menon on social media referring to his crewmate and spacewalk partner Joshua Kutryk with the…
 
   3-SEC HINGLISH HOOK:
-  "Sci-fi movies yaad hain? "APOD" ab reality ban raha hai — aur visuals dekh ke dimaag hil jayega!"
+  "Sci-fi movies yaad hain? "Home of human spaceflight... from space" ab reality ban raha hai — aur visuals dekh ke dimaag hil jayega!"
 
   45-SEC REEL SCRIPT OUTLINE:
   1. 0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question ("Kya hum iske liye ready hain?").
@@ -650,13 +650,12 @@ Velocity: ⚡ Trending on 2 Sources | Source: NASA Breaking News (3h ago)
   3. 35-50s Takeaway & CTA: "Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!"
 
   VISUAL / SCREEN-RECORD IDEA:
-  Open with dramatic high-contrast B-roll/image from the NASA Breaking News release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.
+  Open with dramatic high-contrast B-roll/image from the Space.com release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.
 
   WHY IT CAN GO VIRAL:
   Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.
 
-  PRIMARY SOURCE: https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/
-  CROSS-SOURCES : Google Official Blog -> https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/
+  PRIMARY SOURCE: https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026
 ------------------------------------------------------------------------------
 
 48-HOUR MEGA-VIRAL & MOST POPULAR LEADERBOARD
@@ -666,35 +665,35 @@ Velocity: ⚡ Trending on 2 Sources | Source: NASA Breaking News (3h ago)
 03. [82] nextlevelbuilder/ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across multiple… | ⭐ 174,710 stars (GitHub Trending Weekly) -> https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 04. [82] Panniantong/Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili… | ⭐ 126,431 stars (GitHub Trending) -> https://github.com/Panniantong/Agent-Reach
 05. [82] NousResearch/hermes-agent: The agent that grows with you | ⭐ 277,182 stars (GitHub Trending) -> https://github.com/NousResearch/hermes-agent
-06. [89] constantterm/gln: New breakout open-source project gaining rapid developer traction on GitHub. | ⭐ 1,442 stars (GitHub Breakout API) -> https://github.com/constantterm/gln
-07. [82] opendatalab/MinerU: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. | ⭐ 87,033 stars (GitHub Trending) -> https://github.com/opendatalab/MinerU
-08. [87] BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team | ⭐ 26,808 stars (GitHub Trending) -> https://github.com/BitterSecurity/Decepticon
-09. [82] infiniflow/ragflow: RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context… | ⭐ 96,412 stars (GitHub Trending) -> https://github.com/infiniflow/ragflow
-10. [75] hacksider/Deep-Live-Cam: real time face swap and one-click video deepfake with only a single image | ⭐ 102,632 stars (GitHub Trending Weekly) -> https://github.com/hacksider/Deep-Live-Cam
-11. [80] sickn33/agentic-awesome-skills: 4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog… | ⭐ 55,433 stars (GitHub Trending Weekly) -> https://github.com/sickn33/agentic-awesome-skills
-12. [89] Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 | ⭐ 20,838 stars (GitHub Trending) -> https://github.com/Thysrael/Horizon
+06. [94] coreyhaines31/marketingskills: Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. | ⭐ 69,740 stars (GitHub Trending) -> https://github.com/coreyhaines31/marketingskills
+07. [89] constantterm/gln: New breakout open-source project gaining rapid developer traction on GitHub. | ⭐ 1,442 stars (GitHub Breakout API) -> https://github.com/constantterm/gln
+08. [82] opendatalab/MinerU: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. | ⭐ 87,033 stars (GitHub Trending) -> https://github.com/opendatalab/MinerU
+09. [87] togg53192-cmd/jailbreaks: LIST OF ALL MY JAILBREAKS | ⭐ 32,617 stars (GitHub Trending) -> https://github.com/togg53192-cmd/jailbreaks
+10. [87] BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team | ⭐ 26,808 stars (GitHub Trending) -> https://github.com/BitterSecurity/Decepticon
+11. [82] cursor/plugins: Cursor plugin specification and official plugins | ⭐ 32,188 stars (GitHub Trending) -> https://github.com/cursor/plugins
+12. [82] infiniflow/ragflow: RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context… | ⭐ 96,412 stars (GitHub Trending) -> https://github.com/infiniflow/ragflow
 
 SOURCE HEALTH TELEMETRY
 ------------------------------------------------------------------------------
-[OK]   GitHub Breakout API              (github      ) — 20 items in 702ms
-[OK]   GitHub Trending                  (github      ) — 11 items in 246ms
-[OK]   GitHub Trending Weekly (48h Mega) (github      ) — 18 items in 1515ms
-[OK]   Hacker News                      (ai-tech     ) — 18 items in 603ms
-[OK]   Techmeme                         (ai-tech     ) — 15 items in 280ms
-[OK]   The Verge                        (ai-tech     ) — 10 items in 118ms
-[OK]   TechCrunch                       (ai-tech     ) — 15 items in 106ms
-[OK]   Google Official Blog             (ai-tech     ) — 12 items in 303ms
-[OK]   Product Hunt                     (apps-tools  ) — 16 items in 290ms
-[OK]   Hugging Face Spaces              (apps-tools  ) — 15 items in 316ms
-[OK]   Space.com                        (space-future) — 14 items in 443ms
-[OK]   NASA Breaking News               (space-future) — 10 items in 309ms
-[OK]   The Hacker News                  (cyber-india ) — 14 items in 479ms
-[OK]   BleepingComputer                 (cyber-india ) — 14 items in 333ms
-[OK]   Google News India Cyber & ISRO   (cyber-india ) — 14 items in 678ms
-[OK]   BBC Technology                   (breaking    ) — 14 items in 344ms
-[OK]   Economic Times Tech              (breaking    ) — 14 items in 339ms
-[OK]   MediaNama                        (breaking    ) — 10 items in 390ms
-[OK]   Google Trends India              (breaking    ) — 10 items in 559ms
+[OK]   GitHub Breakout API              (github      ) — 20 items in 808ms
+[OK]   GitHub Trending                  (github      ) — 16 items in 257ms
+[OK]   GitHub Trending Weekly (48h Mega) (github      ) — 13 items in 352ms
+[OK]   Hacker News                      (ai-tech     ) — 18 items in 569ms
+[OK]   Techmeme                         (ai-tech     ) — 15 items in 527ms
+[OK]   The Verge                        (ai-tech     ) — 10 items in 398ms
+[OK]   TechCrunch                       (ai-tech     ) — 15 items in 365ms
+[OK]   Google Official Blog             (ai-tech     ) — 12 items in 9901ms
+[OK]   Product Hunt                     (apps-tools  ) — 16 items in 411ms
+[OK]   Hugging Face Spaces              (apps-tools  ) — 15 items in 392ms
+[OK]   Space.com                        (space-future) — 14 items in 473ms
+[OK]   NASA Breaking News               (space-future) — 10 items in 453ms
+[OK]   The Hacker News                  (cyber-india ) — 14 items in 609ms
+[OK]   BleepingComputer                 (cyber-india ) — 14 items in 428ms
+[OK]   Google News India Cyber & ISRO   (cyber-india ) — 14 items in 773ms
+[OK]   BBC Technology                   (breaking    ) — 14 items in 443ms
+[OK]   Economic Times Tech              (breaking    ) — 14 items in 434ms
+[OK]   MediaNama                        (breaking    ) — 10 items in 522ms
+[OK]   Google Trends India              (breaking    ) — 10 items in 617ms
 [FAIL] Reddit r/technology              (breaking    ) — Error: HTTP 403 Blocked
 [FAIL] Reddit r/SideProject             (apps-tools  ) — Error: HTTP 403 Blocked
 ==============================================================================
