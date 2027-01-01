@@ -1,853 +1,6 @@
 {
-  "updatedAt": "2027-01-01T13:51:29.830Z",
+  "updatedAt": "2027-01-01T21:05:39.966Z",
   "entries": {
-    "https://osano.ai/words/anthropic-is-evil": {
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "normalizedUrl": "https://osano.ai/words/anthropic-is-evil",
-      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-29T20:33:20.778Z",
-      "card": {
-        "id": "1b2ce333445a",
-        "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 82,
-        "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⚡ 158 pts/hr on HN",
-        "summaryBullets": [
-          "Hosted on osano.ai — reached 311 upvotes and 132 comments (~157.9 pts/hr on Hacker News).",
-          "Top HN comment: \"Anthropic is a fundamentally conflicted company: Its leadership and much of its staff believe advanced AI is too dangerous to be…\"",
-          "Source: Hacker News (Global) · Signal: ⚡ 158 pts/hr on HN."
-        ],
-        "hinglishHook": "Abhi internet pe yeh tech story tezi se viral ho rahi hai — \"Anthropic\" — 30 second mein poori kahani samjho!",
-        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
-        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
-          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
-          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
-        ],
-        "sourceName": "Hacker News",
-        "sourceUrl": "https://osano.ai/words/anthropic-is-evil",
-        "publishedAt": "2026-12-29T18:35:08.000Z",
-        "popularityMetrics": {
-          "points": 311
-        },
-        "popularityScore": 122
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://wakefield.co/research/glibc-local-privilege-escalation": {
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "normalizedUrl": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T22:34:47.143Z",
-      "card": {
-        "id": "48c766434d0e",
-        "title": "A 26-year-old glibc bug that gives you root without a password",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 82,
-        "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⚡ 62 pts/hr on HN",
-        "summaryBullets": [
-          "Hosted on wakefield.co — reached 33 upvotes and 0 comments (~62.2 pts/hr on Hacker News).",
-          "Source: Hacker News (Global) · Signal: ⚡ 62 pts/hr on HN.",
-          "Breaking headline — open original source link for full quote & stats before filming."
-        ],
-        "hinglishHook": "Bhai, Hacker News pe abhi sabse badi khabar yeh chal rahi hai: \"A 26-year-old glibc bug that gives you root…\"!",
-        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
-        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
-          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
-          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
-        ],
-        "sourceName": "Hacker News",
-        "sourceUrl": "https://wakefield.co/research/glibc-local-privilege-escalation",
-        "publishedAt": "2026-12-29T20:01:30.000Z",
-        "popularityMetrics": {
-          "points": 33
-        },
-        "popularityScore": 107
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent": {
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "normalizedUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T22:34:47.143Z",
-      "card": {
-        "id": "a1e984461342",
-        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-        "category": "cyber-india",
-        "region": "global",
-        "viralScore": 82,
-        "viralArchetype": "Urgent Cyber Alert",
-        "velocityBadge": "⚡ Trending on 2 Sources",
-        "summaryBullets": [
-          "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without…",
-          "Also covered by 1 more source: The Hacker News.",
-          "Source: BleepingComputer (Global) · Signal: ⚡ Trending on 2 Sources."
-        ],
-        "hinglishHook": "Ruko! Agar aap apna phone ya laptop daily use karte ho, toh yeh naya alert — \"Hackers exploit critical RCE flaw in ByteDance…\" — bilkul ignore mat karna!",
-        "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
-        "visualIdea": "Dark red alert banner overlay with the headline from BleepingComputer, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the BleepingComputer headline.",
-          "10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected, and 2 exact checks/settings to stay safe right now.",
-          "35-50s Takeaway & CTA: \"Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo.\""
-        ],
-        "sourceName": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-        "relatedSources": [
-          {
-            "name": "The Hacker News",
-            "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
-          }
-        ],
-        "publishedAt": "2026-12-29T19:17:32.000Z",
-        "popularityScore": 82
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://johncodes.com/archive/2026/12-29-im-angry": {
-      "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
-      "normalizedUrl": "https://johncodes.com/archive/2026/12-29-im-angry",
-      "title": "The great de-skilling of tech workers",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-29T20:33:20.778Z",
-      "card": {
-        "id": "19fd01756daf",
-        "title": "The great de-skilling of tech workers",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 82,
-        "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⚡ 52 pts/hr on HN",
-        "summaryBullets": [
-          "Hosted on johncodes.com — reached 101 upvotes and 109 comments (~51.6 pts/hr on Hacker News).",
-          "Top HN comment: \"I’m a believer in the 10x or even 100x engineer, which is something the community was divided on in the old days a few years…\"",
-          "Source: Hacker News (Global) · Signal: ⚡ 52 pts/hr on HN."
-        ],
-        "hinglishHook": "Agar AI aur tech follow karte ho, toh \"The great de-skilling of tech workers\" aapki feed mein aaj zaroor aane wala hai!",
-        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
-        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
-          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
-          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
-        ],
-        "sourceName": "Hacker News",
-        "sourceUrl": "https://johncodes.com/archive/2026/12-29-im-angry/",
-        "publishedAt": "2026-12-29T18:35:58.000Z",
-        "popularityMetrics": {
-          "points": 101
-        },
-        "popularityScore": 114
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://sbcl.org/news.html": {
-      "url": "https://sbcl.org/news.html#2.7.0",
-      "normalizedUrl": "https://sbcl.org/news.html",
-      "title": "SBCL 2.7.0 Released",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-29T20:33:20.778Z",
-      "card": {
-        "id": "2a99f50c1cc1",
-        "title": "SBCL 2.7.0 Released",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 82,
-        "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⚡ 47 pts/hr on HN",
-        "summaryBullets": [
-          "Hosted on sbcl.org — reached 61 upvotes and 11 comments (~46.5 pts/hr on Hacker News).",
-          "Source: Hacker News (Global) · Signal: ⚡ 47 pts/hr on HN.",
-          "Breaking headline — open original source link for full quote & stats before filming."
-        ],
-        "hinglishHook": "Yeh update quietly drop hua hai — \"SBCL 2.7.0 Released\" — par iska impact bohot bada ho sakta hai!",
-        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
-        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
-          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
-          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
-        ],
-        "sourceName": "Hacker News",
-        "sourceUrl": "https://sbcl.org/news.html#2.7.0",
-        "publishedAt": "2026-12-29T19:14:39.000Z",
-        "popularityMetrics": {
-          "points": 61
-        },
-        "popularityScore": 111
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html": {
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "normalizedUrl": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-31T11:22:19.168Z",
-      "card": {
-        "id": "7408e1de2148",
-        "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-        "category": "cyber-india",
-        "region": "global",
-        "viralScore": 80,
-        "viralArchetype": "Urgent Cyber Alert",
-        "velocityBadge": "⚡ Trending on 2 Sources",
-        "summaryBullets": [
-          "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies…",
-          "The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.",
-          "\"The attacker exploited a vulnerability involving an employee",
-          "Also covered by 1 more source: BleepingComputer."
-        ],
-        "hinglishHook": "Warning bhai! Abhi ek bada cyber alert saamne aaya hai: Google Confirms Hackers Stole Gemini 4 AI…. 2 minute nikaal ke apna account safe kar lo!",
-        "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
-        "visualIdea": "Dark red alert banner overlay with the headline from The Hacker News, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the The Hacker News headline.",
-          "10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected, and 2 exact checks/settings to stay safe right now.",
-          "35-50s Takeaway & CTA: \"Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo.\""
-        ],
-        "sourceName": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-        "relatedSources": [
-          {
-            "name": "BleepingComputer",
-            "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-          }
-        ],
-        "publishedAt": "2026-12-29T16:11:48.000Z",
-        "popularityScore": 80
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment": {
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "normalizedUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T16:41:28.031Z",
-      "card": {
-        "id": "29ae14ce1496",
-        "title": "Unauthorized exfiltration from a testing environment",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 80,
-        "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⚡ 197 pts/hr on HN · ⚡ Trending on 3 Sources",
-        "summaryBullets": [
-          "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke...",
-          "Traction: 1239 upvotes, 655 comments (~197.3 pts/hr on HN).",
-          "Also covered by 2 more sources: Google Official Blog, Techmeme."
-        ],
-        "hinglishHook": "Everyone in tech is talking about \"Unauthorized exfiltration from a testing…\" right now — asli scene simple Hinglish mein suno!",
-        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
-        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
-          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
-          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
-        ],
-        "sourceName": "Hacker News",
-        "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-        "relatedSources": [
-          {
-            "name": "Google Official Blog",
-            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-          },
-          {
-            "name": "Techmeme",
-            "url": "https://www.techmeme.com/261229/p10#a261229p10"
-          }
-        ],
-        "publishedAt": "2026-12-29T14:16:35.000Z",
-        "popularityMetrics": {
-          "points": 1239
-        },
-        "popularityScore": 129
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://380kv.eu/": {
-      "url": "https://380kv.eu/",
-      "normalizedUrl": "https://380kv.eu/",
-      "title": "Europe's Electricity, Live",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T16:41:28.031Z",
-      "card": {
-        "id": "b0768891f273",
-        "title": "Europe's Electricity, Live",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 80,
-        "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⚡ 97 pts/hr on HN",
-        "summaryBullets": [
-          "Hosted on 380kv.eu — reached 351 upvotes and 140 comments (~97 pts/hr on Hacker News).",
-          "Top HN comment: \"Im gonna be honest i read the post title and immediately wanted to shoot my head off from the claudism ('X, Y', 'Noun…\"",
-          "Source: Hacker News (Global) · Signal: ⚡ 97 pts/hr on HN."
-        ],
-        "hinglishHook": "Abhi internet pe yeh tech story tezi se viral ho rahi hai — \"Europe's Electricity, Live\" — 30 second mein poori kahani samjho!",
-        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
-        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
-          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
-          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
-        ],
-        "sourceName": "Hacker News",
-        "sourceUrl": "https://380kv.eu/",
-        "publishedAt": "2026-12-29T16:56:17.000Z",
-        "popularityMetrics": {
-          "points": 351
-        },
-        "popularityScore": 121
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://github.com/simeronai/marlin": {
-      "url": "https://github.com/simeronAI/marlin",
-      "normalizedUrl": "https://github.com/simeronai/marlin",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T16:41:28.031Z",
-      "card": {
-        "id": "399b67395efd",
-        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 80,
-        "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⚡ 69 pts/hr on HN",
-        "summaryBullets": [
-          "Hosted on github.com — reached 330 upvotes and 89 comments (~68.7 pts/hr on Hacker News).",
-          "Top HN comment: \"making small fine-tuned models that beat much bigger ones on narrow tasks is nothing new - but imo under-used. Might be…\"",
-          "Source: Hacker News (Global) · Signal: ⚡ 69 pts/hr on HN."
-        ],
-        "hinglishHook": "Bhai, Hacker News pe abhi sabse badi khabar yeh chal rahi hai: \"Marlin-4B, 2.6 GB model beating Mistral 24B…\"!",
-        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
-        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
-          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
-          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
-        ],
-        "sourceName": "Hacker News",
-        "sourceUrl": "https://github.com/simeronAI/marlin",
-        "publishedAt": "2026-12-29T15:45:09.000Z",
-        "popularityMetrics": {
-          "points": 330
-        },
-        "popularityScore": 120
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://kantiai.com/": {
-      "url": "https://kantiai.com/",
-      "normalizedUrl": "https://kantiai.com/",
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-29T20:33:20.778Z",
-      "card": {
-        "id": "7045e95b16d1",
-        "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 80,
-        "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⚡ 31 pts/hr on HN",
-        "summaryBullets": [
-          "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used…",
-          "We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and…",
-          "Free to try in the website and we will be launching it with open weights in the coming days.) The size includes the engine, dictionary and rules.",
-          "Kanti models have no memory…",
-          "HN velocity: 187 upvotes · 70 comments (~31.3 pts/hr)."
-        ],
-        "hinglishHook": "Agar AI aur tech follow karte ho, toh \"Show HN\" aapki feed mein aaj zaroor aane wala hai!",
-        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
-        "visualIdea": "Fast zoom onto the Hacker News (Show HN) article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
-          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
-          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
-        ],
-        "sourceName": "Hacker News (Show HN)",
-        "sourceUrl": "https://kantiai.com/",
-        "publishedAt": "2026-12-29T14:34:56.000Z",
-        "popularityMetrics": {
-          "points": 187
-        },
-        "popularityScore": 116
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": {
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "normalizedUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "title": "The latest AI news we announced in December 2026",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T01:44:06.652Z",
-      "card": {
-        "id": "c4263670f4f5",
-        "title": "The latest AI news we announced in December 2026",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 80,
-        "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⚡ Trending on 2 Sources",
-        "summaryBullets": [
-          "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
-          "Also covered by 1 more source: NASA Breaking News.",
-          "Source: Google Official Blog (Global) · Signal: ⚡ Trending on 2 Sources."
-        ],
-        "hinglishHook": "Yeh update quietly drop hua hai — \"The latest AI news we announced in December 2026\" — par iska impact bohot bada ho sakta hai!",
-        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
-        "visualIdea": "Fast zoom onto the Google Official Blog article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
-          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
-          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
-        ],
-        "sourceName": "Google Official Blog",
-        "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-        "relatedSources": [
-          {
-            "name": "NASA Breaking News",
-            "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/"
-          }
-        ],
-        "publishedAt": "2026-12-29T15:00:00.000Z",
-        "popularityScore": 80
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://github.com/naryuki/droidmony": {
-      "url": "https://github.com/NarYuki/Droidmony",
-      "normalizedUrl": "https://github.com/naryuki/droidmony",
-      "title": "NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
-      "card": {
-        "id": "f7b7b2713363",
-        "title": "NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-        "category": "github",
-        "region": "global",
-        "viralScore": 78,
-        "viralArchetype": "Free Open-Source Gem",
-        "velocityBadge": "🔥 +917 Stars Today",
-        "summaryBullets": [
-          "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root.",
-          "Gained 1,393 stars and 129 forks in 2 days (~917 stars/day).",
-          "Tech stack: Built primarily in Kotlin (open-source)."
-        ],
-        "hinglishHook": "Bhai, GitHub pe abhi \"NarYuki/Droidmony\" viral ho raha hai — +917 stars mil chuke hain, aur yeh bilkul free open-source hai!",
-        "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
-        "visualIdea": "Screen-record the GitHub README & demo GIF of NarYuki/Droidmony, zoom into the live star counter (+917 stars), then show a quick split-screen before/after install.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: \"Bhai, GitHub pe abhi \"NarYuki/Droidmony\" viral ho raha hai — +917 stars mil chuke hain, aur yeh bilkul free open-source hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
-          "10-35s Core Breakdown/Demo: Show what NarYuki/Droidmony actually replaces, scroll through 2-3 killer features in its README (built in Kotlin), and highlight zero subscription cost.",
-          "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
-        ],
-        "sourceName": "GitHub Breakout API",
-        "sourceUrl": "https://github.com/NarYuki/Droidmony",
-        "publishedAt": "2026-12-29T19:03:37Z",
-        "popularityMetrics": {
-          "stars": 1393,
-          "starsToday": 917
-        },
-        "popularityScore": 208
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://www.medianama.com/2026/12/223-meity-online-safety-paper-a-new-law": {
-      "url": "https://www.medianama.com/2026/12/223-meity-online-safety-paper-a-new-law/",
-      "normalizedUrl": "https://www.medianama.com/2026/12/223-meity-online-safety-paper-a-new-law",
-      "title": "MeitY’s online safety paper proposes a new law but doesn’t speak of the IT Rules",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T22:34:47.143Z",
-      "card": {
-        "id": "93bb7403016b",
-        "title": "MeitY’s online safety paper proposes a new law but doesn’t speak of the IT Rules",
-        "category": "breaking",
-        "region": "india",
-        "viralScore": 75,
-        "viralArchetype": "India Spotlight",
-        "velocityBadge": "⏱ Fresh < 6h ago",
-        "summaryBullets": [
-          "The central government “ should have the mandate to disable access to any information, account, service, or platform”, the Ministry of Electronics and…",
-          "It also wants the government to examine and regulate the “features, tools, mechanisms or functionalities” of online services.",
-          "The paper says “there is a need for a new citizen-centric legal structure”, and that an online safety law should be “a principles-based law”, with…",
-          "It does not say what happens to the rules platforms follow today."
-        ],
-        "hinglishHook": "India se abhi ek bada tech update aaya hai — \"MeitY’s online safety paper proposes a new law…\" — aur iska direct asar aapke phone pe pad sakta hai!",
-        "whyItCanGoViral": "Hyper-relevant India stories (policy, UPI, ISRO, Indian startups, consumer tech) trigger strong comment debates and fast regional algorithmic push.",
-        "visualIdea": "Clean India flag accent pill over the MediaNama headline card, cut between key facts on bold kinetic subtitles, and finish with a crisp summary slide.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Fast-paced breaking-news opening referencing the India impact from MediaNama.",
-          "10-35s Core Breakdown/Demo: Explain what happened, why it matters for Indian creators/consumers/students, and one surprising number or rule from the report.",
-          "35-50s Takeaway & CTA: \"Is move ko 10 mein se kitne number doge? Comments mein debate shuru karo!\""
-        ],
-        "sourceName": "MediaNama",
-        "sourceUrl": "https://www.medianama.com/2026/12/223-meity-online-safety-paper-a-new-law/",
-        "publishedAt": "2026-12-29T15:03:05.000Z",
-        "popularityScore": 75
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://www.techmeme.com/261229/p15": {
-      "url": "https://www.techmeme.com/261229/p15#a261229p15",
-      "normalizedUrl": "https://www.techmeme.com/261229/p15",
-      "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced…",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-29T20:33:20.778Z",
-      "card": {
-        "id": "77e9387d501c",
-        "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced…",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 75,
-        "viralArchetype": "Urgent Cyber Alert",
-        "velocityBadge": "🚨 Fresh < 2h ago",
-        "summaryBullets": [
-          "Reuters: Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a…",
-          "Source: Techmeme (Global) · Signal: 🚨 Fresh < 2h ago.",
-          "Breaking headline — open original source link for full quote & stats before filming."
-        ],
-        "hinglishHook": "Yeh video skip kiya toh dikkat ho sakti hai — \"Experts call the Google hack the first…\" ko leke security researchers ne red alert diya hai!",
-        "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
-        "visualIdea": "Dark red alert banner overlay with the headline from Techmeme, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the Techmeme headline.",
-          "10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected, and 2 exact checks/settings to stay safe right now.",
-          "35-50s Takeaway & CTA: \"Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo.\""
-        ],
-        "sourceName": "Techmeme",
-        "sourceUrl": "https://www.techmeme.com/261229/p15#a261229p15",
-        "publishedAt": "2026-12-29T18:55:01.000Z",
-        "popularityScore": 75
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars": {
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "normalizedUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T08:48:24.147Z",
-      "card": {
-        "id": "a758f8e97216",
-        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 75,
-        "viralArchetype": "Future Shock",
-        "velocityBadge": "🚨 Fresh < 2h ago",
-        "summaryBullets": [
-          "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive…",
-          "Source: TechCrunch (Global) · Signal: 🚨 Fresh < 2h ago.",
-          "Breaking headline — open original source link for full quote & stats before filming."
-        ],
-        "hinglishHook": "Sci-fi movies yaad hain? \"XPeng CEO says humanoid robots could become…\" ab reality ban raha hai — aur visuals dekh ke dimaag hil jayega!",
-        "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
-        "visualIdea": "Open with dramatic high-contrast B-roll/image from the TechCrunch release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question (\"Kya hum iske liye ready hain?\").",
-          "10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.",
-          "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
-        ],
-        "sourceName": "TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-        "publishedAt": "2026-12-29T20:15:00.000Z",
-        "popularityScore": 75
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://www.medianama.com/2026/12/223-age-verification-parental-controls-safety-audits-meity": {
-      "url": "https://www.medianama.com/2026/12/223-age-verification-parental-controls-safety-audits-meity/",
-      "normalizedUrl": "https://www.medianama.com/2026/12/223-age-verification-parental-controls-safety-audits-meity",
-      "title": "Age verification, parental controls safety audits: MeitY’s plan for online child protection",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T22:34:47.143Z",
-      "card": {
-        "id": "50021a63fd07",
-        "title": "Age verification, parental controls safety audits: MeitY’s plan for online child protection",
-        "category": "breaking",
-        "region": "india",
-        "viralScore": 74,
-        "viralArchetype": "India Spotlight",
-        "velocityBadge": "🇮🇳 Rising in India",
-        "summaryBullets": [
-          "Online services in India may have to stop tracking children for targeted advertising, introduce age checks and publish periodic safety audits under…",
-          "The Ministry also wants platforms to design their features, content and recommendation systems around children’s safety and well-being.",
-          "The proposed expectations apply to every online service provider (OSP).",
-          "According to the Ministry of Electronics and Information Technology’s Consultation Paper on Online Safety in India, published on December 24, 2026, the…"
-        ],
-        "hinglishHook": "Sunne mein chhota lagta hai, par \"Age verification, parental controls safety…\" India ke tech scene ko next level pe le ja sakta hai!",
-        "whyItCanGoViral": "Hyper-relevant India stories (policy, UPI, ISRO, Indian startups, consumer tech) trigger strong comment debates and fast regional algorithmic push.",
-        "visualIdea": "Clean India flag accent pill over the MediaNama headline card, cut between key facts on bold kinetic subtitles, and finish with a crisp summary slide.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Fast-paced breaking-news opening referencing the India impact from MediaNama.",
-          "10-35s Core Breakdown/Demo: Explain what happened, why it matters for Indian creators/consumers/students, and one surprising number or rule from the report.",
-          "35-50s Takeaway & CTA: \"Is move ko 10 mein se kitne number doge? Comments mein debate shuru karo!\""
-        ],
-        "sourceName": "MediaNama",
-        "sourceUrl": "https://www.medianama.com/2026/12/223-age-verification-parental-controls-safety-audits-meity/",
-        "publishedAt": "2026-12-29T12:54:39.000Z",
-        "popularityScore": 74
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://www.medianama.com/2026/12/223-meity-fair-listing-transparent-billing-app-stores": {
-      "url": "https://www.medianama.com/2026/12/223-meity-fair-listing-transparent-billing-app-stores/",
-      "normalizedUrl": "https://www.medianama.com/2026/12/223-meity-fair-listing-transparent-billing-app-stores",
-      "title": "MeitY proposes fair listing, transparent billing rules for app stores, but leaves competition questions open",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T22:34:47.143Z",
-      "card": {
-        "id": "a22c7365008a",
-        "title": "MeitY proposes fair listing, transparent billing rules for app stores, but leaves competition questions open",
-        "category": "breaking",
-        "region": "india",
-        "viralScore": 74,
-        "viralArchetype": "Urgent Cyber Alert",
-        "velocityBadge": "🇮🇳 Rising in India",
-        "summaryBullets": [
-          "The Ministry of Electronics and Information Technology (MeitY) has proposed requiring app stores to follow fair, non-discriminatory listing policies…",
-          "These proposals would place new obligations on app distribution platforms, which act as gatekeepers between developers and users.",
-          "The Consultation Paper on Online Safety in India, which came out on December 24, 2026, states that app distribution service providers should stop…",
-          "MeitY has invited comments on the paper until January 31, 2027."
-        ],
-        "hinglishHook": "Online fraud aur hacks ruk nahi rahe — abhi \"MeitY proposes fair listing, transparent…\" saamne aaya hai, aur har user ko yeh pata hona chahiye!",
-        "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
-        "visualIdea": "Dark red alert banner overlay with the headline from MediaNama, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the MediaNama headline.",
-          "10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected (especially Indian users), and 2 exact checks/settings to stay safe right now.",
-          "35-50s Takeaway & CTA: \"Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo.\""
-        ],
-        "sourceName": "MediaNama",
-        "sourceUrl": "https://www.medianama.com/2026/12/223-meity-fair-listing-transparent-billing-app-stores/",
-        "publishedAt": "2026-12-29T12:30:53.000Z",
-        "popularityScore": 74
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026": {
-      "url": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
-      "normalizedUrl": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
-      "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T01:44:06.652Z",
-      "card": {
-        "id": "90b7aec487e2",
-        "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
-        "category": "space-future",
-        "region": "global",
-        "viralScore": 73,
-        "viralArchetype": "Future Shock",
-        "velocityBadge": "⏱ Fresh < 6h ago",
-        "summaryBullets": [
-          "As NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolls by in the background, an osprey is caught resting in the grass at the Kennedy…",
-          "NASA photographer Brandon Hancock caught this shot of a small brown and white osprey resting the grass as NASA's Artemis III SLS (Space Launch System)…",
-          "At a maximum speed of 1 mile per hour, the crawler transporter moving the massive rocket and its mobile launch platform is loud but lumbering, so likely…",
-          "The Merritt Island National Wildlife Refuge overlaps the land where NASA's Kennedy Space Center prepares and launch its rockets, such that while the…"
-        ],
-        "hinglishHook": "Bhai hum sach mein future mein ji rahe hain! Abhi yeh crazy update aaya hai: Birds of a different feather.",
-        "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
-        "visualIdea": "Open with dramatic high-contrast B-roll/image from the Space.com release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question (\"Kya hum iske liye ready hain?\").",
-          "10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.",
-          "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
-        ],
-        "sourceName": "Space.com",
-        "sourceUrl": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
-        "publishedAt": "2026-12-29T14:47:07.000Z",
-        "popularityScore": 73
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a": {
-      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-      "normalizedUrl": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a",
-      "title": "Dramatic, Colorful Scene in Orion A",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T08:48:24.147Z",
-      "card": {
-        "id": "b4f9e3ebfdc9",
-        "title": "Dramatic, Colorful Scene in Orion A",
-        "category": "space-future",
-        "region": "global",
-        "viralScore": 73,
-        "viralArchetype": "Future Shock",
-        "velocityBadge": "⏱ Fresh < 6h ago",
-        "summaryBullets": [
-          "Orion A is a star-forming region that resembles icicles.",
-          "X-ray: (Chandra) NASA/CXC/SAO, (XMM) ESA/XMM-Newton; Infrared: ESA/Webb/NASA/CSA/T.",
-          "Zamani; Image Processing: NASA/CXC/SAO/L.",
-          "Frattare Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026."
-        ],
-        "hinglishHook": "10 saal pehle yeh impossible lagta tha — aaj \"Dramatic, Colorful Scene in Orion A\" ne officially poori game change kar di!",
-        "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
-        "visualIdea": "Open with dramatic high-contrast B-roll/image from the NASA Breaking News release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question (\"Kya hum iske liye ready hain?\").",
-          "10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.",
-          "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
-        ],
-        "sourceName": "NASA Breaking News",
-        "sourceUrl": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-        "publishedAt": "2026-12-29T15:23:02.000Z",
-        "popularityScore": 73
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments": {
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "normalizedUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T08:48:24.147Z",
-      "card": {
-        "id": "c48b8f8be187",
-        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 73,
-        "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⏱ Fresh < 5h ago",
-        "summaryBullets": [
-          "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
-          "Here are the semiconductor giant's largest investments.",
-          "Source: TechCrunch (Global) · Signal: ⏱ Fresh < 5h ago."
-        ],
-        "hinglishHook": "Everyone in tech is talking about \"Nvidia’s biggest startup bets since 2023, from…\" right now — asli scene simple Hinglish mein suno!",
-        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
-        "visualIdea": "Fast zoom onto the TechCrunch article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
-          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
-          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
-        ],
-        "sourceName": "TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-        "publishedAt": "2026-12-29T16:05:00.000Z",
-        "popularityScore": 73
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026": {
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "normalizedUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "title": "60 of our biggest announcements in 2026",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T08:48:24.147Z",
-      "card": {
-        "id": "02214853a7ff",
-        "title": "60 of our biggest announcements in 2026",
-        "category": "ai-tech",
-        "region": "global",
-        "viralScore": 73,
-        "viralArchetype": "Big Tech Drop",
-        "velocityBadge": "⏱ Fresh < 6h ago",
-        "summaryBullets": [
-          "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-          "Source: Google Official Blog (Global) · Signal: ⏱ Fresh < 6h ago.",
-          "Breaking headline — open original source link for full quote & stats before filming."
-        ],
-        "hinglishHook": "Abhi internet pe yeh tech story tezi se viral ho rahi hai — \"60 of our biggest announcements in 2026\" — 30 second mein poori kahani samjho!",
-        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
-        "visualIdea": "Fast zoom onto the Google Official Blog article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
-          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
-          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
-        ],
-        "sourceName": "Google Official Blog",
-        "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-        "publishedAt": "2026-12-29T15:00:00.000Z",
-        "popularityScore": 73
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users": {
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "normalizedUrl": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users",
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-29T20:33:20.778Z",
-      "card": {
-        "id": "1f38935ab720",
-        "title": "Hidden Claude Code data collector used on less than 10% of users",
-        "category": "cyber-india",
-        "region": "global",
-        "viralScore": 73,
-        "viralArchetype": "Urgent Cyber Alert",
-        "velocityBadge": "⏱ Fresh < 6h ago",
-        "summaryBullets": [
-          "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-          "Source: BleepingComputer (Global) · Signal: ⏱ Fresh < 6h ago.",
-          "Security/alert update relevant for users monitoring scams, data leaks, and policy changes."
-        ],
-        "hinglishHook": "Apna bank aur data safe rakhna hai? Toh \"Hidden Claude Code data collector used on less…\" wala yeh fresh cyber alert zaroor suno!",
-        "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
-        "visualIdea": "Dark red alert banner overlay with the headline from BleepingComputer, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the BleepingComputer headline.",
-          "10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected, and 2 exact checks/settings to stay safe right now.",
-          "35-50s Takeaway & CTA: \"Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo.\""
-        ],
-        "sourceName": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-        "publishedAt": "2026-12-29T14:43:10.000Z",
-        "popularityScore": 73
-      },
-      "scoredBy": "heuristic"
-    },
-    "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026": {
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
-      "normalizedUrl": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
-      "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
-      "firstSeenAt": "2026-12-29T20:33:20.778Z",
-      "lastSeenAt": "2026-12-30T01:44:06.652Z",
-      "card": {
-        "id": "f23ec80232b9",
-        "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
-        "category": "space-future",
-        "region": "global",
-        "viralScore": 71,
-        "viralArchetype": "Future Shock",
-        "velocityBadge": "🌐 Global Momentum",
-        "summaryBullets": [
-          "SpaceX made crucial breakthroughs with its Starship megarocket this year and continued to dominate global launch with the Falcon 9.",
-          "But perhaps the biggest developments happened to SpaceX itself, which ended the year as a public company and began generating more revenue from AI than…",
-          "One of the biggest space-related stories of the year — along with the return of humanity to the vicinity of the moon through NASA's epic Artemis II…",
-          "The event was the largest IPO in history and made Elon Musk the world's first trillionaire."
-        ],
-        "hinglishHook": "Space aur future tech lovers ke liye insane news: \"What has SpaceX become? How Elon Musk's…\" — aur yeh abhi abhi bahar aaya hai!",
-        "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
-        "visualIdea": "Open with dramatic high-contrast B-roll/image from the Space.com release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
-        "reelScriptOutline": [
-          "0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question (\"Kya hum iske liye ready hain?\").",
-          "10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.",
-          "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
-        ],
-        "sourceName": "Space.com",
-        "sourceUrl": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
-        "publishedAt": "2026-12-29T13:00:00.000Z",
-        "popularityScore": 71
-      },
-      "scoredBy": "heuristic"
-    },
     "https://github.com/constantterm/gln": {
       "url": "https://github.com/constantterm/gln",
       "normalizedUrl": "https://github.com/constantterm/gln",
@@ -1250,7 +403,7 @@
       "normalizedUrl": "https://huggingface.co/spaces/zenx122/krea2t-revamped",
       "title": "Krea2T-Revamped (Zenx122/Krea2T-Revamped): Live interactive gradio demo trending right now on Hugging Face Spaces.",
       "firstSeenAt": "2026-12-30T01:44:06.652Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "290288ec05a0",
         "title": "Krea2T-Revamped (Zenx122/Krea2T-Revamped): Live interactive gradio demo trending right now on Hugging Face Spaces.",
@@ -1694,7 +847,7 @@
       "normalizedUrl": "https://economictimes.indiatimes.com/tech/artificial-intelligence/meta-ai-chief-apologizes-for-using-dehumanising-slur/articleshow/137156517.cms",
       "title": "Meta AI chief Alexandr Wang apologises for slur, says NYT excerpts taken out of context",
       "firstSeenAt": "2026-12-30T08:48:24.147Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "5607bf27ea1d",
         "title": "Meta AI chief Alexandr Wang apologises for slur, says NYT excerpts taken out of context",
@@ -1738,7 +891,7 @@
       "normalizedUrl": "https://economictimes.indiatimes.com/tech/technology/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/articleshow/137157642.cms",
       "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
       "firstSeenAt": "2026-12-30T08:48:24.147Z",
-      "lastSeenAt": "2026-12-31T11:22:19.168Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "beef1b226b9e",
         "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
@@ -2142,7 +1295,7 @@
       "normalizedUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "title": "physicsdolphin/nv-uefi-unlocker: UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all…",
       "firstSeenAt": "2026-12-30T16:41:28.031Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "08e6c8820837",
         "title": "physicsdolphin/nv-uefi-unlocker: UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all…",
@@ -2274,7 +1427,7 @@
       "normalizedUrl": "https://github.com/anhao/ai-pose-gallery-zh",
       "title": "anhao/ai-pose-gallery-zh: Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character…",
       "firstSeenAt": "2026-12-30T16:41:28.031Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "f35692c4a4d6",
         "title": "anhao/ai-pose-gallery-zh: Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character…",
@@ -2427,7 +1580,7 @@
       "normalizedUrl": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond",
       "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
       "firstSeenAt": "2026-12-30T16:41:28.031Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "e611e493893b",
         "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
@@ -2655,7 +1808,7 @@
       "normalizedUrl": "https://huggingface.co/spaces/mrfakename/tinyasr",
       "title": "tinyasr (mrfakename/tinyasr): Live interactive static demo trending right now on Hugging Face Spaces.",
       "firstSeenAt": "2026-12-30T16:41:28.031Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "5f329c251689",
         "title": "tinyasr (mrfakename/tinyasr): Live interactive static demo trending right now on Hugging Face Spaces.",
@@ -3220,7 +2373,7 @@
       "normalizedUrl": "https://github.com/0x0funky/agent-sprite-forge",
       "title": "0x0funky/agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play…",
       "firstSeenAt": "2026-12-30T22:34:47.143Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "f50bae3e54a4",
         "title": "0x0funky/agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play…",
@@ -3269,7 +2422,7 @@
       "normalizedUrl": "https://github.com/opendatalab/mineru",
       "title": "opendatalab/MinerU: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "firstSeenAt": "2026-12-30T22:34:47.143Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "fdf85cf64aa0",
         "title": "opendatalab/MinerU: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
@@ -3314,7 +2467,7 @@
       "normalizedUrl": "https://github.com/kalil0321/reverse-api-engineer",
       "title": "kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "firstSeenAt": "2026-12-30T22:34:47.143Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "9a0e2bbc157b",
         "title": "kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
@@ -3778,7 +2931,7 @@
       "normalizedUrl": "https://github.com/everettjf/pocketnt",
       "title": "everettjf/PocketNT: Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own…",
       "firstSeenAt": "2026-12-30T22:34:47.143Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "3aaceec07a53",
         "title": "everettjf/PocketNT: Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own…",
@@ -3971,7 +3124,7 @@
       "normalizedUrl": "https://huggingface.co/spaces/openevals/local-llm-leaderboard",
       "title": "local-llm-leaderboard (OpenEvals/local-llm-leaderboard): Live interactive static demo trending right now on Hugging Face Spaces.",
       "firstSeenAt": "2026-12-30T22:34:47.143Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "f867408aef56",
         "title": "local-llm-leaderboard (OpenEvals/local-llm-leaderboard): Live interactive static demo trending right now on Hugging Face Spaces.",
@@ -4009,7 +3162,7 @@
       "normalizedUrl": "https://huggingface.co/spaces/poij3012/myspace",
       "title": "Myspace (Poij3012/Myspace): Live interactive gradio demo trending right now on Hugging Face Spaces.",
       "firstSeenAt": "2026-12-30T22:34:47.143Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "82a9533c7c96",
         "title": "Myspace (Poij3012/Myspace): Live interactive gradio demo trending right now on Hugging Face Spaces.",
@@ -4047,7 +3200,7 @@
       "normalizedUrl": "https://huggingface.co/spaces/ridinthatjawn/wan_2.2_i2v_14b_custom_lora",
       "title": "Wan_2.2_I2V_14B_Custom_Lora (Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora): Live interactive gradio demo trending right now on Hugging Face…",
       "firstSeenAt": "2026-12-30T22:34:47.143Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "5eff8b03abbd",
         "title": "Wan_2.2_I2V_14B_Custom_Lora (Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora): Live interactive gradio demo trending right now on Hugging Face…",
@@ -4085,7 +3238,7 @@
       "normalizedUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
       "title": "harness-leaderboard (harness-hub/harness-leaderboard): Live interactive docker demo trending right now on Hugging Face Spaces.",
       "firstSeenAt": "2026-12-30T22:34:47.143Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "bca303e7fc2f",
         "title": "harness-leaderboard (harness-hub/harness-leaderboard): Live interactive docker demo trending right now on Hugging Face Spaces.",
@@ -4123,7 +3276,7 @@
       "normalizedUrl": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
       "title": "bfs-best-face-swap (hugging-apps/bfs-best-face-swap): Live interactive gradio demo trending right now on Hugging Face Spaces.",
       "firstSeenAt": "2026-12-30T22:34:47.143Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "7c6a8a2492c1",
         "title": "bfs-best-face-swap (hugging-apps/bfs-best-face-swap): Live interactive gradio demo trending right now on Hugging Face Spaces.",
@@ -4161,7 +3314,7 @@
       "normalizedUrl": "https://huggingface.co/spaces/tbill7787/wan2-2-i2v-v3jm",
       "title": "wan2-2-i2v-v3jm (Tbill7787/wan2-2-i2v-v3jm): Live interactive gradio demo trending right now on Hugging Face Spaces.",
       "firstSeenAt": "2026-12-30T22:34:47.143Z",
-      "lastSeenAt": "2027-01-01T05:03:01.873Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "e8753d21edad",
         "title": "wan2-2-i2v-v3jm (Tbill7787/wan2-2-i2v-v3jm): Live interactive gradio demo trending right now on Hugging Face Spaces.",
@@ -4243,7 +3396,7 @@
       "normalizedUrl": "https://github.com/thysrael/horizon",
       "title": "Thysrael/Horizon: 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "firstSeenAt": "2026-12-30T22:34:47.143Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "7712538b54f6",
         "title": "Thysrael/Horizon: 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
@@ -4663,7 +3816,7 @@
       "normalizedUrl": "https://github.com/xraymemory/shrooms.md",
       "title": "Shrooms.md – recreational drugs for your agent",
       "firstSeenAt": "2026-12-31T03:15:22.383Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "a22676f5a63f",
         "title": "Shrooms.md – recreational drugs for your agent",
@@ -4739,7 +3892,7 @@
       "normalizedUrl": "https://github.com/anomalyco/switchblade",
       "title": "anomalyco/switchblade: A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
       "firstSeenAt": "2026-12-31T03:15:22.383Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "63d671c53563",
         "title": "anomalyco/switchblade: A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
@@ -5049,7 +4202,7 @@
       "normalizedUrl": "https://github.com/bytedance/deer-flow",
       "title": "bytedance/deer-flow: An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes…",
       "firstSeenAt": "2026-12-31T11:22:19.168Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "dd60d174f212",
         "title": "bytedance/deer-flow: An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes…",
@@ -5130,7 +4283,7 @@
       "normalizedUrl": "https://github.com/keygraphhq/shannon",
       "title": "KeygraphHQ/shannon: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and…",
       "firstSeenAt": "2026-12-31T11:22:19.168Z",
-      "lastSeenAt": "2027-01-01T05:03:01.873Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "12ba57efe2be",
         "title": "KeygraphHQ/shannon: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and…",
@@ -5207,7 +4360,7 @@
       "normalizedUrl": "https://github.com/firecrawl/firecrawl",
       "title": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to…",
       "firstSeenAt": "2026-12-31T11:22:19.168Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "eb6f88fabb26",
         "title": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to…",
@@ -5435,7 +4588,7 @@
       "normalizedUrl": "https://github.com/sergebulaev/linkedin-skills",
       "title": "sergebulaev/linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft…",
       "firstSeenAt": "2026-12-31T11:22:19.168Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "45f17dcde6ff",
         "title": "sergebulaev/linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft…",
@@ -5475,7 +4628,7 @@
       "normalizedUrl": "https://github.com/colombo-77/trapman",
       "title": "colombo-77/Trapman: Endless honeypot maze for AI attack agents",
       "firstSeenAt": "2026-12-31T11:22:19.168Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "f122cb98fe36",
         "title": "colombo-77/Trapman: Endless honeypot maze for AI attack agents",
@@ -5514,7 +4667,7 @@
       "normalizedUrl": "https://www.medianama.com/2026/12/223-anthropic-device-check-claude-users",
       "title": "Anthropic ran a hidden device check on some Claude users for nearly two weeks. How many were in India?",
       "firstSeenAt": "2026-12-31T11:22:19.168Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "d3b8635d3ac0",
         "title": "Anthropic ran a hidden device check on some Claude users for nearly two weeks. How many were in India?",
@@ -5626,7 +4779,7 @@
       "normalizedUrl": "https://www.medianama.com/2026/12/223-ads-subscriptions-meity-online-safety-paid-content-disclosures",
       "title": "Sponsorships, ads, or subscriptions? How MeitY’s online safety paper blurs paid content disclosures",
       "firstSeenAt": "2026-12-31T11:22:19.168Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "eadf1c0290a9",
         "title": "Sponsorships, ads, or subscriptions? How MeitY’s online safety paper blurs paid content disclosures",
@@ -5661,7 +4814,7 @@
       "normalizedUrl": "https://www.medianama.com/2026/12/223-meity-retention-info-online-services-vpn-dns",
       "title": "MeitY proposes retention of ‘all information’ by online services, data-sharing duties for VPN and DNS providers",
       "firstSeenAt": "2026-12-31T11:22:19.168Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "4bcdae6d65c5",
         "title": "MeitY proposes retention of ‘all information’ by online services, data-sharing duties for VPN and DNS providers",
@@ -5947,7 +5100,7 @@
       "normalizedUrl": "https://trends.google.com/trending/rss?geo=in",
       "title": "সুদ হার",
       "firstSeenAt": "2026-12-31T11:22:19.168Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "1ce3229c89a7",
         "title": "সুদ হার",
@@ -5981,7 +5134,7 @@
       "normalizedUrl": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
       "title": "Zoho confirms data breach after hackers compromise employee accounts",
       "firstSeenAt": "2026-12-31T18:55:24.543Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "ffdd6190546f",
         "title": "Zoho confirms data breach after hackers compromise employee accounts",
@@ -6136,7 +5289,7 @@
       "normalizedUrl": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
       "firstSeenAt": "2026-12-31T18:55:24.543Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "5153d5c45f5b",
         "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -6176,7 +5329,7 @@
       "normalizedUrl": "https://github.com/bittersecurity/decepticon",
       "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
       "firstSeenAt": "2026-12-31T18:55:24.543Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "8d7b10375b65",
         "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
@@ -6439,7 +5592,7 @@
       "normalizedUrl": "https://www.medianama.com/2026/12/223-parliamentary-panel-coinswitch-fema-probe-cross-border-crypto",
       "title": "Parliamentary panel flags Rs 47,000 cr CoinSwitch FEMA probe, seeks clarity on cross-border crypto flows",
       "firstSeenAt": "2026-12-31T18:55:24.543Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "e864931d56fc",
         "title": "Parliamentary panel flags Rs 47,000 cr CoinSwitch FEMA probe, seeks clarity on cross-border crypto flows",
@@ -6473,7 +5626,7 @@
       "normalizedUrl": "https://www.theverge.com/tech/1063368/art-2026-best",
       "title": "2026: a year in art on The Verge",
       "firstSeenAt": "2026-12-31T18:55:24.543Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "d8ad800c378a",
         "title": "2026: a year in art on The Verge",
@@ -6588,7 +5741,7 @@
       "normalizedUrl": "https://www.medianama.com/2026/12/223-online-safety-paper-e-commerce-platforms-unlicensed-goods",
       "title": "Online Safety paper proposes barring e-commerce platforms and directories from listing banned or unlicensed goods",
       "firstSeenAt": "2026-12-31T18:55:24.543Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "cfb8f4209614",
         "title": "Online Safety paper proposes barring e-commerce platforms and directories from listing banned or unlicensed goods",
@@ -6623,7 +5776,7 @@
       "normalizedUrl": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
       "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
       "firstSeenAt": "2026-12-31T18:55:24.543Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "6e4e0ac59cb5",
         "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
@@ -6658,7 +5811,7 @@
       "normalizedUrl": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
       "title": "Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026",
       "firstSeenAt": "2026-12-31T18:55:24.543Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "648a94c87c8a",
         "title": "Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026",
@@ -6873,7 +6026,7 @@
       "normalizedUrl": "https://github.com/farrashaykar/not-just-x",
       "title": "farrashaykar/not-just-x: Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and…",
       "firstSeenAt": "2026-12-31T23:57:19.615Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "8e348c13be5f",
         "title": "farrashaykar/not-just-x: Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and…",
@@ -7066,7 +6219,7 @@
       "normalizedUrl": "https://huggingface.co/spaces/neuphonic/neutts-mini-1",
       "title": "neutts-mini-1 (neuphonic/neutts-mini-1): Live interactive gradio demo trending right now on Hugging Face Spaces.",
       "firstSeenAt": "2026-12-31T23:57:19.615Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "514d1439d5bf",
         "title": "neutts-mini-1 (neuphonic/neutts-mini-1): Live interactive gradio demo trending right now on Hugging Face Spaces.",
@@ -7247,7 +6400,7 @@
       "normalizedUrl": "https://github.com/anomalyco/bleed",
       "title": "anomalyco/bleed: A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free…",
       "firstSeenAt": "2027-01-01T05:03:01.873Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "75f433efba38",
         "title": "anomalyco/bleed: A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free…",
@@ -7400,7 +6553,7 @@
       "normalizedUrl": "https://github.com/stlin256/paper-broadside",
       "title": "stlin256/paper-broadside: 岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry",
       "firstSeenAt": "2027-01-01T05:03:01.873Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "e8b0c27291bc",
         "title": "stlin256/paper-broadside: 岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry",
@@ -7695,7 +6848,7 @@
       "normalizedUrl": "https://github.com/unslothai/unsloth",
       "title": "unslothai/unsloth: Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "8e4bbe061064",
         "title": "unslothai/unsloth: Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
@@ -7734,7 +6887,7 @@
       "normalizedUrl": "https://github.com/huggingface/speech-to-speech",
       "title": "huggingface/speech-to-speech: Build voice agents with open-source models",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "1534f7029eb5",
         "title": "huggingface/speech-to-speech: Build voice agents with open-source models",
@@ -7772,7 +6925,7 @@
       "normalizedUrl": "https://github.com/davidhdev/react-bits",
       "title": "DavidHDev/react-bits: The largest open-source library of animated, interactive, and customizable React & Next.js components for building…",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "40bb358b617e",
         "title": "DavidHDev/react-bits: The largest open-source library of animated, interactive, and customizable React & Next.js components for building…",
@@ -7811,7 +6964,7 @@
       "normalizedUrl": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost",
       "title": "localhost has automatic subdomains",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "1b68953d7229",
         "title": "localhost has automatic subdomains",
@@ -7887,7 +7040,7 @@
       "normalizedUrl": "https://github.com/mattpocock/skills",
       "title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "69facc0e3f1e",
         "title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
@@ -7926,7 +7079,7 @@
       "normalizedUrl": "https://github.com/alexsjones/llmfit",
       "title": "AlexsJones/llmfit: Hundreds of models & providers. One command to find what runs on your hardware.",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "827c17178977",
         "title": "AlexsJones/llmfit: Hundreds of models & providers. One command to find what runs on your hardware.",
@@ -7965,7 +7118,7 @@
       "normalizedUrl": "https://github.com/openbmb/minicpm-o",
       "title": "OpenBMB/MiniCPM-o: See, listen, and speak while thinking and acting.",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "8d391cc18e89",
         "title": "OpenBMB/MiniCPM-o: See, listen, and speak while thinking and acting.",
@@ -8040,7 +7193,7 @@
       "normalizedUrl": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
       "title": "2027 and Still Counting",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "f90565d67879",
         "title": "2027 and Still Counting",
@@ -8082,7 +7235,7 @@
       "normalizedUrl": "https://github.com/nvidia/warp",
       "title": "NVIDIA/warp: A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "10fc9ffc02ce",
         "title": "NVIDIA/warp: A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
@@ -8304,7 +7457,7 @@
       "normalizedUrl": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "def895d03f77",
         "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -8338,7 +7491,7 @@
       "normalizedUrl": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
       "title": "Meet the new tech laws of 2027",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "76770508fccc",
         "title": "Meet the new tech laws of 2027",
@@ -8373,7 +7526,7 @@
       "normalizedUrl": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
       "title": "What to expect at CES 2027",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "a814d85ff541",
         "title": "What to expect at CES 2027",
@@ -8408,7 +7561,7 @@
       "normalizedUrl": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
       "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "33116ea7c4b1",
         "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
@@ -8476,7 +7629,7 @@
       "normalizedUrl": "https://www.techmeme.com/270101/p3",
       "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea…",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "1b037e642cde",
         "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea…",
@@ -8510,7 +7663,7 @@
       "normalizedUrl": "https://www.producthunt.com/products/xiaomi",
       "title": "Xiaomi-Robotics-2",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "bbe69abe3036",
         "title": "Xiaomi-Robotics-2",
@@ -8544,7 +7697,7 @@
       "normalizedUrl": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "195442f1a17a",
         "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -8578,7 +7731,7 @@
       "normalizedUrl": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
       "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
       "firstSeenAt": "2027-01-01T13:51:29.830Z",
-      "lastSeenAt": "2027-01-01T13:51:29.830Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
       "card": {
         "id": "3f533e86bd9d",
         "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
@@ -8604,6 +7757,640 @@
         "sourceUrl": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
         "publishedAt": "2027-01-01T06:54:38.000Z",
         "popularityScore": 71
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://www.techmeme.com/270101/p10": {
+      "url": "https://www.techmeme.com/270101/p10#a270101p10",
+      "normalizedUrl": "https://www.techmeme.com/270101/p10",
+      "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile…",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "624c3ad7c984",
+        "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile…",
+        "category": "ai-tech",
+        "region": "india",
+        "viralScore": 83,
+        "viralArchetype": "Big Tech Drop",
+        "velocityBadge": "⚡ Trending on 4 Sources",
+        "summaryBullets": [
+          "Claude Support: Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile…",
+          "Also covered by 3 more sources: The Verge, The Hacker News, MediaNama.",
+          "Source: Techmeme (India focus) · Signal: ⚡ Trending on 4 Sources."
+        ],
+        "hinglishHook": "Abhi internet pe yeh tech story tezi se viral ho rahi hai — \"Anthropic says it mistakenly shared Claude…\" — 30 second mein poori kahani samjho!",
+        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
+        "visualIdea": "Fast zoom onto the Techmeme article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
+          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
+          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
+        ],
+        "sourceName": "Techmeme",
+        "sourceUrl": "https://www.techmeme.com/270101/p10#a270101p10",
+        "relatedSources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+          },
+          {
+            "name": "The Hacker News",
+            "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+          },
+          {
+            "name": "MediaNama",
+            "url": "https://www.medianama.com/2027/01/223-medianama-in-december-2026-the-top-20-stories/"
+          }
+        ],
+        "publishedAt": "2027-01-01T17:35:01.000Z",
+        "popularityScore": 83
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://microsoft.github.io/trellis.3": {
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "normalizedUrl": "https://microsoft.github.io/trellis.3",
+      "title": "TRELLIS.3",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "b2a5e03862de",
+        "title": "TRELLIS.3",
+        "category": "ai-tech",
+        "region": "global",
+        "viralScore": 80,
+        "viralArchetype": "Big Tech Drop",
+        "velocityBadge": "⚡ 106 pts/hr on HN",
+        "summaryBullets": [
+          "Hosted on microsoft.github.io — reached 423 upvotes and 133 comments (~106.4 pts/hr on Hacker News).",
+          "Top HN comment: \"For Christmas, I used AI to generate 20 different napkin holder 3d models with name tags. For each member of the family I used a…\"",
+          "Source: Hacker News (Global) · Signal: ⚡ 106 pts/hr on HN."
+        ],
+        "hinglishHook": "Bhai, Hacker News pe abhi sabse badi khabar yeh chal rahi hai: \"TRELLIS.3\"!",
+        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
+        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
+          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
+          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
+        ],
+        "sourceName": "Hacker News",
+        "sourceUrl": "https://microsoft.github.io/TRELLIS.3/",
+        "publishedAt": "2027-01-01T17:06:58.000Z",
+        "popularityMetrics": {
+          "points": 423
+        },
+        "popularityScore": 122
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://ooopsie.dev/": {
+      "url": "https://ooopsie.dev/#program=sum-array",
+      "normalizedUrl": "https://ooopsie.dev/",
+      "title": "OoOpsie: A new project from Matt Godbolt",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "9cca9a369f2a",
+        "title": "OoOpsie: A new project from Matt Godbolt",
+        "category": "ai-tech",
+        "region": "global",
+        "viralScore": 80,
+        "viralArchetype": "Big Tech Drop",
+        "velocityBadge": "⚡ 95 pts/hr on HN",
+        "summaryBullets": [
+          "Hosted on ooopsie.dev — reached 243 upvotes and 60 comments (~95.2 pts/hr on Hacker News).",
+          "Top HN comment: \"Unfortunately, a common pattern I see in AI generated projects is high cognitive complexity in the UI. The screen is packed to…\"",
+          "Source: Hacker News (Global) · Signal: ⚡ 95 pts/hr on HN."
+        ],
+        "hinglishHook": "Agar AI aur tech follow karte ho, toh \"OoOpsie\" aapki feed mein aaj zaroor aane wala hai!",
+        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
+        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
+          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
+          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
+        ],
+        "sourceName": "Hacker News",
+        "sourceUrl": "https://ooopsie.dev/#program=sum-array",
+        "publishedAt": "2027-01-01T18:32:25.000Z",
+        "popularityMetrics": {
+          "points": 243
+        },
+        "popularityScore": 118
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply": {
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "normalizedUrl": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "19de3e71233f",
+        "title": "What if the bottleneck is software demand, not supply?",
+        "category": "ai-tech",
+        "region": "global",
+        "viralScore": 80,
+        "viralArchetype": "Big Tech Drop",
+        "velocityBadge": "⚡ 52 pts/hr on HN",
+        "summaryBullets": [
+          "Hosted on codemanship.wordpress.com — reached 280 upvotes and 300 comments (~52.1 pts/hr on Hacker News).",
+          "Top HN comment: \"Every role I have ever had in my career, the bottleneck was never the tech, it was the business deciding what needed to be done…\"",
+          "Source: Hacker News (Global) · Signal: ⚡ 52 pts/hr on HN."
+        ],
+        "hinglishHook": "Yeh update quietly drop hua hai — \"What if the bottleneck is software demand, not…\" — par iska impact bohot bada ho sakta hai!",
+        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
+        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
+          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
+          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
+        ],
+        "sourceName": "Hacker News",
+        "sourceUrl": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+        "publishedAt": "2027-01-01T15:43:02.000Z",
+        "popularityMetrics": {
+          "points": 280
+        },
+        "popularityScore": 119
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://twitter.com/senerman/status/2138786177440219534": {
+      "url": "https://twitter.com/Senerman/status/2138786177440219534",
+      "normalizedUrl": "https://twitter.com/senerman/status/2138786177440219534",
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "5e1ce0bcfb40",
+        "title": "SpaceX takes ownership of all inputs to Grok",
+        "category": "ai-tech",
+        "region": "global",
+        "viralScore": 80,
+        "viralArchetype": "Future Shock",
+        "velocityBadge": "⚡ 51 pts/hr on HN",
+        "summaryBullets": [
+          "Hosted on twitter.com — reached 176 upvotes and 42 comments (~50.8 pts/hr on Hacker News).",
+          "Top HN comment: \"So, what happens in this situation: I write a book and my editor uses AI to help edit it. Or perhaps some reader sends the text…\"",
+          "Source: Hacker News (Global) · Signal: ⚡ 51 pts/hr on HN."
+        ],
+        "hinglishHook": "Sci-fi movies yaad hain? \"SpaceX takes ownership of all inputs to Grok\" ab reality ban raha hai — aur visuals dekh ke dimaag hil jayega!",
+        "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
+        "visualIdea": "Open with dramatic high-contrast B-roll/image from the Hacker News release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question (\"Kya hum iske liye ready hain?\").",
+          "10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.",
+          "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
+        ],
+        "sourceName": "Hacker News",
+        "sourceUrl": "https://twitter.com/Senerman/status/2138786177440219534",
+        "publishedAt": "2027-01-01T17:37:41.000Z",
+        "popularityMetrics": {
+          "points": 176
+        },
+        "popularityScore": 116
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://www.lesswrong.com/posts/3ypwxujy8wjmrtrgo/newer-claude-seems-more-willing-to-implement-user-tracking": {
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "normalizedUrl": "https://www.lesswrong.com/posts/3ypwxujy8wjmrtrgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "20798306a259",
+        "title": "Newer Claude seems more willing to implement user tracking",
+        "category": "ai-tech",
+        "region": "global",
+        "viralScore": 80,
+        "viralArchetype": "Big Tech Drop",
+        "velocityBadge": "⚡ 41 pts/hr on HN",
+        "summaryBullets": [
+          "Hosted on lesswrong.com — reached 183 upvotes and 53 comments (~41.1 pts/hr on Hacker News).",
+          "Top HN comment: \"What these companies need to realize is there is no 'moat', whatsoever. I ask claude to pack my bags for me, I migrate my 40+…\"",
+          "Source: Hacker News (Global) · Signal: ⚡ 41 pts/hr on HN."
+        ],
+        "hinglishHook": "Everyone in tech is talking about \"Newer Claude seems more willing to implement…\" right now — asli scene simple Hinglish mein suno!",
+        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
+        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
+          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
+          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
+        ],
+        "sourceName": "Hacker News",
+        "sourceUrl": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+        "publishedAt": "2027-01-01T16:38:30.000Z",
+        "popularityMetrics": {
+          "points": 183
+        },
+        "popularityScore": 116
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://timjansen.id/p/feed/post/21": {
+      "url": "https://timjansen.id/p/feed/post/21",
+      "normalizedUrl": "https://timjansen.id/p/feed/post/21",
+      "title": "The frustrations of Show HN in the AI age",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "9033708ced36",
+        "title": "The frustrations of Show HN in the AI age",
+        "category": "ai-tech",
+        "region": "global",
+        "viralScore": 80,
+        "viralArchetype": "Big Tech Drop",
+        "velocityBadge": "⚡ 39 pts/hr on HN",
+        "summaryBullets": [
+          "Hosted on timjansen.id — reached 211 upvotes and 139 comments (~39.2 pts/hr on Hacker News).",
+          "Source: Hacker News (Global) · Signal: ⚡ 39 pts/hr on HN.",
+          "Breaking headline — open original source link for full quote & stats before filming."
+        ],
+        "hinglishHook": "Abhi internet pe yeh tech story tezi se viral ho rahi hai — \"The frustrations of Show HN in the AI age\" — 30 second mein poori kahani samjho!",
+        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
+        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
+          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
+          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
+        ],
+        "sourceName": "Hacker News",
+        "sourceUrl": "https://timjansen.id/p/feed/post/21",
+        "publishedAt": "2027-01-01T15:42:20.000Z",
+        "popularityMetrics": {
+          "points": 211
+        },
+        "popularityScore": 117
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://shellzine.net/chongqing-on-cyberpunk-35mm": {
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "normalizedUrl": "https://shellzine.net/chongqing-on-cyberpunk-35mm",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "c71b7d57e810",
+        "title": "Chongqing on Cyberpunk 35mm",
+        "category": "ai-tech",
+        "region": "global",
+        "viralScore": 80,
+        "viralArchetype": "Big Tech Drop",
+        "velocityBadge": "⚡ 35 pts/hr on HN",
+        "summaryBullets": [
+          "Hosted on shellzine.net — reached 160 upvotes and 36 comments (~35.1 pts/hr on Hacker News).",
+          "Source: Hacker News (Global) · Signal: ⚡ 35 pts/hr on HN.",
+          "Breaking headline — open original source link for full quote & stats before filming."
+        ],
+        "hinglishHook": "Bhai, Hacker News pe abhi sabse badi khabar yeh chal rahi hai: \"Chongqing on Cyberpunk 35mm\"!",
+        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
+        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
+          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
+          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
+        ],
+        "sourceName": "Hacker News",
+        "sourceUrl": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+        "publishedAt": "2027-01-01T16:32:13.000Z",
+        "popularityMetrics": {
+          "points": 160
+        },
+        "popularityScore": 115
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://standardebooks.org/blog/public-domain-day-2027": {
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "normalizedUrl": "https://standardebooks.org/blog/public-domain-day-2027",
+      "title": "Public Domain Day 2027 in Literature",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "dface21aa521",
+        "title": "Public Domain Day 2027 in Literature",
+        "category": "ai-tech",
+        "region": "global",
+        "viralScore": 80,
+        "viralArchetype": "Big Tech Drop",
+        "velocityBadge": "⚡ Trending on 2 Sources",
+        "summaryBullets": [
+          "Hosted on standardebooks.org — reached 145 upvotes and 29 comments (~24.4 pts/hr on Hacker News).",
+          "Also covered by 1 more source: The Verge.",
+          "Source: Hacker News (Global) · Signal: ⚡ Trending on 2 Sources."
+        ],
+        "hinglishHook": "Agar AI aur tech follow karte ho, toh \"Public Domain Day 2027 in Literature\" aapki feed mein aaj zaroor aane wala hai!",
+        "whyItCanGoViral": "Breaking moves by major AI/tech platforms spark strong curiosity, instant reaction videos, and opinion-driven comment threads.",
+        "visualIdea": "Fast zoom onto the Hacker News article headline, cut to key visuals/diagrams, and use clean green/amber keyword highlights synced to spoken beats.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Deliver the breaking headline fast with a punchy zoom-in and bold 3-word caption stamp.",
+          "10-35s Core Breakdown/Demo: Contrast what existed before vs what just changed, and add one honest creator take on why it matters.",
+          "35-50s Takeaway & CTA: \"Kya yeh genuinely game-changer hai ya sirf hype? Comment mein apna take likho aur daily tech radar ke liye follow karo!\""
+        ],
+        "sourceName": "Hacker News",
+        "sourceUrl": "https://standardebooks.org/blog/public-domain-day-2027",
+        "relatedSources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein"
+          }
+        ],
+        "publishedAt": "2027-01-01T15:09:29.000Z",
+        "popularityMetrics": {
+          "points": 145
+        },
+        "popularityScore": 115
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027": {
+      "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+      "normalizedUrl": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+      "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "14e3ce359c67",
+        "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+        "category": "space-future",
+        "region": "india",
+        "viralScore": 78,
+        "viralArchetype": "India Spotlight",
+        "velocityBadge": "⏱ Fresh < 6h ago",
+        "summaryBullets": [
+          "The coming year could bring some major milestones in space exploration, with new spacecraft heading to the moon and Mars, ambitious commercial…",
+          "NASA's Artemis program will launch its next mission, while private companies such as SpaceX, Blue Origin and Sierra Space work to demonstrate…",
+          "Meanwhile, international space agencies are preparing a series of robotic and crewed spacecraft tests, including China's next-generation space telescope…",
+          "From the first demonstrations of orbital refueling to a new mission searching for potentially hazardous asteroids, here are the top space missions to…"
+        ],
+        "hinglishHook": "India se abhi ek bada tech update aaya hai — \"Artemis III, Starship, Blue Moon and more\" — aur iska direct asar aapke phone pe pad sakta hai!",
+        "whyItCanGoViral": "Hyper-relevant India stories (policy, UPI, ISRO, Indian startups, consumer tech) trigger strong comment debates and fast regional algorithmic push.",
+        "visualIdea": "Clean India flag accent pill over the Space.com headline card, cut between key facts on bold kinetic subtitles, and finish with a crisp summary slide.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Fast-paced breaking-news opening referencing the India impact from Space.com.",
+          "10-35s Core Breakdown/Demo: Explain what happened, why it matters for Indian creators/consumers/students, and one surprising number or rule from the report.",
+          "35-50s Takeaway & CTA: \"Is move ko 10 mein se kitne number doge? Comments mein debate shuru karo!\""
+        ],
+        "sourceName": "Space.com",
+        "sourceUrl": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+        "publishedAt": "2027-01-01T16:00:00.000Z",
+        "popularityScore": 78
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://github.com/naryuki/droidmony": {
+      "url": "https://github.com/NarYuki/Droidmony",
+      "normalizedUrl": "https://github.com/naryuki/droidmony",
+      "title": "NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "f7b7b2713363",
+        "title": "NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+        "category": "github",
+        "region": "global",
+        "viralScore": 77,
+        "viralArchetype": "Free Open-Source Gem",
+        "velocityBadge": "🔥 +796 Stars Today",
+        "summaryBullets": [
+          "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root.",
+          "Gained 3,616 stars and 332 forks in 5 days (~796 stars/day).",
+          "Tech stack: Built primarily in Kotlin (open-source)."
+        ],
+        "hinglishHook": "Bhai, GitHub pe abhi \"NarYuki/Droidmony\" viral ho raha hai — +796 stars mil chuke hain, aur yeh bilkul free open-source hai!",
+        "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
+        "visualIdea": "Screen-record the GitHub README & demo GIF of NarYuki/Droidmony, zoom into the live star counter (+796 stars), then show a quick split-screen before/after install.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: \"Bhai, GitHub pe abhi \"NarYuki/Droidmony\" viral ho raha hai — +796 stars mil chuke hain, aur yeh bilkul free open-source hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
+          "10-35s Core Breakdown/Demo: Show what NarYuki/Droidmony actually replaces, scroll through 2-3 killer features in its README (built in Kotlin), and highlight zero subscription cost.",
+          "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
+        ],
+        "sourceName": "GitHub Breakout API",
+        "sourceUrl": "https://github.com/NarYuki/Droidmony",
+        "publishedAt": "2027-01-01T17:47:29Z",
+        "popularityMetrics": {
+          "stars": 3616,
+          "starsToday": 796
+        },
+        "popularityScore": 217
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://github.com/dafenxz0/blooddesk": {
+      "url": "https://github.com/Dafenxz0/blooddesk",
+      "normalizedUrl": "https://github.com/dafenxz0/blooddesk",
+      "title": "Dafenxz0/blooddesk: Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile…",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "e4ea349b1acc",
+        "title": "Dafenxz0/blooddesk: Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile…",
+        "category": "github",
+        "region": "global",
+        "viralScore": 77,
+        "viralArchetype": "Free Open-Source Gem",
+        "velocityBadge": "🔥 +184 Stars Today",
+        "summaryBullets": [
+          "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal…",
+          "Topics: anydesk, blood-lang, formal-verification, remote-desktop, rustdesk, systems-programming.",
+          "Gained 1,085 stars and 60 forks in 6 days (~184 stars/day).",
+          "Tech stack: Built primarily in C (open-source)."
+        ],
+        "hinglishHook": "Paid apps ko bye bolo — \"Dafenxz0/blooddesk\" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!",
+        "whyItCanGoViral": "Free open-source gems that save money or solve painful daily tech problems trigger massive bookmark and DM-share rates among Indian tech viewers.",
+        "visualIdea": "Screen-record the GitHub README & demo GIF of Dafenxz0/blooddesk, zoom into the live star counter (+184 stars), then show a quick split-screen before/after install.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: \"Paid apps ko bye bolo — \"Dafenxz0/blooddesk\" naam ka yeh free GitHub repo aaj internet pe dhoom macha raha hai!\" — flash the GitHub star graph immediately so viewers stop scrolling.",
+          "10-35s Core Breakdown/Demo: Show what Dafenxz0/blooddesk actually replaces, scroll through 2-3 killer features in its README (built in C), and highlight zero subscription cost.",
+          "35-50s Takeaway & CTA: \"Link save kar lena aur us developer ya tech friend ko bhejo jo abhi bhi paid alternative use kar raha hai. Comment 'REPO' for the direct link!\""
+        ],
+        "sourceName": "GitHub Breakout API",
+        "sourceUrl": "https://github.com/Dafenxz0/blooddesk",
+        "publishedAt": "2027-01-01T17:04:17Z",
+        "popularityMetrics": {
+          "stars": 1085,
+          "starsToday": 184
+        },
+        "popularityScore": 194
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027": {
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+      "normalizedUrl": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+      "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid…",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "8fa4ab3632f6",
+        "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid…",
+        "category": "space-future",
+        "region": "global",
+        "viralScore": 73,
+        "viralArchetype": "Future Shock",
+        "velocityBadge": "⏱ Fresh < 5h ago",
+        "summaryBullets": [
+          "On January 1, 1801, a Sicilian astronomer named Giuseppe Piazzi discovered the dwarf planet Ceres orbiting the sun between Mars and Jupiter.",
+          "At the time, Ceres was considered to be a planet.",
+          "But after astronomers found more things orbiting in the same region over the next few decades, they demoted Ceres and all those other objects to asteroid…",
+          "However, in 2006, the big debate about Pluto's planetary status led astronomers to redefine what it means to be a planet, and Ceres was reclassified as a…"
+        ],
+        "hinglishHook": "Bhai hum sach mein future mein ji rahe hain! Abhi yeh crazy update aaya hai: On this day in space! Jan. 1, 1801.",
+        "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
+        "visualIdea": "Open with dramatic high-contrast B-roll/image from the Space.com release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question (\"Kya hum iske liye ready hain?\").",
+          "10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.",
+          "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
+        ],
+        "sourceName": "Space.com",
+        "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+        "publishedAt": "2027-01-01T16:33:36.000Z",
+        "popularityScore": 73
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027": {
+      "url": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
+      "normalizedUrl": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
+      "title": "New Year's fireworks from space | Space photo of the day for Jan. 1, 2027",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "7f3c43064847",
+        "title": "New Year's fireworks from space | Space photo of the day for Jan. 1, 2027",
+        "category": "space-future",
+        "region": "global",
+        "viralScore": 73,
+        "viralArchetype": "Future Shock",
+        "velocityBadge": "⏱ Fresh < 5h ago",
+        "summaryBullets": [
+          "New Year's Eve fireworks are seen as bright sparkles amid the city lights across Europe as seen through a telephoto lens by astronauts on the…",
+          "Looking a bit like a nebula with newborn stars peppering the foreground, the view is actualy of Earth at night, as city lights shine amid the sparkle of…",
+          "\"Happy New Years Europe as the space station passes over Madrid, Northern Italy and Europe.",
+          "The fireworks were visible like a sparkler across Earth as our European colleagues celebrated!\" wrote Expedition 75 flight engineer and NASA astronaut…"
+        ],
+        "hinglishHook": "10 saal pehle yeh impossible lagta tha — aaj \"New Year's fireworks from space\" ne officially poori game change kar di!",
+        "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
+        "visualIdea": "Open with dramatic high-contrast B-roll/image from the Space.com release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question (\"Kya hum iske liye ready hain?\").",
+          "10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.",
+          "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
+        ],
+        "sourceName": "Space.com",
+        "sourceUrl": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
+        "publishedAt": "2027-01-01T16:07:40.000Z",
+        "popularityScore": 73
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://www.techmeme.com/270101/p11": {
+      "url": "https://www.techmeme.com/270101/p11#a270101p11",
+      "normalizedUrl": "https://www.techmeme.com/270101/p11",
+      "title": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach…",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "22d3c81e182c",
+        "title": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach…",
+        "category": "ai-tech",
+        "region": "global",
+        "viralScore": 73,
+        "viralArchetype": "Urgent Cyber Alert",
+        "velocityBadge": "⏱ Fresh < 4h ago",
+        "summaryBullets": [
+          "Cheyenne MacDonald / Engadget: AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI…",
+          "Source: Techmeme (Global) · Signal: ⏱ Fresh < 4h ago.",
+          "Breaking headline — open original source link for full quote & stats before filming."
+        ],
+        "hinglishHook": "Ruko! Agar aap apna phone ya laptop daily use karte ho, toh yeh naya alert — \"AI notetaking startup Plaud says an…\" — bilkul ignore mat karna!",
+        "whyItCanGoViral": "Urgency, safety fear, and practical protection steps create instant WhatsApp/DM shares to family groups across India.",
+        "visualIdea": "Dark red alert banner overlay with the headline from Techmeme, highlight the exact threat bullet points on screen, then show quick Settings toggle steps.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Drop the urgency hook right away with a siren/alert sound sting and flash the Techmeme headline.",
+          "10-35s Core Breakdown/Demo: Explain in simple Hindi how the threat/alert works, who is affected, and 2 exact checks/settings to stay safe right now.",
+          "35-50s Takeaway & CTA: \"Ise apne family WhatsApp group mein turant share karo aur latest cyber alerts ke liye follow kar lo.\""
+        ],
+        "sourceName": "Techmeme",
+        "sourceUrl": "https://www.techmeme.com/270101/p11#a270101p11",
+        "publishedAt": "2027-01-01T18:01:42.000Z",
+        "popularityScore": 73
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them": {
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "normalizedUrl": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "1fd8dd37c355",
+        "title": "SPACs are back, and robot makers are lining up to use them",
+        "category": "ai-tech",
+        "region": "global",
+        "viralScore": 73,
+        "viralArchetype": "Future Shock",
+        "velocityBadge": "⏱ Fresh < 5h ago",
+        "summaryBullets": [
+          "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+          "Source: TechCrunch (Global) · Signal: ⏱ Fresh < 5h ago.",
+          "Breaking headline — open original source link for full quote & stats before filming."
+        ],
+        "hinglishHook": "Space aur future tech lovers ke liye insane news: \"SPACs are back, and robot makers are lining up…\" — aur yeh abhi abhi bahar aaya hai!",
+        "whyItCanGoViral": "Jaw-dropping space, robotics, or futuristic hardware stories create universal awe and high watch-time completion across broad non-tech audiences too.",
+        "visualIdea": "Open with dramatic high-contrast B-roll/image from the TechCrunch release, add subtle slow zoom + futuristic telemetry HUD caption overlay, then cut to the key stat.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Lead with the jaw-dropping visual hook and ask a curiosity question (\"Kya hum iske liye ready hain?\").",
+          "10-35s Core Breakdown/Demo: Break down what just happened in 2 crisp facts — the breakthrough tech behind it and what changes in the next 1-3 years.",
+          "35-50s Takeaway & CTA: \"Tumhein kya lagta hai, yeh game-changer hai ya scary? Comment mein batao aur aise future updates ke liye follow karo!\""
+        ],
+        "sourceName": "TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+        "publishedAt": "2027-01-01T17:00:00.000Z",
+        "popularityScore": 73
+      },
+      "scoredBy": "heuristic"
+    },
+    "https://www.producthunt.com/products/autumn-5": {
+      "url": "https://www.producthunt.com/products/autumn-5",
+      "normalizedUrl": "https://www.producthunt.com/products/autumn-5",
+      "title": "Autumn",
+      "firstSeenAt": "2027-01-01T21:05:39.966Z",
+      "lastSeenAt": "2027-01-01T21:05:39.966Z",
+      "card": {
+        "id": "dc0d3cd4b23d",
+        "title": "Autumn",
+        "category": "apps-tools",
+        "region": "global",
+        "viralScore": 70,
+        "viralArchetype": "Secret AI Tool",
+        "velocityBadge": "🌐 Global Momentum",
+        "summaryBullets": [
+          "Open-source Skydive alternative: control Windows by voice Discussion",
+          "Source: Product Hunt (Global) · Signal: 🌐 Global Momentum.",
+          "New tool/demo launch suitable for a live browser screen-recording Reel."
+        ],
+        "hinglishHook": "Yeh secret AI tool abhi zyada logon ko pata nahi hai — \"Autumn\" — aur browser mein free try kar sakte ho!",
+        "whyItCanGoViral": "Secret/free browser-ready tools drive very high \"Save\" and \"Comment LINK\" engagement because viewers want to test them immediately.",
+        "visualIdea": "Live screen-record opening the tool landing page, type one crisp prompt/click Demo, and zoom in on the instant output.",
+        "reelScriptOutline": [
+          "0-10s Hook & Context: Show the final output first in frame 1, then hit the hook naming \"Autumn\".",
+          "10-35s Core Breakdown/Demo: Walk through 1 real live input -> output demo in 15 seconds and state clearly what is free vs paid.",
+          "35-50s Takeaway & CTA: \"Save kar lo baad mein bhool jaoge! Comment 'TOOL' karo main link pin kar dunga.\""
+        ],
+        "sourceName": "Product Hunt",
+        "sourceUrl": "https://www.producthunt.com/products/autumn-5",
+        "publishedAt": "2026-12-31T13:03:30.000Z",
+        "popularityScore": 70
       },
       "scoredBy": "heuristic"
     }
